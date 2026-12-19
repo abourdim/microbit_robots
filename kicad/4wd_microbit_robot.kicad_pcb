@@ -66874,6 +66874,30 @@
 			(justify right)
 		)
 	)
+	(gr_text "CHG"
+		(at 104.9 133.6 0)
+		(layer "F.SilkS")
+		(uuid "98ef70bd-56a1-44d3-a591-f5b62586551f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "FULL"
+		(at 104.9 135.8 0)
+		(layer "F.SilkS")
+		(uuid "2585000d-98bd-4167-a92e-95188d0e5eea")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "-"
 		(at 82.238571 90 0)
 		(layer "F.SilkS")
@@ -67050,28 +67074,6 @@
 			)
 		)
 	)
-	(gr_text "CHG"
-		(at 127.074285 118.48 0)
-		(layer "F.SilkS")
-		(uuid "a3e0b920-cfd6-400f-8b8f-74c004f39793")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "FULL"
-		(at 129.027142 116.35 0)
-		(layer "F.SilkS")
-		(uuid "bacf6680-0e5c-4cbe-89f3-79f74a456369")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
 	(gr_text "VL53L0X"
 		(at 132.4095 38.5765 0)
 		(layer "F.SilkS")
@@ -67087,17 +67089,6 @@
 		(at 133.23 85.4465 0)
 		(layer "F.SilkS")
 		(uuid "f21fdd80-9d55-40e6-886a-a2bb74dda379")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "POWER"
-		(at 140.67 141.8535 0)
-		(layer "F.SilkS")
-		(uuid "87ea98ab-2c6a-4f83-9632-9490b2d8e329")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -67384,6 +67375,17 @@
 		(at 122.04 37.092857 90)
 		(layer "F.SilkS")
 		(uuid "b04447cc-24a9-449c-bef3-706c6d36f5ce")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "POWER"
+		(at 122.6 71.7 90)
+		(layer "F.SilkS")
+		(uuid "87ea98ab-2c6a-4f83-9632-9490b2d8e329")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -124760,11 +124762,10 @@
 			"88c7b8a6-14f1-46f1-8329-819d70c1f338" "92e53ce8-7892-4bbd-a716-6797e44dc841"
 			"93339ee3-bfd6-4a10-8f86-2721d7b18caf" "9510a77b-5534-4e69-9204-805fc10058af"
 			"954a776a-15b1-492d-a417-294fd8c71cbe" "98b91726-3e0e-478d-892e-b4b3b1b02a7c"
-			"9a5789db-d0ab-4589-af23-c7bf036acc2a" "a3e0b920-cfd6-400f-8b8f-74c004f39793"
-			"a4dd0c35-7096-4e4d-9083-2a73fdf74b24" "a8281113-fcd7-4002-aa45-9e75ad11fbb3"
-			"aad3c0cb-8e20-4521-8368-ce263bdf10fa" "b04447cc-24a9-449c-bef3-706c6d36f5ce"
-			"b0957307-7181-4eaf-a329-8539d0a97837" "b68535da-6900-4c65-81e2-577573f6ab82"
-			"ba6a5498-cd50-4f7a-8d2f-67ee9566d215" "bacf6680-0e5c-4cbe-89f3-79f74a456369"
+			"9a5789db-d0ab-4589-af23-c7bf036acc2a" "a4dd0c35-7096-4e4d-9083-2a73fdf74b24"
+			"a8281113-fcd7-4002-aa45-9e75ad11fbb3" "aad3c0cb-8e20-4521-8368-ce263bdf10fa"
+			"b04447cc-24a9-449c-bef3-706c6d36f5ce" "b0957307-7181-4eaf-a329-8539d0a97837"
+			"b68535da-6900-4c65-81e2-577573f6ab82" "ba6a5498-cd50-4f7a-8d2f-67ee9566d215"
 			"bae360e4-c232-4340-a62a-a5584f149b8b" "c9411a5d-4995-457d-aa05-64035aaab3c4"
 			"ca932a90-1c62-4745-93fc-1b4aea1f9a77" "cbe7cf9c-464e-4e7c-b008-47634ab8797e"
 			"cdf861be-30a4-4032-8ec4-4c8d3171cb77" "cfc0f706-e471-457a-bf37-7283ea8993c7"
