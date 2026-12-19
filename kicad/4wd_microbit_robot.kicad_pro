@@ -567,47 +567,47 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/VIN"
-      },
-      {
-        "netclass": "Power",
         "pattern": "VBUS"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(D1-A)"
+        "pattern": "Net-(J5-Pin_1)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J6-Pin_1)"
+        "pattern": "VMOT"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J6-Pin_2)"
+        "pattern": "Net-(U2-SW)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J8-Pin_1)"
+        "pattern": "Net-(J5-Pin_2)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J8-Pin_2)"
+        "pattern": "Net-(J7-Pin_1)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J15-Pin_1)"
+        "pattern": "Net-(J7-Pin_2)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J15-Pin_2)"
+        "pattern": "Net-(J14-Pin_1)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J17-Pin_1)"
+        "pattern": "Net-(J14-Pin_2)"
       },
       {
         "netclass": "Power",
-        "pattern": "Net-(J17-Pin_2)"
+        "pattern": "Net-(J16-Pin_1)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(J16-Pin_2)"
       },
       {
         "netclass": "VSYS",

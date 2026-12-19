@@ -1,7 +1,10 @@
 # Study: replace the power section with an IP5306
 
 Question (18 December 2026): what would an **IP5306** "power bank on a chip" bring to the micro:bit robot,
-and what would it cost? Nothing here is decided and the board is unchanged.
+and what would it cost?
+
+**Decided on 19 December 2026:** the board now uses the **IP5306-I2C**. Section 6 describes what was built;
+sections 1–5 are the original study (part numbers there are from before the renumbering).
 
 Figures marked *(estimate)* are typical values, not measured on this robot. IP5306 values come from
 distributor pages and third-party copies of the datasheet (see Sources); check them against the current
@@ -88,24 +91,59 @@ XL9535 0x20, VL53L0X 0x29, ADS7830 0x48, MPU6050 0x68, PCA9685 0x40 (all-call 0x
 
 So the 5 V rail is fine in normal use, but **the motors must stay on the cell**.
 
-## 6. Proposed layout if we go ahead
+**Update, 19 December 2026: the board now has 40 NeoPixels** (5 on top and 5 underneath each wheel). At full
+white they alone draw about **2.4 A**, the whole IP5306 output, and the worst case on 5 V becomes about 3.9 A.
+The firmware must cap NeoPixel brightness: at 25 % they draw about 0.6 A, and the worst case drops to
+about 2.1 A.
+
+## 6. What was built (19 December 2026)
 
 ```
-USB-C (charge) ──VIN──► IP5306 ◄──BAT──► Q2 ──► 18650 (+ DW01A/Q4/Q5 if kept)
-                          │  KEY ◄── SW2 (POWER)
-                          │  LED1..3 ──► 2–4 gauge LEDs (reuse D5/D6 spots)
-                          └─ VOUT 5 V ──► servos, WS2812s, U6 → +3V3 → micro:bit 3V ring
-cell ──► L9110S × 4 ──► N20 motors (+ C13–C16 bulk caps)
+USB-C J2 ──VBUS──► IP5306-I2C U2 ◄──BAT+──► Q2 ──► 18650 (DW01A U3 + Q4/Q5 kept)
+                     │  SW ──L1 1 µH──► BAT+
+                     │  KEY ◄── R49 ◄── POWER button SW1
+                     │  SCL/SDA ◄──► PCA9546 channel 2 (pull-ups R47/R48 to BAT+)
+                     └─ VOUT 5 V = VSYS ──► 40 NeoPixels, servos J18–J21, J4 pin 9, U4 → +3V3 → micro:bit
+BAT+ ──Q1 (on when XL9535 P07 MOT_EN is high)──► VMOT ──► 4 × L9110S ──► N20 motors (+ C12–C15)
+micro:bit P0 ──► U13 74AHCT1G125 (3.3 V → 5 V) ──► R12 ──► first NeoPixel
 ```
 
-Remove: U3 and its resistor, Q6, Q1, Q3 and their resistors (and U4, Q4, Q5 only with a protected cell).
-Add: IP5306 (or IP5306-I2C), 1 µH inductor (saturation ≥ 4 A), input and output capacitors (about
-10 µF on VIN, 22 µF + 22 µF on VOUT, 10 µF on BAT; datasheet values to confirm).
+| Part | Value | LCSC | Job |
+|---|---|---|---|
+| U2 | IP5306-I2C | C488349 | On the old TP4056 footprint (ESOP-8, exposed pad to GND) |
+| L1 | 1 µH, 9 A saturation (MWSA0518S-1R0MT) | C408343 | Boost and charger inductor |
+| C2, C71 + R45 | 10 µF, 10 µF + 2 Ω | C386085, C17606 | VIN capacitor and snubber (datasheet fig. 8) |
+| C72–C74 | 3 × 22 µF | C45783 | VOUT (VSYS) capacitors |
+| C3, C75 + R46 | 22 µF, 22 µF + 0.5 Ω | C45783, C28319 | BAT capacitor and snubber |
+| R47, R48 | 3k | C17661 | I²C pull-ups to BAT+, as the datasheet asks |
+| R49 | 10k | C2930231 | KEY to the POWER button |
+| U13 + C76 | 74AHCT1G125 + 100 nF | C7484 | NeoPixel data from 3.3 V to 5 V |
 
-Firmware changes: drop the soft-power hold; with the I²C version, write the "no auto-standby" bit at start-up
-and read the battery level.
+- **USB input:** the B5819W D1 is gone. Its drop of about 0.4 V would take USB below the IP5306's 4.75 V
+  input minimum.
+- **Motors:** stay on the cell (VMOT). Q1 and Q3, once the soft-power latch, now switch the motor drivers,
+  driven by XL9535 P07 (MOT_EN). R17 keeps them off until the micro:bit turns them on.
+- **Kept:** DW01A U3 with Q4/Q5, reverse-battery block Q2, battery divider R5/R15 to the ADS7830, bulk
+  capacitors C12–C15 (now on VMOT) and C11 (on VSYS).
+- **Removed:** TP4056 resistor R16, charge LEDs D4/D5 with R6/R7, D1, load sharing D6/Q6/R20/R21, soft-power
+  diodes D2/D3 and R9, slide switch SW2.
+- **Not connected:** IP5306 INT.
 
-## 7. Recommendation
+Firmware:
+
+1. At start-up, select PCA9546 channel 2 and set bit 1 of register 0x00 (boost stays on at light load).
+   Read the register first and write it back with only that bit changed. The registers reset at every
+   power-up.
+2. Set XL9535 P07 (MOT_EN) high before driving the motors, low to save the battery.
+3. Cap the NeoPixel brightness at about 25 %.
+4. Show the charge state on the LED matrix (it replaces the CHG/FULL LEDs): 0x70 bit 3 = charging,
+   0x71 bit 3 = full.
+5. Off: two presses on the POWER button within 1 s.
+
+Still to check on the first board: whether VSYS drops when USB is plugged in or out, the low-battery
+cut-off voltage, and the IP5306's temperature with the LEDs and servos at full load.
+
+## 7. Recommendation (original, 18 December 2026)
 
 - **Worth it if** you want strong servos and steady NeoPixels, and fewer parts in the power section. Pick
   the **IP5306-I2C**: it fixes the auto-standby problem, and the micro:bit can show the battery level.
@@ -123,3 +161,8 @@ and read the battery level.
   [datasheet](https://www.lcsc.com/datasheet/lcsc_datasheet_2002201407_INJOINIC-IP5306-I2C_C488349.pdf)
 - [IP5306 datasheet copy (Electrokit)](https://electrokit.com/upload/quick/12/91/662c_IP5306.pdf)
 - [IP5306-I2C register list (Scribd)](https://www.scribd.com/document/724849128/IP5306-I2C-registers)
+- Parts: [Sunlord MWSA0518S-1R0MT (C408343)](https://jlcpcb.com/partdetail/MWSA0518S-1R0MT/C408343),
+  [SN74AHCT1G125DBVR (C7484)](https://www.lcsc.com/product-detail/C7484.html),
+  [0.5 Ω 0805 (C28319)](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F500LT5E_C28319.html),
+  [2 Ω 0805 (C17606)](https://jlcpcb.com/partdetail/18294-0805W8F200KT5E/C17606),
+  [3 kΩ 0805 (C17661)](https://jlcpcb.com/partdetail/0805W8F3001T5E/C17661)
