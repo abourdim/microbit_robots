@@ -69,7 +69,7 @@ Affiche : [atelier_neo_microbit_fr.jpg](atelier_neo_microbit_fr.jpg)
 
 > 🛠️ **Atelier Robot NEO micro:bit — 12 missions en Python, dès 14 ans**
 >
-> Le robot est déjà monté : à toi de lui apprendre à vivre !
+> Pas de soudure : on programme ! À toi d'apprendre au robot à vivre !
 >
 > Tu commences par un cœur sur l'écran de la micro:bit, et tu finis avec un robot qui explore tout seul.
 >

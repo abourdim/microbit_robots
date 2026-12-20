@@ -59,6 +59,33 @@ The robot pictures are animated drawings made from the real board: the word "Sim
 >
 > \#RobotNEO #microbit #workshopdiy #robotics #Python #maker #DIY #STEM
 
+> Facebook page: 8 links a month at most. When they are used up, replace the 👉 line with: "👉 The mission book is free: scan the QR code at the end of the video!"
+
+---
+
+## Workshop post (with the poster)
+
+Poster: [atelier_neo_microbit_en.jpg](atelier_neo_microbit_en.jpg)
+
+> 🛠️ **Robot NEO micro:bit workshop — 12 missions in Python, ages 14+**
+>
+> No soldering: you program! It's up to you to bring the robot to life.
+>
+> You start with a heart on the micro:bit's screen, and you finish with a robot that explores on its own.
+>
+> ✅ Try every mission on the robot drawn on your screen, no hardware needed
+> ✅ A Python program ready to read, change and send
+> ✅ Challenges to go further
+>
+> The robot is brand new: you'll be one of the first testers!
+>
+> 👉 The mission book is free: scan the QR code on the poster.
+> 📩 Info and workshops: contact@workshop-diy.org
+>
+> powered by workshop-diy.org
+>
+> \#RobotNEO #microbit #workshopdiy #workshop #robotics #Python #DIY #STEM
+
 ---
 
 ## Story (3 screens)
