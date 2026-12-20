@@ -14,7 +14,7 @@ const NAMES = {reste_allume: 'stay_awake', PUCES: 'CHIPS', trouvees: 'found', ma
 
 /* ---------- comments of the programs: French, English, Arabic ---------- */
 const NOTES = [
-  ['la puce de charge garde le 5 V', 'the charging chip keeps 5 V on', 'شريحة الشحن تُبقي 5 V'],
+  ['la puce de charge garde le 5 V', 'the charging chip keeps 5 V on', 'شريحة الشحن تُبقي 5 فولت'],
   ['pas de batterie : on continue', 'no battery: carry on', 'لا توجد بطارية: نُكمل'],
   ['U7, U6, U5, U10', 'U7, U6, U5, U10', 'U7, U6, U5, U10'],
   ['20, 40, 48 ou 71', '20, 40, 48 or 71', '20 أو 40 أو 48 أو 71'],
@@ -45,7 +45,7 @@ const NOTES = [
   ['plus c\'est près, plus ça monte', 'the closer it is, the higher it goes', 'كلما اقترب الشيء ارتفعت الأعمدة'],
   ['A : affiche les cm', 'A: show the cm', 'A: عرض السنتيمترات'],
   ['puce U5 : tension en volts (0 à 2,5)', 'chip U5: voltage in volts (0 to 2.5)', 'الشريحة U5: الجهد بالفولت (0 إلى 2.5)'],
-  ['la référence 2,5 V se stabilise', 'the 2.5 V reference settles', 'يستقر الجهد المرجعي 2.5 V'],
+  ['la référence 2,5 V se stabilise', 'the 2.5 V reference settles', 'يستقر الجهد المرجعي 2.5 فولت'],
   ['capteur de lumière', 'light sensor', 'حساس الضوء'],
   ['seuil : à toi de le régler', 'threshold: yours to adjust', 'الحدّ: اضبطه بنفسك'],
   ['il fait nuit', 'it is night', 'حلّ الليل'],

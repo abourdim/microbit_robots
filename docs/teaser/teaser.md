@@ -59,6 +59,33 @@ Les images du robot sont des dessins animés faits à partir de la vraie carte :
 >
 > \#RobotNEO #microbit #workshopdiy #robotique #Python #maker #DIY #STEM
 
+> Page Facebook : 8 liens par mois au maximum. Quand ils sont épuisés, remplacer la ligne 👉 par : « 👉 Le carnet de missions est gratuit : scanne le QR code à la fin de la vidéo ! »
+
+---
+
+## Post de l'atelier (avec l'affiche)
+
+Affiche : [atelier_neo_microbit_fr.jpg](atelier_neo_microbit_fr.jpg)
+
+> 🛠️ **Atelier Robot NEO micro:bit — 12 missions en Python, dès 14 ans**
+>
+> Le robot est déjà monté : à toi de lui apprendre à vivre !
+>
+> Tu commences par un cœur sur l'écran de la micro:bit, et tu finis avec un robot qui explore tout seul.
+>
+> ✅ Essaie chaque mission sur le robot dessiné à l'écran, sans matériel
+> ✅ Un programme Python prêt à lire, à modifier et à envoyer
+> ✅ Des défis pour aller plus loin
+>
+> Le robot est tout neuf : tu feras partie des premiers testeurs !
+>
+> 👉 Le carnet de missions est gratuit : scanne le QR code de l'affiche.
+> 📩 Infos et ateliers : contact@workshop-diy.org
+>
+> powered by workshop-diy.org
+>
+> \#RobotNEO #microbit #workshopdiy #atelier #robotique #Python #DIY #STEM
+
 ---
 
 ## Story (3 écrans)
