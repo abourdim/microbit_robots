@@ -14961,7 +14961,7 @@
 		)
 		(uuid ffea1a4f-e960-43cd-b7e7-8ead38fec472)
 	)
-	(text "Motor RR driver"
+	(text "Motor RL driver"
 		(exclude_from_sim no)
 		(at 398.39 408.22 0)
 		(effects
@@ -14983,7 +14983,7 @@
 		)
 		(uuid "0a73805d-59df-498a-a41b-692fdce19bd2")
 	)
-	(text "NeoPixel chain from micro:bit P0 (index: LED; ring LEDs D8-D23 are clockwise on top)"
+	(text "NeoPixel chain from micro:bit P0 (index: LED; the 4 outer LEDs on top run clockwise)"
 		(exclude_from_sim no)
 		(at 765.02 220 0)
 		(effects
@@ -15027,7 +15027,7 @@
 		)
 		(uuid "15f9c503-0ed0-42d0-87b6-f5a587164cbc")
 	)
-	(text "Motor FL driver"
+	(text "Motor FR driver"
 		(exclude_from_sim no)
 		(at 279.8 349.8 0)
 		(effects
@@ -15049,7 +15049,7 @@
 		)
 		(uuid "185d0f85-974e-481a-aaa1-9e73a853a364")
 	)
-	(text "RR ring: 12: D44, 13: D16, 14: D17, 15: D18, 16: D19, 17: D45"
+	(text "RR ring 20-29: top 20: D20 (centre), 21: D21, 22: D22, 23: D26, 24: D27; bottom 25: D28 (centre), 26: D40, 27: D41, 28: D42, 29: D43"
 		(exclude_from_sim no)
 		(at 765.02 240 0)
 		(effects
@@ -15313,7 +15313,7 @@
 		)
 		(uuid "8509ba85-4893-4a7d-a4f7-c9ac55ccc8c9")
 	)
-	(text "FR ring: 6: D26, 7: D12, 8: D13, 9: D14, 10: D15, 11: D27"
+	(text "FR ring 10-19: bottom 10: D8 (centre), 11: D32, 12: D33, 13: D34, 14: D35; top 15: D9, 16: D10, 17: D14, 18: D15, 19: D16 (centre)"
 		(exclude_from_sim no)
 		(at 765.02 234 0)
 		(effects
@@ -15357,7 +15357,7 @@
 		)
 		(uuid "a281d73b-cf27-4b88-a629-aa873a6cbf6f")
 	)
-	(text "Motor FR driver"
+	(text "Motor FL driver"
 		(exclude_from_sim no)
 		(at 398.39 349.8 0)
 		(effects
@@ -15390,7 +15390,7 @@
 		)
 		(uuid "b1acd851-5b08-4907-8849-321d63cf9e65")
 	)
-	(text "Motor RL driver"
+	(text "Motor RR driver"
 		(exclude_from_sim no)
 		(at 279.8 408.22 0)
 		(effects
@@ -15412,7 +15412,7 @@
 		)
 		(uuid "d5afb4ad-31b8-4588-a519-05e239788c7e")
 	)
-	(text "RL ring: 18: D46, 19: D20, 20: D21, 21: D22, 22: D23, 23: D47"
+	(text "RL ring 30-39: bottom 30: D23 (centre), 31: D44, 32: D45, 33: D46, 34: D47; top 35: D24, 36: D25, 37: D29, 38: D30, 39: D31 (centre)"
 		(exclude_from_sim no)
 		(at 765.02 246 0)
 		(effects
@@ -15445,7 +15445,7 @@
 		)
 		(uuid "e14e2b90-3861-42eb-b8d6-23f972565e84")
 	)
-	(text "FL ring: 0: D24, 1: D8, 2: D9, 3: D10, 4: D11, 5: D25"
+	(text "FL ring 0-9: top 0: D11 (centre), 1: D12, 2: D13, 3: D17, 4: D18; bottom 5: D19 (centre), 6: D36, 7: D37, 8: D38, 9: D39"
 		(exclude_from_sim no)
 		(at 765.02 228 0)
 		(effects
@@ -17851,7 +17851,7 @@
 		)
 		(uuid "006ada6d-5ca8-4b24-af24-c64beedbb691")
 	)
-	(label "M_RR_IA"
+	(label "M_RL_IA"
 		(at 292.1 314.96 90)
 		(effects
 			(font
@@ -17891,7 +17891,7 @@
 		)
 		(uuid "074d5ace-f014-490a-9dea-78276901950b")
 	)
-	(label "M_FL_IB"
+	(label "M_FR_IB"
 		(at 322.58 228.6 0)
 		(effects
 			(font
@@ -17941,7 +17941,7 @@
 		)
 		(uuid "1070339b-e57d-4bca-a441-93e4cf87e943")
 	)
-	(label "M_FL_IA"
+	(label "M_FR_IA"
 		(at 322.58 231.14 0)
 		(effects
 			(font
@@ -18051,7 +18051,7 @@
 		)
 		(uuid "24bf4f32-29ad-4e51-8771-e8135c6e9173")
 	)
-	(label "M_FR_IA"
+	(label "M_FL_IA"
 		(at 439.42 363.22 0)
 		(effects
 			(font
@@ -18181,7 +18181,7 @@
 		)
 		(uuid "3c462cd0-beae-4499-9cc2-a3f7256a5ac3")
 	)
-	(label "M_FL_IB"
+	(label "M_FR_IB"
 		(at 322.58 360.68 0)
 		(effects
 			(font
@@ -18311,7 +18311,7 @@
 		)
 		(uuid "4d5b641a-2423-424b-af63-99dd1caeb000")
 	)
-	(label "M_RL_IB"
+	(label "M_RR_IB"
 		(at 322.58 246.38 0)
 		(effects
 			(font
@@ -18321,7 +18321,7 @@
 		)
 		(uuid "50ae6093-0d69-4ce0-8b18-9ef9a0769d77")
 	)
-	(label "M_RL_IA"
+	(label "M_RR_IA"
 		(at 322.58 243.84 0)
 		(effects
 			(font
@@ -18391,7 +18391,7 @@
 		)
 		(uuid "56f7e860-57f6-4ba7-b355-2ea9669daab3")
 	)
-	(label "M_FL_IA"
+	(label "M_FR_IA"
 		(at 322.58 363.22 0)
 		(effects
 			(font
@@ -18421,7 +18421,7 @@
 		)
 		(uuid "5c0ac814-3c54-457f-8f06-a5685f2f65ae")
 	)
-	(label "M_RR_IA"
+	(label "M_RL_IA"
 		(at 439.42 421.64 0)
 		(effects
 			(font
@@ -18461,7 +18461,7 @@
 		)
 		(uuid "5ec71b9f-8c59-46e3-8264-333cbc195ae1")
 	)
-	(label "M_RL_IA"
+	(label "M_RR_IA"
 		(at 322.58 421.64 0)
 		(effects
 			(font
@@ -18501,7 +18501,7 @@
 		)
 		(uuid "67263e3e-2564-4682-ba98-b6a5654350bf")
 	)
-	(label "M_RL_IA"
+	(label "M_RR_IA"
 		(at 391.16 226.06 90)
 		(effects
 			(font
@@ -18591,7 +18591,7 @@
 		)
 		(uuid "81452714-cd33-40a1-8ceb-321404ec9e19")
 	)
-	(label "M_RL_IB"
+	(label "M_RR_IB"
 		(at 322.58 419.1 0)
 		(effects
 			(font
@@ -18751,7 +18751,7 @@
 		)
 		(uuid "955e3d44-d322-4701-91ec-d064e49205bd")
 	)
-	(label "M_FR_IA"
+	(label "M_FL_IA"
 		(at 322.58 236.22 0)
 		(effects
 			(font
@@ -19051,7 +19051,7 @@
 		)
 		(uuid "c377f260-cb3f-4e8e-9413-b9083e4f81b3")
 	)
-	(label "M_RR_IB"
+	(label "M_RL_IB"
 		(at 439.42 419.1 0)
 		(effects
 			(font
@@ -19081,7 +19081,7 @@
 		)
 		(uuid "cb4a2667-04b7-405b-9489-277dfdf30bf4")
 	)
-	(label "M_RR_IB"
+	(label "M_RL_IB"
 		(at 302.26 314.96 90)
 		(effects
 			(font
@@ -19271,7 +19271,7 @@
 		)
 		(uuid "e177a847-1194-4e35-90bc-68345f20c2d9")
 	)
-	(label "M_FR_IB"
+	(label "M_FL_IB"
 		(at 322.58 233.68 0)
 		(effects
 			(font
@@ -19291,7 +19291,7 @@
 		)
 		(uuid "e2dab1d8-8a78-4d18-a123-b7aea0126a96")
 	)
-	(label "M_RR_IB"
+	(label "M_RL_IB"
 		(at 322.58 241.3 0)
 		(effects
 			(font
@@ -19451,7 +19451,7 @@
 		)
 		(uuid "f6e20a02-4827-4717-8fea-ec51bc32562f")
 	)
-	(label "M_FR_IB"
+	(label "M_FL_IB"
 		(at 439.42 360.68 0)
 		(effects
 			(font
@@ -19471,7 +19471,7 @@
 		)
 		(uuid "f8fd5ce9-332d-40ed-b459-bf2f8559e74a")
 	)
-	(label "M_RR_IA"
+	(label "M_RL_IA"
 		(at 322.58 238.76 0)
 		(effects
 			(font
@@ -23397,7 +23397,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "option A hold"
+		(property "Description" "drives Q1 from MOT_EN (XL9535 P07)"
 			(at 734.06 96.52 0)
 			(effects
 				(font
@@ -31547,7 +31547,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "main power switch"
+		(property "Description" "motor power switch (VMOT)"
 			(at 731.52 45.72 0)
 			(effects
 				(font
@@ -32419,7 +32419,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor RL"
 			(at 502.1 419.83 0)
 			(effects
 				(font
@@ -34258,7 +34258,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor FL"
 			(at 504.64 358.87 0)
 			(effects
 				(font
@@ -35804,7 +35804,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor RR"
+		(property "Value" "Motor RL"
 			(at 480.88 417.29 0)
 			(effects
 				(font
@@ -42009,7 +42009,7 @@
 				)
 			)
 		)
-		(property "Value" "OLED R flat (alt J8)"
+		(property "Value" "OLED R flat (alt J10)"
 			(at 208.28 385.945 0)
 			(effects
 				(font
@@ -42405,7 +42405,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "channels 2 and 3 spare"
+		(property "Description" "ch 0/1 OLEDs, ch 2 IP5306, ch 3 spare"
 			(at 45.72 378.46 0)
 			(effects
 				(font
@@ -44014,7 +44014,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor FL"
 			(at 480.88 358.87 0)
 			(effects
 				(font
@@ -46141,7 +46141,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor RR"
 			(at 383.99 417.29 0)
 			(effects
 				(font
@@ -46427,7 +46427,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor RL"
+		(property "Value" "Motor RR"
 			(at 361.5 417.29 0)
 			(effects
 				(font
@@ -50236,7 +50236,7 @@
 				)
 			)
 		)
-		(property "Value" "OLED L flat (alt J7)"
+		(property "Value" "OLED L flat (alt J9)"
 			(at 185.42 385.945 0)
 			(effects
 				(font
@@ -52150,7 +52150,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FL"
+		(property "Value" "Motor FR"
 			(at 361.5 358.87 0)
 			(effects
 				(font
@@ -61463,7 +61463,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cc8c58ae6ea0a0aa532e2aa8bf2ba871.pdf?productCode=C46595822"
 			(at 659.13 66.04 0)
 			(effects
 				(font
@@ -61481,7 +61481,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C408343"
+		(property "LCSC" "C46595822"
 			(at 659.13 66.04 0)
 			(effects
 				(font
@@ -61499,7 +61499,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MWSA0518S-1R0MT (9 A sat)"
+		(property "MPN" "YSPI0518S-1R0M (9 A sat)"
 			(at 659.13 66.04 0)
 			(effects
 				(font

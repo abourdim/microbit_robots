@@ -103,14 +103,14 @@
 	(net 17 "VSYS")
 	(net 18 "/PWR_BTN")
 	(net 19 "/VSYS_SENSE")
-	(net 20 "/M_FL_IB")
-	(net 21 "/M_FL_IA")
-	(net 22 "/M_FR_IB")
-	(net 23 "/M_FR_IA")
-	(net 24 "/M_RR_IA")
-	(net 25 "/M_RR_IB")
-	(net 26 "/M_RL_IA")
-	(net 27 "/M_RL_IB")
+	(net 20 "/M_FR_IB")
+	(net 21 "/M_FR_IA")
+	(net 22 "/M_FL_IB")
+	(net 23 "/M_FL_IA")
+	(net 24 "/M_RL_IA")
+	(net 25 "/M_RL_IB")
+	(net 26 "/M_RR_IA")
+	(net 27 "/M_RR_IB")
 	(net 28 "/PWM8")
 	(net 29 "/PWM9")
 	(net 30 "/PWM10")
@@ -1232,7 +1232,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor FL"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "549c2cc4-c676-4c80-96fe-acdf79cff345")
@@ -2044,7 +2044,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor FL"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "50a9371a-7487-40b7-9aff-b7dbf2ee03b9")
@@ -6582,7 +6582,7 @@
 				)
 			)
 		)
-		(property "Description" "option A hold"
+		(property "Description" "drives Q1 from MOT_EN (XL9535 P07)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8057,7 +8057,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 27 "/M_RL_IB")
+			(net 27 "/M_RR_IB")
 			(pintype "passive")
 			(uuid "d33ca684-2a7b-43ea-b150-f23a42857210")
 		)
@@ -8376,7 +8376,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FL"
+		(property "Value" "Motor FR"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "524b3f42-9a57-4046-a312-9bd667f59fb6")
@@ -12572,7 +12572,7 @@
 			(at 0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 26 "/M_RL_IA")
+			(net 26 "/M_RR_IA")
 			(pinfunction "IA")
 			(pintype "input")
 			(uuid "dd36be09-43eb-4edc-a90f-960d6d9795a2")
@@ -12581,7 +12581,7 @@
 			(at -0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 27 "/M_RL_IB")
+			(net 27 "/M_RR_IB")
 			(pinfunction "IB")
 			(pintype "input")
 			(uuid "26d227e4-d257-4d47-b61c-808e4fe6741c")
@@ -12637,7 +12637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/cc8c58ae6ea0a0aa532e2aa8bf2ba871.pdf?productCode=C46595822"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12661,7 +12661,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C408343"
+		(property "LCSC" "C46595822"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12685,7 +12685,7 @@
 				)
 			)
 		)
-		(property "MPN" "MWSA0518S-1R0MT (9 A sat)"
+		(property "MPN" "YSPI0518S-1R0M (9 A sat)"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17256,7 +17256,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor RL"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "b592c76c-670d-4b33-ad87-1ccef2e4f74c")
@@ -25033,7 +25033,7 @@
 			(at 0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 21 "/M_FL_IA")
+			(net 21 "/M_FR_IA")
 			(pinfunction "IA")
 			(pintype "input")
 			(uuid "6e12bd70-5592-424e-b1e1-5605feb35691")
@@ -25042,7 +25042,7 @@
 			(at -0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 20 "/M_FL_IB")
+			(net 20 "/M_FR_IB")
 			(pinfunction "IB")
 			(pintype "input")
 			(uuid "1bf3e235-662c-4211-9be4-db6d5a219e1f")
@@ -25634,7 +25634,7 @@
 				)
 			)
 		)
-		(property "Value" "OLED R flat (alt J8)"
+		(property "Value" "OLED R flat (alt J10)"
 			(at 0 10.39 90)
 			(layer "F.Fab")
 			(uuid "c5e1f02a-7402-4f3c-90dd-ec08d5170f47")
@@ -27850,7 +27850,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 20 "/M_FL_IB")
+			(net 20 "/M_FR_IB")
 			(pinfunction "LED0")
 			(pintype "output")
 			(uuid "469a22fe-7679-48e3-8c2e-f62bb870a09c")
@@ -27860,7 +27860,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 21 "/M_FL_IA")
+			(net 21 "/M_FR_IA")
 			(pinfunction "LED1")
 			(pintype "output")
 			(uuid "baf4dfdf-da6f-4cad-ab32-d453c690e44b")
@@ -27870,7 +27870,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 22 "/M_FR_IB")
+			(net 22 "/M_FL_IB")
 			(pinfunction "LED2")
 			(pintype "output")
 			(uuid "642bd0b2-d25d-4777-b995-818708903f88")
@@ -27880,7 +27880,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 23 "/M_FR_IA")
+			(net 23 "/M_FL_IA")
 			(pinfunction "LED3")
 			(pintype "output")
 			(uuid "e442d13a-020e-4962-876f-35b93f08b374")
@@ -27890,7 +27890,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 24 "/M_RR_IA")
+			(net 24 "/M_RL_IA")
 			(pinfunction "LED4")
 			(pintype "output")
 			(uuid "b52e061e-8510-45a3-b9a2-cc346240f187")
@@ -27900,7 +27900,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 25 "/M_RR_IB")
+			(net 25 "/M_RL_IB")
 			(pinfunction "LED5")
 			(pintype "output")
 			(uuid "1feb80eb-4f70-4d3a-a98b-1f2f6a63cd3a")
@@ -27910,7 +27910,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 26 "/M_RL_IA")
+			(net 26 "/M_RR_IA")
 			(pinfunction "LED6")
 			(pintype "output")
 			(uuid "46a79e4b-9198-437a-b88f-d15bc894962b")
@@ -27920,7 +27920,7 @@
 			(size 2.375 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net 27 "/M_RL_IB")
+			(net 27 "/M_RR_IB")
 			(pinfunction "LED7")
 			(pintype "output")
 			(uuid "18f0215f-6ffa-4803-8645-d301246f2201")
@@ -31706,7 +31706,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor FR"
+		(property "Value" "Motor RR"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "3b074df1-b32c-478c-aa61-b4eae29d51d2")
@@ -32953,7 +32953,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 20 "/M_FL_IB")
+			(net 20 "/M_FR_IB")
 			(pintype "passive")
 			(uuid "3500d470-b10a-4abd-8f6f-973501ed9226")
 		)
@@ -33768,7 +33768,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 24 "/M_RR_IA")
+			(net 24 "/M_RL_IA")
 			(pintype "passive")
 			(uuid "1ac03be1-4e98-467e-b5da-23321ec93641")
 		)
@@ -33990,7 +33990,7 @@
 				)
 			)
 		)
-		(property "Value" "OLED L flat (alt J7)"
+		(property "Value" "OLED L flat (alt J9)"
 			(at 0 10.39 90)
 			(layer "F.Fab")
 			(uuid "504117d6-82bb-4482-a5f3-9fea3726f78c")
@@ -42994,7 +42994,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor RL"
+		(property "Value" "Motor RR"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "86a420b4-a7f5-497b-b7e6-dccdd15e16ff")
@@ -43392,7 +43392,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 21 "/M_FL_IA")
+			(net 21 "/M_FR_IA")
 			(pintype "passive")
 			(uuid "157f257c-774b-489a-a734-ff6a2f37543c")
 		)
@@ -45090,7 +45090,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 23 "/M_FR_IA")
+			(net 23 "/M_FL_IA")
 			(pintype "passive")
 			(uuid "1affb711-5ec1-4f0c-bc43-35c652b9fa05")
 		)
@@ -45269,7 +45269,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 26 "/M_RL_IA")
+			(net 26 "/M_RR_IA")
 			(pintype "passive")
 			(uuid "ea35ecda-47ba-4bef-8858-21aae76eec50")
 		)
@@ -46808,7 +46808,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 25 "/M_RR_IB")
+			(net 25 "/M_RL_IB")
 			(pintype "passive")
 			(uuid "87667277-2c4a-40dc-9e69-16bd39a5f567")
 		)
@@ -47019,7 +47019,7 @@
 			(at 0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 24 "/M_RR_IA")
+			(net 24 "/M_RL_IA")
 			(pinfunction "IA")
 			(pintype "input")
 			(uuid "ff7c8deb-b38f-4a2b-83e8-b731bf2dfe38")
@@ -47028,7 +47028,7 @@
 			(at -0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 25 "/M_RR_IB")
+			(net 25 "/M_RL_IB")
 			(pinfunction "IB")
 			(pintype "input")
 			(uuid "a70e992b-bd88-4f98-b28c-e6e8429219ca")
@@ -47954,7 +47954,7 @@
 			(size 1.2 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.208333)
-			(net 22 "/M_FR_IB")
+			(net 22 "/M_FL_IB")
 			(pintype "passive")
 			(uuid "8a7581f7-1b61-439a-98a1-4722e932b2da")
 		)
@@ -48820,7 +48820,7 @@
 			(at 0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 23 "/M_FR_IA")
+			(net 23 "/M_FL_IA")
 			(pinfunction "IA")
 			(pintype "input")
 			(uuid "765f0cf2-6aed-4d94-902a-55c43d048c36")
@@ -48829,7 +48829,7 @@
 			(at -0.635 -3.094 270)
 			(size 0.715 1.87)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net 22 "/M_FR_IB")
+			(net 22 "/M_FL_IB")
 			(pinfunction "IB")
 			(pintype "input")
 			(uuid "a3c0d4da-a592-4ee3-85dd-539b6ce6161f")
@@ -53381,7 +53381,7 @@
 				)
 			)
 		)
-		(property "Description" "channels 2 and 3 spare"
+		(property "Description" "ch 0/1 OLEDs, ch 2 IP5306, ch 3 spare"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -55185,7 +55185,7 @@
 				)
 			)
 		)
-		(property "Description" "main power switch"
+		(property "Description" "motor power switch (VMOT)"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -57438,7 +57438,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor RR"
+		(property "Value" "Motor RL"
 			(at 0 4.92 0)
 			(layer "F.Fab")
 			(uuid "4fe49ecc-8f69-4ef8-9ec7-8d9c681921ca")
@@ -73822,7 +73822,7 @@
 			)
 		)
 	)
-	(gr_text "MOT RR"
+	(gr_text "MOT RL"
 		(at 97.81 117.2935 0)
 		(layer "F.SilkS")
 		(uuid "1615fa98-9ce9-4b13-9e90-18a3fc2ffa37")
@@ -73954,7 +73954,7 @@
 			)
 		)
 	)
-	(gr_text "MOT RL"
+	(gr_text "MOT RR"
 		(at 165.9 116.8035 0)
 		(layer "F.SilkS")
 		(uuid "5decbd79-31b3-423b-9bb8-8f6ab49e3688")
@@ -73987,7 +73987,7 @@
 			)
 		)
 	)
-	(gr_text "MOT FL"
+	(gr_text "MOT FR"
 		(at 173.31 55.223499 0)
 		(layer "F.SilkS")
 		(uuid "e789ec70-8d0b-49de-894b-bceff41261c6")
@@ -74119,7 +74119,7 @@
 			)
 		)
 	)
-	(gr_text "MOT FR"
+	(gr_text "MOT FL"
 		(at 95.068 56.678571 90)
 		(layer "F.SilkS")
 		(uuid "60f61550-ce31-4155-88f6-9b9054966233")

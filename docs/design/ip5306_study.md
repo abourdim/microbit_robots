@@ -111,7 +111,7 @@ micro:bit P0 ──► U13 74AHCT1G125 (3.3 V → 5 V) ──► R12 ──► f
 | Part | Value | LCSC | Job |
 |---|---|---|---|
 | U2 | IP5306-I2C | C488349 | On the old TP4056 footprint (ESOP-8, exposed pad to GND) |
-| L1 | 1 µH, 9 A saturation (MWSA0518S-1R0MT) | C408343 | Boost and charger inductor |
+| L1 | 1 µH, 9 A saturation (YSPI0518S-1R0M) | C46595822 | Boost and charger inductor |
 | C2, C71 + R45 | 10 µF, 10 µF + 2 Ω | C386085, C17606 | VIN capacitor and snubber (datasheet fig. 8) |
 | C72–C74 | 3 × 22 µF | C45783 | VOUT (VSYS) capacitors |
 | C3, C75 + R46 | 22 µF, 22 µF + 0.5 Ω | C45783, C28319 | BAT capacitor and snubber |
@@ -161,7 +161,7 @@ cut-off voltage, and the IP5306's temperature with the LEDs and servos at full l
   [datasheet](https://www.lcsc.com/datasheet/lcsc_datasheet_2002201407_INJOINIC-IP5306-I2C_C488349.pdf)
 - [IP5306 datasheet copy (Electrokit)](https://electrokit.com/upload/quick/12/91/662c_IP5306.pdf)
 - [IP5306-I2C register list (Scribd)](https://www.scribd.com/document/724849128/IP5306-I2C-registers)
-- Parts: [Sunlord MWSA0518S-1R0MT (C408343)](https://jlcpcb.com/partdetail/MWSA0518S-1R0MT/C408343),
+- Parts: [YJYCOIN YSPI0518S-1R0M (C46595822)](https://datasheet.lcsc.com/datasheet/pdf/cc8c58ae6ea0a0aa532e2aa8bf2ba871.pdf?productCode=C46595822),
   [SN74AHCT1G125DBVR (C7484)](https://www.lcsc.com/product-detail/C7484.html),
   [0.5 Ω 0805 (C28319)](https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0805W8F500LT5E_C28319.html),
   [2 Ω 0805 (C17606)](https://jlcpcb.com/partdetail/18294-0805W8F200KT5E/C17606),
