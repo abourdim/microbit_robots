@@ -61,6 +61,7 @@ def try_text(t,cx,cy,bb,horiz_first=True):
             if fits(R): placed.append(R); return True
     return False
 for r in movers:
+    if fps[r].IsFlipped(): continue
     f=fps[r]; t=f.Reference(); t.SetLayer(pcbnew.F_SilkS); t.SetVisible(True)
     t.SetKeepUpright(True)
     cy_=f.GetCourtyard(pcbnew.F_CrtYd)

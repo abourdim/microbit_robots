@@ -43,7 +43,7 @@ BAT+ ──► R5 470k / R15 150k ──► BAT_SENSE (ADS7830 CH6)
 |---|---|---|---|
 | BT1 | MYOUNG BH-AA-B5BJ008 4×AA holder, 150 mm lead, PH2.0 plug | C5290187 | yes (200) |
 | J1 | XUNPU WAFER-PH2.0-2PZZ, 2-pin PH vertical (the holder plugs in here) | C5359599 | yes |
-| F1 | Littelfuse 0440004.WR 4 A 1206 fast fuse | C206971 | **buy** |
+| F1 | Littelfuse 0440004.WR 4 A 1206 fast SMD fuse, **on the bottom side** (user choice, 21 Dec 2026) | C206971 | **buy** |
 | Q2, Q4 | AO3401A (reverse block, main switch) | C347476 | yes |
 | R14, R10 | 10k gate resistors | C2930231 | yes |
 | SW1 | SK12D07VG4 slide switch (carries gate current only) | C393937 | yes |
@@ -87,8 +87,8 @@ Things to check:
   beside the holder, buttons/IMU/NeoPixel driver on the right strip, battery plug and switch on the left strip,
   and the 5 V buck, ADC, PWM, I/O expander, motor switch, 3V3 LDO and power path under the micro:bit (as the
   IP5306 was on the 1-cell board).
-* All parts on top except the 20 NeoPixels under the wheels and the G1 QR code, which are on the bottom by design
-  on the original board.
+* All parts on top except F1 (SMD fuse, moved to the bottom on request), and the 20 NeoPixels under the wheels and
+  the G1 QR code, which are on the bottom by design on the original board.
 * DRC: no clearance or courtyard errors; 499 unconnected items (the board is not routed).
 
 Still to do after approval: silkscreen tidy (a few group frames still touch or overlap under the micro:bit,
