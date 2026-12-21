@@ -620,6 +620,14 @@
       {
         "netclass": "USB",
         "pattern": "/USB_D*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/DW_MID"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/DW_MID2"
       }
     ]
   },

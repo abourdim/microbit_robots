@@ -3,8 +3,8 @@
 Written 21 December 2026, after a review of the board as built in
 [ip5306_study.md](ip5306_study.md) section 6. Three problems, each with a fix sized below.
 
-**Status (21 December 2026):** all three fixes are in the schematic (ERC clean). The PCB is not updated yet:
-R50, C77, C78, Q6 and Q8 still have to be placed and routed, and J3 moved next to J1.
+**Status (21 December 2026):** all three fixes are in the schematic (ERC clean) and on the PCB (DRC: every
+pad connected, no clearance or short errors; see [PCB changes](#pcb-changes)). Not built or tested yet.
 
 Figures marked *(estimate)* are hand calculations, not measurements. Thresholds come from the datasheets listed
 under Sources; DW01A values differ between makers, so the range is given.
@@ -111,16 +111,24 @@ resistance (the best, DMN2300U-VB, is 22 mΩ at 4.5 V), so doubling the existing
 
 | Ref | Change | Value | LCSC |
 |---|---|---|---|
-| Q6 | new, in parallel with Q4 (G = Q4 gate, S = BAT−, D = Q4/Q5 drains) | AO3400A | C347475 (already in the BOM) |
-| Q8 | new, in parallel with Q5 (G = Q5 gate, S = GND, D = Q4/Q5 drains) | AO3400A | C347475 |
+| Q6 | new, in parallel with Q4 (G = DW_OD, S = BAT−, D = DW_MID2) | AO3400A | C347475 (already in the BOM) |
+| Q8 | new, in parallel with Q5 (G = DW_OC, S = GND, D = DW_MID2) | AO3400A | C347475 |
+
+Q6 and Q8 have their own drain node, DW_MID2, instead of sharing DW_MID with Q4/Q5. There was no room for them
+next to Q4/Q5, so they sit below the motor switch (see PCB changes), and a DW_MID link between the two places
+would have needed a second wide track across the board. The result is two complete switches side by side
+(Q4 + Q5 and Q6 + Q8), both driven by the same DW01A outputs. Electrically this is the same protection: both
+pairs turn on and off together, and each pair blocks in both directions.
 
 Result *(estimate)*: about 25 mΩ for the pair, so the trip moves to **about 6 A typical, 3 A worst case**. The
 short-circuit trip (1.0–1.7 V) moves above 40 A. The IP5306 has its own output short-circuit cut-off, and VMOT is
 behind Q1, so the board is still protected, but the cell must be one that can deliver that current for 0.3 ms
 (any branded 18650 can).
 
-Keep the drain copper of the four FETs in one wide pour and give both pairs equal trace lengths, so they share
-the current.
+How evenly the two pairs share the current depends on the copper between each pair and BAT− / GND, which is not
+the same for both. This was not calculated. If one pair carries most of it, the trip current falls back towards
+the single-pair figures above, so check it on the prototype: at a steady 3 A load, the drop across Q4 + Q5 and
+across Q6 + Q8 should be within about 30 % of each other.
 
 ## 3. One battery input, and a charge current the cell can take
 
@@ -142,10 +150,11 @@ Keep two battery inputs, the 18650 holder and a Phoenix screw terminal, and drop
 | Ref | Change |
 |---|---|
 | J1 | mark **DNP**. Part field: "do not fit: JST-PH is rated 2 A and the IP5306 charges at 2.1 A" |
-| J3 | stays fitted: Phoenix MPT 0.5 screw terminal (C5188442) on BAT_RAW / BAT−. **Move it next to J1** on the PCB. Description: "use BT1 or J3, never both" |
+| J3 | stays fitted: Phoenix MPT 0.5 screw terminal (C5188442) on BAT_RAW / BAT−, now **next to J1** on the board edge. Description: "use BT1 or J3, never both" |
 
 Only one cell may be connected at a time: either an 18650 in BT1, or a pack wired to J3 that can take a 2 A
-charge. Say so on the silkscreen next to J3 and in the workshop guide. J1's footprint stays on the board.
+charge. The back silkscreen says "BT1 or J3, never both" beside J3; the workshop guide must say it too. J1's
+footprint stays on the board.
 
 ## Parts after the three fixes
 
@@ -155,10 +164,41 @@ charge. Say so on the silkscreen next to J3 and in the workshop guide. J1's foot
 | Fix 2 | Q6, Q8 | – | – |
 | Fix 3 | – | J3 moved next to J1 (PCB) | J1 |
 
-New net names in the schematic: MOT_GD (Q3 drain to R50), DW_OD, DW_OC and DW_MID (the DW01A switch, formerly
-unnamed).
+New net names in the schematic: MOT_GD (Q3 drain to R50), DW_OD, DW_OC, DW_MID (Q4/Q5 drains) and DW_MID2
+(Q6/Q8 drains). DW_OD, DW_OC and DW_MID were unnamed before.
 
 Only R50 (47k) is a new LCSC number; everything else is already in the BOM.
+
+## PCB changes
+
+Made on 21 December 2026 with KiCad 9.0.9. Positions are board coordinates in mm.
+
+| Part | Where |
+|---|---|
+| R50, C77, C78 | in a column right of Q3: (152.6, 129.4), (152.6, 131.6), (152.6, 133.8) |
+| Q6, Q8 | below the motor switch, at (151.55, 142.4) and (156.05, 142.4); drains joined by a 1.2 mm bar |
+| J1 | 2.2 mm to the left, to (114.0, 146.6), with its + / − / LIPO labels |
+| J3 | from the top-right corner to the bottom edge right of J1, at (123.1, 149.35), wire entry facing out like J1 |
+| Q2, R14, R5, R15, C4 | the row moved right to x = 127.0–135.85 to make room for J3 |
+
+Tracks:
+
+- **DW_MID widened from 0.25 mm to 1.2 mm.** This is a fix to the existing board: the Q4–Q5 drain link carries
+  the full battery current, and at 0.25 mm it was the thinnest part of the battery path. DW_MID and DW_MID2 are
+  in the Power net class (0.8 mm minimum).
+- New: MOT_GD, MOT_G and the C77/C78 links (0.3–0.5 mm), DW_OD (87 mm, 6 vias) and DW_OC (46 mm, 2 vias) out
+  to Q6/Q8, BAT− to Q6 (0.8 mm). DW_OD and DW_OC are gate signals, so their length does not matter.
+- Re-routed to make room: MOT_EN (now 68 mm, was 57 mm), one section each of PB_SDA and PB_SCL, and around J1/J3
+  BAT_RAW, BAT−, BAT+, BAT_SENSE, NEO_D6 and the Q2 gate.
+- Three GND stitching vias added where the new tracks cut off small pieces of the GND pour.
+
+DRC with schematic parity: 0 unconnected pads, 0 footprint differences, no clearance, short or dangling-track
+errors. The remaining items were all there before: silkscreen warnings (now 453, was 454), 4 co-located holes
+for the C12/C15, C13/C14, J9/J12 and J10/J13 alternative footprints, and 1 footprint that differs from the
+library.
+
+Still to check by eye in KiCad: the new tracks were placed by a script, so some take longer paths than a person
+would draw (DW_OD most of all). Nothing has been checked against a real 18650 or a stalled motor.
 
 ## Still open from the review
 

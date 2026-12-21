@@ -63662,7 +63662,7 @@
 		)
 		(uuid "da0dbe20-a2b0-47da-84ab-3b5db24001ae")
 	)
-	(label "DW_MID"
+	(label "DW_MID2"
 		(at 543.56 127 0)
 		(effects
 			(font
@@ -63692,7 +63692,7 @@
 		)
 		(uuid "95ff2f59-73fa-4d23-851f-24fff9d719e9")
 	)
-	(label "DW_MID"
+	(label "DW_MID2"
 		(at 568.96 127 0)
 		(effects
 			(font
