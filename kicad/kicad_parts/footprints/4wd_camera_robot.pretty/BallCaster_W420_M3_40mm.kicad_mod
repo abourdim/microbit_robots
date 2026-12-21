@@ -1,0 +1,286 @@
+(footprint "BallCaster_W420_M3_40mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "W420 ball caster, rhomboid body (AliExpress 1005007349337769): 50 x 25 mm diamond base, D15 steel ball, 20 mm tall, M3 holes 40 mm apart. Hung under the board on 2 x M3 x 6.5 mm standoffs, holes 40 mm apart on X. Caster 20 mm tall; on 6.5 mm standoffs the ball meets the floor level with the 43 mm wheels on under-hung N20s (26.5 mm below the board). Origin = caster centre. Mechanical, board only | 2 x M3 holes at (+-20, 0), outline on B.SilkS")
+	(tags "caster ball wheel 2WD M3")
+	(property "Reference" "CST1"
+		(at 0 -12 0)
+		(layer "F.Fab")
+		(uuid "95ed2272-52b0-4687-aeaa-cd8b6abe16ad")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15))))
+	(property "Value" "BallCaster_W420_M3_40mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c63bf160-2e50-4020-864e-3e310ba668b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15))))
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "262ac895-b3c7-4c9c-a74c-b07f240abd2f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15))))
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47b5875c-76f2-4c3c-a4f9-711d367fc5b8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15))))
+	(attr through_hole board_only exclude_from_bom)
+	(fp_circle
+		(center -20 0)
+		(end -17.0 0)
+		(stroke
+			(width 0.05)
+			(type solid))
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "da141733-c335-4436-a633-d39c92cef3cd"))
+	(fp_circle
+		(center 20 0)
+		(end 23.0 0)
+		(stroke
+			(width 0.05)
+			(type solid))
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7670d219-4077-445c-8eab-ba91cb549342"))
+	(fp_circle
+		(center -20 0)
+		(end -17.25 0)
+		(stroke
+			(width 0.12)
+			(type solid))
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "98d9651e-e2f6-4adc-9186-168e56b87836"))
+	(fp_circle
+		(center 20 0)
+		(end 22.75 0)
+		(stroke
+			(width 0.12)
+			(type solid))
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e9ac59de-6bb1-42a4-8e0f-0f7232645df6"))
+	(pad "" np_thru_hole circle
+		(at -20 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0d026c15-a21b-4c89-a1da-3371ec047b37"))
+	(pad "" np_thru_hole circle
+		(at 20 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "4bc4bb35-8a10-4bc8-9a82-4932c72e727a"))
+	(fp_line
+		(start -21.875 -4.635)
+		(end -4.6875 -11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "e5ceceed-84bd-4ac8-94f9-73118c86af32")
+	)
+	(fp_arc
+		(start -4.6875 -11.588)
+		(mid 0 -12.5)
+		(end 4.6875 -11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "d55b5239-7eea-496c-aa17-1002311d6ef9")
+	)
+	(fp_line
+		(start 4.6875 -11.588)
+		(end 21.875 -4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "0aef9939-35c3-455e-81dc-9ab63ebaeaba")
+	)
+	(fp_arc
+		(start 21.875 -4.635)
+		(mid 25 0)
+		(end 21.875 4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "219461c1-4ab3-49fd-8b0a-5ebd85091808")
+	)
+	(fp_line
+		(start 21.875 4.635)
+		(end 4.6875 11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "5542ae17-aba5-435c-8e31-ecdae15f580a")
+	)
+	(fp_arc
+		(start 4.6875 11.588)
+		(mid 0 12.5)
+		(end -4.6875 11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "84111a19-ad28-469e-b2f4-b997a8c94cc0")
+	)
+	(fp_line
+		(start -4.6875 11.588)
+		(end -21.875 4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "4298276e-8eb0-4596-9d1c-b72ba83d87e3")
+	)
+	(fp_arc
+		(start -21.875 4.635)
+		(mid -25 0)
+		(end -21.875 -4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "90178349-1dc4-4465-991c-856e414bb45a")
+	)
+	(fp_line
+		(start -21.875 -4.635)
+		(end -4.6875 -11.588)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "7124e1d5-6d11-4169-93f1-487bf8732863")
+	)
+	(fp_arc
+		(start -4.6875 -11.588)
+		(mid 0 -12.5)
+		(end 4.6875 -11.588)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "3ab448d9-e7f1-4ae7-a7a0-64fd6dfbd4c4")
+	)
+	(fp_line
+		(start 4.6875 -11.588)
+		(end 21.875 -4.635)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "481afddb-a92e-4051-97e2-a2da750f9244")
+	)
+	(fp_arc
+		(start 21.875 -4.635)
+		(mid 25 0)
+		(end 21.875 4.635)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "0df95e78-7b30-411f-a0fb-0fbc8d5006b9")
+	)
+	(fp_line
+		(start 21.875 4.635)
+		(end 4.6875 11.588)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "e15fd20b-dad3-464a-b832-3291a3d44092")
+	)
+	(fp_arc
+		(start 4.6875 11.588)
+		(mid 0 12.5)
+		(end -4.6875 11.588)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "c13485a9-75be-4dfe-8979-31f14995143a")
+	)
+	(fp_line
+		(start -4.6875 11.588)
+		(end -21.875 4.635)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "a250c7ac-9e62-47e2-8f9e-e20ae31e2740")
+	)
+	(fp_arc
+		(start -21.875 4.635)
+		(mid -25 0)
+		(end -21.875 -4.635)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "B.SilkS")
+		(uuid "c9fe12bd-ca55-41d0-9bf5-2634021f3cd8")
+	)
+	(fp_rect
+		(start -25.25 -12.75)
+		(end 25.25 12.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "68abd02e-4259-45ac-a102-725c61e5ebf0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/CASTER.3dshapes/BallCaster_W420_Rhomboid_M3_40mm.step"
+		(offset
+			(xyz 0 0 -8.1))
+		(scale
+			(xyz 1 1 1))
+		(rotate
+			(xyz 0 0 0)))
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/CASTER.3dshapes/Standoff_M3_6.5mm_pair_40mm.wrl"
+		(offset
+			(xyz 0 0 0))
+		(scale
+			(xyz 1 1 1))
+		(rotate
+			(xyz 0 0 0)))
+)
