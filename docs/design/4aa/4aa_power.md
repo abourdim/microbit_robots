@@ -41,7 +41,8 @@ BAT+ ──► R5 470k / R15 150k ──► BAT_SENSE (ADS7830 CH6)
 | Ref | Part | LCSC | Stock |
 |---|---|---|---|
 | BT1 | MYOUNG BH-AA-B5BJ008 4×AA holder, 150 mm lead, PH2.0 plug | C5290187 | yes (200) |
-| J1 | XUNPU WAFER-PH2.0-2PZZ, 2-pin PH vertical (the holder plugs in here) | C5359599 | yes |
+| J1 | JST S2B-PH-K-S, 2-pin PH side entry (the holder plugs in from the rear) | C173752 | yes |
+| J3 | Phoenix MPT 0,5/2-2,54 screw terminal, side entry | C5188442 | yes |
 | F1 | Littelfuse 0440004.WR 4 A 1206 fast SMD fuse, **on the bottom side** (user choice, 21 Dec 2026) | C206971 | **buy** |
 | Q2, Q4 | AO3401A (reverse block, main switch) | C347476 | yes |
 | R14, R10 | 10k gate resistors | C2930231 | yes |
@@ -108,10 +109,14 @@ Things to check:
 
 ## Battery input (rule: always keep the switch, the Phoenix terminal and the JST)
 
-The left column "BATTERY IN" has, from top to bottom:
-* J3 Phoenix MPT 2-pin screw terminal (2.54 mm, LCSC C5188442), wire entry towards the board edge, + on top.
-* J1 JST-PH 2-pin socket (vertical, LCSC C5359599), + on the left.
-* SW1 slide switch SK12D07VG4 (main power cut-off).
+All three sit on the rear edge, behind the micro:bit, and face backwards (user choice, 21 Dec 2026). The rear
+edge of the board was moved back by about 12 mm for them (x 100.4 to 164.4, now ending at y 164.2, still inside
+the two rear sensor arms), because the strip under the micro:bit is full and parts there would block the screws.
+From left to right in the "BATTERY IN" frame:
+* J3 Phoenix MPT 2-pin screw terminal (2.54 mm, LCSC C5188442), wire entry to the rear, + on the left.
+* J1 JST-PH 2-pin side-entry socket (S2B-PH-K-S, LCSC C173752, the original board's part), plug from the rear,
+  + on the left.
+* SW1 slide switch SK12D07VG4 (main power cut-off), lever sticking out at the rear.
 
 J3 and J1 are in parallel on BAT_RAW / GND, both go through the fuse F1, so the AA pack can be screwed or plugged.
 

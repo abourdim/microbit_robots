@@ -149,7 +149,7 @@ def setp(ref,name,val):
     else:
         q=copy.deepcopy(prop(bysref[ref],'Datasheet')); q[1]=name; q[2]=val; bysref[ref].insert(bysref[ref].index(prop(bysref[ref],'Datasheet'))+1,q)
 setp('R15','Value','150k'); setp('R15','LCSC','C286598'); setp('R15','MPN','RS-05K154JT, in stock')
-setp('J1','Value','4xAA in (JST-PH)'); setp('J1','Footprint','Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical'); setp('J1','LCSC','C5359599'); setp('J1','MPN','XUNPU WAFER-PH2.0-2PZZ, in stock')
+setp('J1','Value','4xAA in (JST-PH)'); setp('J1','Footprint','Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal'); setp('J1','LCSC','C173752'); setp('J1','MPN','JST S2B-PH-K-S side entry, in stock')
 # --- new lib symbols
 def load_lib(path,name,newname):
     t=sexp.parse(open(path).read()); s=[x for x in t if isinstance(x,list) and x[0]=='symbol' and x[1]==name][0]
