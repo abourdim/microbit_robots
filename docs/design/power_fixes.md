@@ -1,0 +1,180 @@
+# Power section fixes
+
+Written 21 December 2026, after a review of the board as built in
+[ip5306_study.md](ip5306_study.md) section 6. Three problems, each with a fix sized below.
+
+**Status (21 December 2026):** all three fixes are in the schematic (ERC clean). The PCB is not updated yet:
+R50, C77, C78, Q6 and Q8 still have to be placed and routed, and J3 moved next to J1.
+
+Figures marked *(estimate)* are hand calculations, not measurements. Thresholds come from the datasheets listed
+under Sources; DW01A values differ between makers, so the range is given.
+
+## 1. Soft start for the motor switch Q1
+
+### Problem
+
+When the micro:bit sets MOT_EN, Q3 pulls the gate of Q1 straight to GND and Q1 connects BAT+ to VMOT at once.
+VMOT carries C12 + C13 (2 × 4700 µF = 9.4 mF; 20 mF with the C14/C15 option). The only things limiting the
+current are the cell, Q2, Q4/Q5, Q1 and the capacitor ESR, about 0.15–0.2 Ω in all *(estimate)*:
+
+| | Value *(estimate)* |
+|---|---|
+| Peak current | 15–20 A |
+| Time constant | about 2 ms (9.4 mF × 0.2 Ω) |
+| BAT+ at the peak | about 1 V (3.7 V − 18 A × 0.16 Ω) |
+
+BAT+ is the IP5306 battery input, so the 5 V rail and the micro:bit can drop out every time the motors are
+turned on. The DW01A may also trip: the current stays above its over-current level (≈ 3 A, see fix 2) for about
+4 ms, and the drop across Q4/Q5 at the peak (≈ 0.9 V) is close to the lowest short-circuit threshold (1.0 V).
+
+### Fix
+
+Slow Q1 down with a gate-drain (Miller) capacitor, so VMOT rises at a set rate and the current into the bulk
+capacitors stays below 1 A. A gate-source capacitor keeps Q1 off when a cell is put in.
+
+```
+BAT+ ─────────┬──────────┬───────── Q1 source
+              │          │
+            R8 470k   C78 10 µF
+              │          │
+MOT_G ────────┴──────────┴───────── Q1 gate ──── C77 1 µF ──── VMOT (Q1 drain)
+  │
+ R50 47k
+  │
+ Q3 drain   (Q3 gate = MOT_EN, Q3 source = GND, unchanged)
+```
+
+| Ref | Change | Value | LCSC |
+|---|---|---|---|
+| R8 | value | 100k → **470k** | C17709 (already in the BOM) |
+| R50 | new, between Q3 drain and MOT_G | **47k** 0805 | C17713 (check) |
+| C77 | new, MOT_G to VMOT | **1 µF** 0805 | C344178 (already in the BOM) |
+| C78 | new, MOT_G to BAT+ | **10 µF** 0805 | C386085 (already in the BOM) |
+
+Place C77, C78 and R50 next to Q1; the Q3 drain trace now ends at R50.
+
+### How it behaves *(estimate)*
+
+While Q1 turns on, its gate sits at about BAT+ − 1.4 V and the current through R50 flows into C77, so VMOT rises
+at (current in R50 − current in R8) / 1 µF. The current into the bulk capacitors is 9.4 mF × that rate.
+
+| Cell | VMOT rise rate | Current into C12 + C13 | Ramp time |
+|---|---|---|---|
+| 3.0 V | 31 V/s | 0.29 A | ≈ 100 ms |
+| 3.7 V | 46 V/s | 0.43 A | ≈ 80 ms |
+| 4.2 V | 57 V/s | 0.54 A | ≈ 75 ms |
+
+With the 20 mF option the current roughly doubles (≤ 1.1 A), still under the DW01A level.
+
+- **Turn-on:** about 0.25 s before VMOT starts to rise, 80 ms of ramp, and Q1 fully on (Vgs past −2.5 V) about
+  0.75 s after MOT_EN goes high. At the end Vgs = −0.91 × BAT+ (−2.7 V on an empty cell), so Q1 stays below
+  85 mΩ.
+- **Cell put in:** C78 and C77 divide the step, so Vgs ≈ −BAT+ × 1/11 = −0.38 V at 4.2 V, under the AO3401A's
+  lowest threshold (−0.5 V). Q1 stays off.
+- **Turn-off:** slow, about 5 s (470k × 11 µF). Q1 passes through its resistive region on the way, so the
+  motors must already be stopped. When the robot is switched off this happens by itself: the PCA9685 loses
+  power and the L9110S inputs are pulled low by R29–R37.
+- **Heat in Q1 during the ramp:** about 0.4 A × 1.9 V ≈ 0.8 W for 80 ms, within the AO3401A's ratings.
+
+Firmware:
+
+1. Set MOT_EN high, then wait **1 s** before driving the motors.
+2. Stop all motors (PCA9685 channels 0–7 at 0) **before** setting MOT_EN low.
+
+### Simpler fallback
+
+Fit one 470–1000 µF capacitor on VMOT instead of C12 + C13, with no new parts. The motors no longer share a rail
+with the logic, so they do not need 9.4 mF. The peak current is the same, but it lasts about 0.2 ms instead of
+2 ms, and the 536 µF on VSYS should ride through it. It is less certain than the soft start, so test it on a
+prototype first.
+
+## 2. Raise the DW01A over-current trip
+
+### Problem
+
+The DW01A cuts the battery when the drop across Q4 + Q5 passes 150 mV (120–180 mV) for 10–20 ms. With one
+AO3400A on each side (≤ 32 mΩ at 4.5 V, ≤ 48 mΩ at 2.5 V; gate drive = cell voltage):
+
+| | Q4 + Q5 | Trip current |
+|---|---|---|
+| Typical, full cell | ≈ 50 mΩ | ≈ 3 A |
+| Worst, empty cell, warm FETs | ≈ 80 mΩ | ≈ 1.5 A |
+| Best | ≈ 44 mΩ | ≈ 4 A |
+
+The IP5306 alone can draw up to about 4 A from the cell at full 5 V output, and the motors add 0.3 A running
+and 2–3 A stalled. Bright NeoPixels and a stalled motor will cut the whole robot off, especially on a low cell.
+
+### Fix
+
+Put a second AO3400A in parallel with each of Q4 and Q5. No SOT-23 part on LCSC was found with much lower
+resistance (the best, DMN2300U-VB, is 22 mΩ at 4.5 V), so doubling the existing part is the simplest choice.
+
+| Ref | Change | Value | LCSC |
+|---|---|---|---|
+| Q6 | new, in parallel with Q4 (G = Q4 gate, S = BAT−, D = Q4/Q5 drains) | AO3400A | C347475 (already in the BOM) |
+| Q8 | new, in parallel with Q5 (G = Q5 gate, S = GND, D = Q4/Q5 drains) | AO3400A | C347475 |
+
+Result *(estimate)*: about 25 mΩ for the pair, so the trip moves to **about 6 A typical, 3 A worst case**. The
+short-circuit trip (1.0–1.7 V) moves above 40 A. The IP5306 has its own output short-circuit cut-off, and VMOT is
+behind Q1, so the board is still protected, but the cell must be one that can deliver that current for 0.3 ms
+(any branded 18650 can).
+
+Keep the drain copper of the four FETs in one wide pour and give both pairs equal trace lengths, so they share
+the current.
+
+## 3. One battery input, and a charge current the cell can take
+
+### Problem
+
+BT1 (18650 holder), J1 (JST-PH) and J3 (screw terminal) are all fitted and all connect to BAT_RAW / BAT−.
+
+- **Two cells at once:** a cell in BT1 and a pack in J1 or J3 are joined directly. If their charge differs, one
+  charges the other with no limit.
+- **Charge current:** the IP5306 charges at about 2.1 A. That suits an 18650 (0.6–1 C) but is 2 C or more for a
+  small LiPo on J1. The IP5306-I2C can lower it over I2C (sources disagree on the register, 0x24 or 0x01), but its registers reset whenever it powers down,
+  after a battery change, or after a DW01A trip. Firmware cannot make a safe charge current stick.
+- **Connector rating:** JST-PH is rated 2 A. The robot can draw more than that from the cell, more so after fix 2.
+
+### Fix
+
+Keep two battery inputs, the 18650 holder and a Phoenix screw terminal, and drop the JST:
+
+| Ref | Change |
+|---|---|
+| J1 | mark **DNP**. Part field: "do not fit: JST-PH is rated 2 A and the IP5306 charges at 2.1 A" |
+| J3 | stays fitted: Phoenix MPT 0.5 screw terminal (C5188442) on BAT_RAW / BAT−. **Move it next to J1** on the PCB. Description: "use BT1 or J3, never both" |
+
+Only one cell may be connected at a time: either an 18650 in BT1, or a pack wired to J3 that can take a 2 A
+charge. Say so on the silkscreen next to J3 and in the workshop guide. J1's footprint stays on the board.
+
+## Parts after the three fixes
+
+| | Added | Changed | Not fitted |
+|---|---|---|---|
+| Fix 1 | R50, C77, C78 | R8 100k → 470k | – |
+| Fix 2 | Q6, Q8 | – | – |
+| Fix 3 | – | J3 moved next to J1 (PCB) | J1 |
+
+New net names in the schematic: MOT_GD (Q3 drain to R50), DW_OD, DW_OC and DW_MID (the DW01A switch, formerly
+unnamed).
+
+Only R50 (47k) is a new LCSC number; everything else is already in the BOM.
+
+## Still open from the review
+
+Not covered here: U4 (AP2112K) heat now that it drops 5 V to 3.3 V, the VSYS_SENSE divider reading full scale at
+5 V (R23 → 6.8k would fix it), and the micro:bit USB powering the +3V3 rail when the robot is off.
+
+## Sources
+
+- AO3400A and AO3401A datasheets, Alpha & Omega:
+  [AO3400A](https://www.aosmd.com/res/datasheets/AO3400A.pdf),
+  [AO3401A](https://aosmd.com/sites/default/files/res/data_sheets/AO3401A.pdf)
+- DW01A datasheets (thresholds and delays vary by maker):
+  [uElectronics copy](https://uelectronics.com/wp-content/uploads/2021/05/Datasheet-DW01A.pdf),
+  [DW01-G](https://www.mikrocontroller.net/attachment/200783/DW01-G-DS-10_EN.pdf)
+- IP5306 charge current, battery current and register behaviour:
+  [done.land IP5306](https://done.land/components/power/powersupplies/battery/chargers/charge-discharge/ip5306/),
+  [done.land IP5306-I2C](https://done.land/components/power/powersupplies/battery/chargers/charge-discharge/ip5306/ip5306i2c/),
+  [Linux ip5xxx_power IP5306 patch](https://lkml.iu.edu/hypermail/linux/kernel/2411.2/03243.html)
+- Low-resistance SOT-23 search: [DMN2300U-VB (C29778956)](https://www.lcsc.com/product-detail/C29778956.html)
