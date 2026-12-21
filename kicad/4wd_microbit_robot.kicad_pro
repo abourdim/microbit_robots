@@ -119,7 +119,7 @@
         "max_error": 0.005,
         "min_clearance": 0.15,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -545,6 +545,24 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Motor",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -559,18 +577,10 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/BAT-"
-      },
-      {
-        "netclass": "Power",
         "pattern": "/BAT_RAW"
       },
       {
-        "netclass": "Power",
-        "pattern": "VBUS"
-      },
-      {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J5-Pin_1)"
       },
       {
@@ -578,35 +588,31 @@
         "pattern": "VMOT"
       },
       {
-        "netclass": "Power",
-        "pattern": "Net-(U2-SW)"
-      },
-      {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J5-Pin_2)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J7-Pin_1)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J7-Pin_2)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J14-Pin_1)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J14-Pin_2)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J16-Pin_1)"
       },
       {
-        "netclass": "Power",
+        "netclass": "Motor",
         "pattern": "Net-(J16-Pin_2)"
       },
       {
@@ -618,8 +624,20 @@
         "pattern": "+3V3"
       },
       {
-        "netclass": "USB",
-        "pattern": "/USB_D*"
+        "netclass": "Power",
+        "pattern": "/BAT_FUSED"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/BAT_PROT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/CELL_MID"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/BUCK_SW"
       }
     ]
   },
