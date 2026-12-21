@@ -41,6 +41,27 @@ def seg_rects(d):
     return [rect_of(d)] if d.GetShape()==pcbnew.SHAPE_T_SEGMENT else []
 for d in lines: obst+=seg_rects(d)
 obst.append([hx0,hy0,hx1,hy1])
+
+# regenerate pin labels for parts whose old labels did not survive the move
+for r,cfg in P.get('pin_labels',{}).items():
+    f=fps[r]; names=cfg['names']; kill=set(names)|set(cfg.get('kill',[]))
+    c=f.GetBoundingBox(False); bx0,by0,bx1,by1=M(c.GetLeft())-6,M(c.GetTop())-3,M(c.GetRight())+6,M(c.GetBottom())+3
+    for d in list(b.GetDrawings()):
+        if isinstance(d,pcbnew.PCB_TEXT) and d.GetLayer()==pcbnew.F_SilkS and d.GetText() in kill:
+            x,y=M(d.GetPosition().x),M(d.GetPosition().y)
+            if bx0<x<bx1 and by0<y<by1: b.Delete(d)
+    for p in f.Pads():
+        n=int(p.GetNumber()) if p.GetNumber().isdigit() else None
+        if not n or n>len(names): continue
+        t=pcbnew.PCB_TEXT(b); t.SetText(names[n-1]); t.SetLayer(pcbnew.F_SilkS)
+        t.SetTextSize(pcbnew.VECTOR2I(FM(0.7),FM(0.7))); t.SetTextThickness(FM(0.12))
+        t.SetHorizJustify(pcbnew.GR_TEXT_H_ALIGN_LEFT)
+        t.SetPosition(pcbnew.VECTOR2I(p.GetPosition().x+FM(cfg.get('dx',1.3)),p.GetPosition().y)); b.Add(t)
+        obst.append(rect_of(t))
+    if cfg.get('title'):
+        t=pcbnew.PCB_TEXT(b); t.SetText(cfg['title']); t.SetLayer(pcbnew.F_SilkS)
+        t.SetTextSize(pcbnew.VECTOR2I(FM(0.8),FM(0.8))); t.SetTextThickness(FM(0.14)); t.SetTextAngleDegrees(90)
+        t.SetPosition(pcbnew.VECTOR2I(FM(cfg['title_xy'][0]),FM(cfg['title_xy'][1]))); b.Add(t); obst.append(rect_of(t))
 placed=[]; fails=[]
 def fits(r):
     return not any(ov(r,o) for o in obst+placed)

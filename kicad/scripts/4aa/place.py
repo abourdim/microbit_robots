@@ -6,6 +6,7 @@ FM=pcbnew.FromMM; M=pcbnew.ToMM
 STD='/usr/share/kicad/footprints/'; LOC='/w/4wd_microbit_robot_4aa/kicad/kicad_parts/footprints/4wd_camera_robot.pretty'
 fps={f.GetReference():f for f in b.GetFootprints()}
 orig={r:(M(f.GetPosition().x),M(f.GetPosition().y)) for r,f in fps.items()}
+orig_rot={r:f.GetOrientationDegrees() for r,f in fps.items()}
 # 1. remove tracks, vias
 for t in list(b.GetTracks()): b.Delete(t)
 for z in list(b.Zones()):
@@ -84,6 +85,21 @@ for d in list(b.GetDrawings()):
             dx,dy=moved[r]; d.Move(pcbnew.VECTOR2I(FM(dx),FM(dy)))
 for d in list(b.GetDrawings()):
     if isinstance(d,pcbnew.PCB_TEXT) and d.GetText() in P.get('drop_texts',[]): b.Delete(d)
+
+# texts that follow a part over a region, and renames
+for r,(x0,y0,x1,y1) in P.get('text_follow',{}).items():
+    if r not in moved: continue
+    dx,dy=moved[r]
+    for d in list(b.GetDrawings()):
+        if isinstance(d,pcbnew.PCB_TEXT):
+            x,y=M(d.GetPosition().x),M(d.GetPosition().y)
+            if x0<x<x1 and y0<y<y1:
+                ox,oy=orig[r]; dr=P['place'][r][2]-orig_rot[r]
+                if dr: d.Rotate(pcbnew.VECTOR2I(FM(ox),FM(oy)),pcbnew.EDA_ANGLE(dr,pcbnew.DEGREES_T))
+                d.Move(pcbnew.VECTOR2I(FM(dx),FM(dy)))
+for d in list(b.GetDrawings()):
+    if isinstance(d,pcbnew.PCB_TEXT) and d.GetText() in P.get('text_rename',{}):
+        d.SetText(P['text_rename'][d.GetText()])
 # 7. group frames + labels on F.SilkS (tagged via a dedicated group name)
 for gname,refs,lab in P.get('groups_place',[]):
     xs0=[];ys0=[];xs1=[];ys1=[]
