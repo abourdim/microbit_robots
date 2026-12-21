@@ -24750,7 +24750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Phoenix screw terminal, battery input next to J1: use BT1 or J3, never both"
 			(at 471.17 48.26 0)
 			(effects
 				(font
@@ -50942,7 +50942,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "470k"
 			(at 749.02 48.99 0)
 			(effects
 				(font
@@ -50968,7 +50968,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
 			(at 744.22 46.99 0)
 			(effects
 				(font
@@ -50977,7 +50977,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "C17709"
 			(at 744.22 46.99 0)
 			(effects
 				(font
@@ -50995,7 +50995,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0805W8F1003T5E"
+		(property "MPN" "0805W8F4703T5E 1 %"
 			(at 744.22 46.99 0)
 			(effects
 				(font
@@ -51802,7 +51802,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 568.96 125.815 0)
+			(at 568.96 123.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51918,7 +51918,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fa06eb58-1223-40f3-bd31-1c268ea8cc36")
 		(property "Reference" "J1"
 			(at 488.96 36.83 0)
@@ -51981,7 +51981,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "S2B-PH-K-S, in stock; fit instead of BT1"
+		(property "MPN" "S2B-PH-K-S; do not fit: JST-PH is rated 2 A and the IP5306 charges at 2.1 A"
 			(at 487.68 35.56 0)
 			(effects
 				(font
@@ -62322,7 +62322,7 @@
 		)
 		(uuid "35abd6d3-ee6e-4ecb-8b90-1b2ca0e15c29")
 	)
-	(label "MOT_G"
+	(label "MOT_GD"
 		(at 736.6 91.44 0)
 		(effects
 			(font
@@ -62342,7 +62342,7 @@
 		)
 		(uuid "984bbf96-dd13-4021-8efb-e24cfeac639b")
 	)
-	(text "Q1 connects the cell (BAT+) to the 4 motor drivers (VMOT)\nwhen the micro:bit sets XL9535 P07 (MOT_EN) high. R17 keeps it off at power-up."
+	(text "Q1 connects the cell (BAT+) to the 4 motor drivers (VMOT)\nwhen the micro:bit sets XL9535 P07 (MOT_EN) high. R17 keeps it off at power-up.\nR50 + C77 + C78 soft start: VMOT ramps in about 80 ms (under 0.6 A into C12/C13).\nFirmware: wait 1 s after MOT_EN before driving the motors; stop them before MOT_EN goes low."
 		(exclude_from_sim no)
 		(at 716.25 112.4 0)
 		(effects
@@ -62967,6 +62967,740 @@
 			(justify left bottom)
 		)
 		(uuid "a03f49fc-2d27-4177-8cdd-c5bde9976cb7")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 762 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ad5527a3-8c00-4c7d-a27c-452a23840b3a")
+		(property "Reference" "R50"
+			(at 766.3 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 766.8 99.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 soft start: gate current (VMOT ramps in about 80 ms)"
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17713"
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F4702T5E"
+			(at 762 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4b7e9893-d2af-4a60-b206-23f7f4174511")
+		)
+		(pin "2"
+			(uuid "cf55ec2e-efa8-42d8-9d74-c72de5cdef4f")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "MOT_GD"
+		(at 762 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c21671e3-054f-4c6d-8214-e3dd8c3017ee")
+	)
+	(label "MOT_G"
+		(at 762 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b11ae43b-5f5f-4781-9668-211522b35e26")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 762 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "61c9746d-3975-4d37-a2cf-02e61c229107")
+		(property "Reference" "C77"
+			(at 757.2 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1µF"
+			(at 757.2 48.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 soft start: gate-drain (Miller) capacitor"
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C344178"
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TCC0805X7R105K500DTS, in stock"
+			(at 762 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3cc2aa78-cebb-4997-a6e6-f197eb83b48b")
+		)
+		(pin "2"
+			(uuid "977b4889-e94d-4978-bdd6-f6152a696f6d")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "C77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 762 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be6c378b-bbe5-456a-9f9c-478f5de42019")
+		(property "Reference" "#PWR0352"
+			(at 762 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VMOT"
+			(at 762 36.745 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 762 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 762 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 762 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c5c61b3-cfef-4e4b-99d2-8e855088d273")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0352")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "MOT_G"
+		(at 762 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99e0cb39-36e9-4cf4-a916-894ec8c869ff")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 777.24 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5d003ab8-0293-4e79-81fb-ca8cc7718f38")
+		(property "Reference" "C78"
+			(at 777.24 36.965 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10µF"
+			(at 772.44 48.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 soft start: keeps Q1 off when a cell is put in"
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C386085"
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
+			(at 777.24 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c50e4a0-9309-4219-87f2-395984079fa5")
+		)
+		(pin "2"
+			(uuid "59818889-a936-4398-9c8e-8ec06cf1cb21")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "C78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "BAT+"
+		(at 777.24 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0307857-d513-443c-9cb6-13040cb98484")
+	)
+	(label "MOT_G"
+		(at 777.24 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1707ffc1-2482-4d71-9344-e15a4d6eefbc")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 541.02 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9d0baa71-6a62-4e00-be2c-14a66ca1c13f")
+		(property "Reference" "Q6"
+			(at 539.75 125.865 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 531.84 134.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "in parallel with Q4 (discharge switch)"
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C347475"
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 541.02 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5a0d147b-6557-46bd-8144-2da98c11f5ec")
+		)
+		(pin "3"
+			(uuid "ed83087f-be78-498a-be0a-4b08cf07d09e")
+		)
+		(pin "2"
+			(uuid "f9002ebb-007a-4a4d-8449-bf159ef2cc20")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 566.42 132.08 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0c1a2801-aa86-4a92-8e52-7038bc9f9bf1")
+		(property "Reference" "Q8"
+			(at 565.15 125.865 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 573.06 134.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "in parallel with Q5 (charge switch)"
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C347475"
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 566.42 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "56d8f511-03d7-43de-90e0-3d800c944469")
+		)
+		(pin "3"
+			(uuid "689b0983-c29b-49c0-81c4-5f70eae5ecb2")
+		)
+		(pin "2"
+			(uuid "15253688-0a4d-4348-906c-ef76cd4cd734")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 568.96 137.16 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e34601e8-323e-4e3a-90b5-34802bb6371a")
+		(property "Reference" "#PWR0353"
+			(at 568.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 576.36 137.16 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 568.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 568.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 568.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b6d38b68-7169-44f7-99e9-35cce3594f7e")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0353")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "DW_OD"
+		(at 535.94 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a185f76f-99db-4ed9-8eb7-7fb214ea6ca9")
+	)
+	(label "DW_OC"
+		(at 561.34 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5926813f-329e-4c26-bec6-3ec600fb58b2")
+	)
+	(label "DW_MID"
+		(at 543.56 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25fb9006-bfea-4e15-aeaf-08d73416dd27")
+	)
+	(label "DW_OD"
+		(at 535.94 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da0dbe20-a2b0-47da-84ab-3b5db24001ae")
+	)
+	(label "DW_MID2"
+		(at 543.56 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b0fade16-ee75-42c0-81f0-154b375c44df")
+	)
+	(label "BAT-"
+		(at 543.56 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be53c27c-529b-49e1-9b97-24b1837cb98b")
+	)
+	(label "DW_OC"
+		(at 561.34 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "95ff2f59-73fa-4d23-851f-24fff9d719e9")
+	)
+	(label "DW_MID2"
+		(at 568.96 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3c5077ff-89d7-4c3e-897f-271474efc382")
 	)
 	(sheet_instances
 		(path "/"
