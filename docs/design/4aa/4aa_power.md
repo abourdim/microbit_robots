@@ -1,0 +1,98 @@
+# 4 × AA variant: power section and placement
+
+Variant of [`4wd_microbit_robot`](https://github.com/abourdim/4wd_microbit_robot) (commit 3a4a080) that runs on
+**4 AA cells (alkaline 1.5 V or NiMH 1.2 V)** instead of one 18650 cell. Same rules as the 2S variant: simple power
+chain, battery charged (or replaced) off the board, battery level read by the ADS7830, all parts on top, grouped by
+function inside silkscreen frames, hand-solderable parts, LCSC parts only, from the workshop stock where possible.
+
+Status (21 December 2026): **placement proposal, not routed.** The schematic in this repo is still the 1-cell one
+and gets updated after the placement is approved. Figures marked *(estimate)* are not measured.
+
+## 1. Pack voltage
+
+| Cells | Full | Nominal | Empty (stop) |
+|---|---|---|---|
+| 4 × alkaline | 6.4 V (fresh, no load) | 6.0 V | 4.4 V (1.1 V/cell) |
+| 4 × NiMH | 5.6 V (off the charger) | 4.8 V | 4.4 V (1.1 V/cell) |
+
+So the pack is **4.4–6.4 V**: sometimes above and sometimes below 5 V.
+
+## 2. Power chain (chosen 21 Dec 2026: TPS565208 buck, as on the 2S board)
+
+```
+4×AA holder BT1 ──lead──► J1 (JST-PH) ──► F1 4 A ──► Q2 AO3401A (reverse block) ──► Q4 AO3401A ──► BAT+ (4.4–6.4 V)
+                                                                                   gate ◄── SW1 slide switch (ON = gate to GND)
+BAT+ ──► Q1 AO3401A (MOT_EN, as before) ──► VMOT ──► 4 × L9110S ──► N20 motors
+BAT+ ──► U2 TPS565208 + L1 4.7 µH ──► VSYS 5 V ──► servos, 40 NeoPixels, U13, PWM header
+                                       VSYS ──► U4 AP2112K-3.3 ──► +3V3 ──► micro:bit, logic
+BAT+ ──► R5 470k / R15 150k ──► BAT_SENSE (ADS7830 CH6)
+```
+
+* **Above ~5.4 V** in, VSYS is a steady 5 V.
+* **Below that** the buck runs at its maximum duty cycle and VSYS follows the pack, about 0.85–0.9 × V_pack
+  *(estimate)*: ≈ 4.3 V at a 4.8 V NiMH pack. Servos and NeoPixels are fine there (NeoPixels need ≥ 3.5 V).
+  AP2112K still gives 3.3 V down to ≈ 3.6 V on VSYS.
+* The TPS565208 needs **≥ 4.5 V in**, so the board stops at about 1.12 V per cell. That is the end of a NiMH
+  cell anyway; an alkaline cell still has some charge left at that point (most of it is used by 1.1 V under load).
+* A true buck-boost would give 5 V right to empty, but the parts that do 2 A+ are QFN packages, not hand-solderable
+  and not in stock (option turned down 21 Dec 2026).
+
+### Parts (power section only)
+
+| Ref | Part | LCSC | Stock |
+|---|---|---|---|
+| BT1 | MYOUNG BH-AA-B5BJ008 4×AA holder, 150 mm lead, PH2.0 plug | C5290187 | yes (200) |
+| J1 | XUNPU WAFER-PH2.0-2PZZ, 2-pin PH vertical (the holder plugs in here) | C5359599 | yes |
+| F1 | Littelfuse 0440004.WR 4 A 1206 fast fuse | C206971 | **buy** |
+| Q2, Q4 | AO3401A (reverse block, main switch) | C347476 | yes |
+| R14, R10 | 10k gate resistors | C2930231 | yes |
+| SW1 | SK12D07VG4 slide switch (carries gate current only) | C393937 | yes |
+| U2 | TI TPS565208, SOT-23-6 | C2650336 | yes (5) |
+| L1 | Bourns SRP7028A-4R7M 4.7 µH | C840529 | yes |
+| C2, C6 | 22 µF 25 V 0805 (buck input; C3 is a third one on BAT+) | C45783 | yes |
+| C71, C72 | 22 µF 10 V 0805 (buck output) | C29277 | yes |
+| C73 | 100 nF (boot, VBST–SW) | C314285 | yes |
+| R13 / R18 | 51k / 9.1k feedback, 0.76 V × (1 + 51/9.1) ≈ 5.02 V | C325782 / C325830 | yes |
+| R19 | 100k EN pull-up to BAT+ | C149504 | yes |
+| R15 | changed 470k → **150k** (BAT_SENSE: 6.4 V → 1.55 V at the ADC) | C286598 | yes |
+
+Removed from the 1-cell board: 18650 holder, IP5306-I2C (U2) and its L1/R45–R49/C2/C71–C75, DW01A (U3) with
+Q4/Q5/R18/R19/C6, USB-C charge port J2 and its CC resistors, screw terminal J3, 12 × 12 POWER button SW1, the
+duplicate top-side QR code G2 (G1 on the bottom stays). C8 and C10 (second 100 nF and 22 µF on the LDO) are
+dropped to make room; C7 10 µF and C9 22 µF stay.
+
+Things to check:
+* **Holder size**: 62 × 58 × 15 mm assumed for BH-AA-B5BJ008. Measure one from stock before ordering boards.
+* **Holder plug polarity**: LCSC calls the plug a "reverse connector". Q2 protects the board if it is wired the
+  other way, but check with a meter and mark the + side.
+* Bulk caps C12–C15 on VMOT are 16 V parts: fine at 6.4 V.
+
+## 3. Firmware changes
+
+1. Remove the IP5306 I²C set-up.
+2. Battery: V_pack = ADC_V × (470 + 150) / 150. Levels: alkaline full 6.4 V / NiMH full 5.6 V, warn 4.8 V,
+   stop motors 4.6 V, everything off 4.4 V. Show the level per cell (V_pack / 4) on the LED matrix.
+3. Motors: the 3 V N20 motors see up to 6.4 V. Cap PWM at about 50 % with 3 V motors, or fit 6 V N20 motors
+   and cap at 100 %.
+4. Keep the 25 % NeoPixel brightness cap.
+
+## 4. Placement (proposal, waiting for approval)
+
+![placement](placement_4aa.png)
+
+* The holder lies flat on top in the middle of the board (x 101–163, y 51.5–109.5 mm), held by **two zip ties**
+  through four 2.5 × 5 mm slots. It ends 0.8 mm before the micro:bit outline: the micro:bit sits on 10 mm
+  standoffs and the holder is about 15 mm tall, so they must not overlap.
+* About 45 parts that were under the holder area moved: the I²C mux to the front strip, the front motor drivers
+  beside the holder, buttons/IMU/NeoPixel driver on the right strip, battery plug and switch on the left strip,
+  and the 5 V buck, ADC, PWM, I/O expander, motor switch, 3V3 LDO and power path under the micro:bit (as the
+  IP5306 was on the 1-cell board).
+* All parts on top except the 20 NeoPixels under the wheels and the G1 QR code, which are on the bottom by design
+  on the original board.
+* DRC: no clearance or courtyard errors; 499 unconnected items (the board is not routed).
+
+Still to do after approval: silkscreen tidy (a few group frames still touch or overlap under the micro:bit,
+some labels need moving), the schematic and BOM update, then routing.
+
+Scripts: `kicad/scripts/4aa/` (`place.py` applies `layout.json` to the 1-cell board, `fit.py` places reference
+designators and draws the group frames; run with KiCad 9's Python).

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "4wd_camera_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/symbols/4wd_camera_robot.kicad_sym")(options "")(descr "Project symbols"))
+)
