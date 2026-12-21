@@ -8,8 +8,8 @@
 * Battery level on the ADS7830 (CH6).
 * All parts on top, grouped by function, hand-solderable, LCSC parts from the workshop stock where possible.
 
-Status: **placement proposal, not routed yet.** The schematic is still the one of the 1-cell board and is updated
-after the placement is approved.
+Status (21 Dec 2026): **routed, DRC clean (0 errors, 0 unconnected), schematic updated (ERC 0 errors).**
+Not yet fabricated. See the routing section of the design note for what to check before ordering.
 
 Design note: [docs/design/4aa/4aa_power.md](docs/design/4aa/4aa_power.md)
 

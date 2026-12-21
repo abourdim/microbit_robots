@@ -5,8 +5,7 @@ Variant of [`4wd_microbit_robot`](https://github.com/abourdim/4wd_microbit_robot
 chain, battery charged (or replaced) off the board, battery level read by the ADS7830, all parts on top, grouped by
 function inside silkscreen frames, hand-solderable parts, LCSC parts only, from the workshop stock where possible.
 
-Status (21 December 2026): **placement proposal, not routed.** The schematic in this repo is still the 1-cell one
-and gets updated after the placement is approved. Figures marked *(estimate)* are not measured.
+Status (21 December 2026): **routed and DRC clean, schematic updated.** Not fabricated yet. Figures marked *(estimate)* are not measured.
 
 ## 1. Pack voltage
 
@@ -89,10 +88,25 @@ Things to check:
   IP5306 was on the 1-cell board).
 * All parts on top except F1 (SMD fuse, moved to the bottom on request), and the 20 NeoPixels under the wheels and
   the G1 QR code, which are on the bottom by design on the original board.
-* DRC: no clearance or courtyard errors; 499 unconnected items (the board is not routed).
+* DRC before routing: no clearance or courtyard errors.
 
-Still to do after approval: silkscreen tidy (a few group frames still touch or overlap under the micro:bit,
-some labels need moving), the schematic and BOM update, then routing.
+## Routing (21 December 2026)
+
+* Signals autorouted with Freerouting 1.9 (GND left to the pours), then a second rip-up pass. The last few
+  connections and the GND links in dense spots were made with a small grid router
+  (`kicad/scripts/4aa/routing/lroute.py`).
+* GND: pours on both layers, about 340 stitching vias on a 3 mm grid plus short links for pads the pours could
+  not reach. SMD pads connect solid to the pour, THT pads keep thermal reliefs (easier hand soldering).
+* The exposed-copper art on the back (B.Mask openings) moved 15 mm right / 24 mm up so no track runs under it.
+* Copper-to-edge clearance lowered from 0.5 to 0.4 mm: the zip-tie slots of the holder narrow the corridor on the
+  right side. JLCPCB asks for 0.3 mm, so this is still inside their rules.
+* Schematic: power section redrawn for 4xAA (F1, Q2, Q4/SW1/R10, TPS565208 buck), ERC 0 errors, board and
+  schematic in parity.
+* DRC (`drc_routed.rpt`): 0 errors, 0 unconnected. Remaining warnings: the alternate electrolytic footprints
+  (C12/C15, C13/C14) share holes on purpose, SW1's two metal tabs are tied to GND on the board but have no pin in
+  the symbol, and silkscreen cosmetics inherited from the original board.
+
+Before ordering: measure the holder (62 x 58 x 15 mm assumed) and check the plug polarity with a meter.
 
 Scripts: `kicad/scripts/4aa/` (`place.py` applies `layout.json` to the 1-cell board, `fit.py` places reference
 designators and draws the group frames; run with KiCad 9's Python).

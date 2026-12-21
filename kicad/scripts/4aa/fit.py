@@ -104,8 +104,20 @@ for gname,refs,lab in P.get('groups',[]):
         if f.Reference().IsVisible(): xs.append(rect_of(f.Reference()))
     m=0.3
     x0,y0,x1,y1=min(a[0] for a in xs)-m,min(a[1] for a in xs)-m,max(a[2] for a in xs)+m,max(a[3] for a in xs)+m
+    frames.append((gname,[x0,y0,x1,y1]))
+# split overlapping frames along the axis of smaller overlap, 0.4 mm apart
+for _ in range(4):
+  for i_,(g1,a) in enumerate(frames):
+    for g2,c in frames[i_+1:]:
+        if not ov(a,c,0.2): continue
+        ox=min(a[2],c[2])-max(a[0],c[0]); oy=min(a[3],c[3])-max(a[1],c[1])
+        if ox<=oy:
+            L_,R_=(a,c) if a[0]+a[2]<c[0]+c[2] else (c,a); m_=(L_[2]+R_[0])/2; L_[2]=m_-0.2; R_[0]=m_+0.2
+        else:
+            T_,B_=(a,c) if a[1]+a[3]<c[1]+c[3] else (c,a); m_=(T_[3]+B_[1])/2; T_[3]=m_-0.2; B_[1]=m_+0.2
+for gname,(x0,y0,x1,y1) in frames:
     sh=pcbnew.PCB_SHAPE(b); sh.SetShape(pcbnew.SHAPE_T_RECT); sh.SetStart(pcbnew.VECTOR2I(FM(x0),FM(y0))); sh.SetEnd(pcbnew.VECTOR2I(FM(x1),FM(y1)))
-    sh.SetLayer(pcbnew.F_SilkS); sh.SetWidth(FM(0.15)); b.Add(sh); frames.append((gname,[x0,y0,x1,y1]))
+    sh.SetLayer(pcbnew.F_SilkS); sh.SetWidth(FM(0.15)); b.Add(sh)
     w=0.1; obst.extend([[x0-w,y0-w,x1+w,y0+w],[x0-w,y1-w,x1+w,y1+w],[x0-w,y0-w,x0+w,y1+w],[x1-w,y0-w,x1+w,y1+w]])
 for i_,(g1,a) in enumerate(frames):
     for g2,c in frames[i_+1:]:
@@ -114,7 +126,7 @@ for gname,(x0,y0,x1,y1) in frames:
     d=pcbnew.PCB_TEXT(b); d.SetText(gname); d.SetLayer(pcbnew.F_SilkS); b.Add(d)
     d.SetHorizJustify(pcbnew.GR_TEXT_H_ALIGN_CENTER); d.SetVertJustify(pcbnew.GR_TEXT_V_ALIGN_CENTER)
     done=False
-    for sz in (1.0,0.8,0.65):
+    for sz in (1.0,0.8,0.65,0.5):
         d.SetTextSize(pcbnew.VECTOR2I(FM(sz),FM(sz))); d.SetTextThickness(FM(sz*0.17)); d.SetTextAngleDegrees(0)
         d.SetPosition(pcbnew.VECTOR2I(0,0)); w=M(d.GetBoundingBox().GetWidth()); h=M(d.GetBoundingBox().GetHeight())
         cands=[(x0+w/2,y0-0.3-h/2,0),(x1-w/2,y0-0.3-h/2,0),(x0+w/2,y1+0.3+h/2,0),(x1-w/2,y1+0.3+h/2,0),((x0+x1)/2,y0-0.3-h/2,0),((x0+x1)/2,y1+0.3+h/2,0),
@@ -124,4 +136,4 @@ for gname,(x0,y0,x1,y1) in frames:
             if fits(R): placed.append(R); done=True; break
         if done: break
     if not done: fails.append('LABEL '+gname)
-b.Save(DST); print('fails',fails)
+b.Save(DST); print('fails',fails); [print('FR',g,[round(v,2) for v in r]) for g,r in frames]
