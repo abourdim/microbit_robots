@@ -114,9 +114,9 @@ resistance (the best, DMN2300U-VB, is 22 mΩ at 4.5 V), so doubling the existing
 | Q6 | new, in parallel with Q4 (G = DW_OD, S = BAT−, D = DW_MID2) | AO3400A | C347475 (already in the BOM) |
 | Q8 | new, in parallel with Q5 (G = DW_OC, S = GND, D = DW_MID2) | AO3400A | C347475 |
 
-Q6 and Q8 have their own drain node, DW_MID2, instead of sharing DW_MID with Q4/Q5. There was no room for them
-next to Q4/Q5, so they sit below the motor switch (see PCB changes), and a DW_MID link between the two places
-would have needed a second wide track across the board. The result is two complete switches side by side
+Q6 and Q8 have their own drain node, DW_MID2, instead of sharing DW_MID with Q4/Q5. On the PCB they sit at the
+other end of the protection row, past U3, C6, R19 and R18 (see PCB changes), so a DW_MID link between the two
+pairs would need a second wide track round those parts. The result is two complete switches side by side
 (Q4 + Q5 and Q6 + Q8), both driven by the same DW01A outputs. Electrically this is the same protection: both
 pairs turn on and off together, and each pair blocks in both directions.
 
@@ -176,7 +176,7 @@ Made on 21 December 2026 with KiCad 9.0.9. Positions are board coordinates in mm
 | Part | Where |
 |---|---|
 | R50, C77, C78 | in a column right of Q3: (152.6, 129.4), (152.6, 131.6), (152.6, 133.8) |
-| Q6, Q8 | below the motor switch, at (151.55, 142.4) and (156.05, 142.4); drains joined by a 1.2 mm bar |
+| Q6, Q8 | at the right end of the protection row (Q4, Q5, U3, C6, R19, R18, Q6, Q8), at (139.6, 125.0) and (143.6, 125.0), turned like Q4/Q5; drains joined by a 1.2 mm bar |
 | J1 | 2.2 mm to the left, to (114.0, 146.6), with its + / − / LIPO labels |
 | J3 | from the top-right corner to the bottom edge right of J1, at (123.1, 149.35), wire entry facing out like J1 |
 | Q2, R14, R5, R15, C4 | the row moved right to x = 127.0–135.85 to make room for J3 |
@@ -186,19 +186,31 @@ Tracks:
 - **DW_MID widened from 0.25 mm to 1.2 mm.** This is a fix to the existing board: the Q4–Q5 drain link carries
   the full battery current, and at 0.25 mm it was the thinnest part of the battery path. DW_MID and DW_MID2 are
   in the Power net class (0.8 mm minimum).
-- New: MOT_GD, MOT_G and the C77/C78 links (0.3–0.5 mm), DW_OD (87 mm, 6 vias) and DW_OC (46 mm, 2 vias) out
-  to Q6/Q8, BAT− to Q6 (0.8 mm). DW_OD and DW_OC are gate signals, so their length does not matter.
+- New: MOT_GD, MOT_G and the C77/C78 links (0.3–0.5 mm), DW_OD (70 mm in all, 6 vias) and DW_OC (27 mm, no
+  vias) out to Q6/Q8, BAT− to Q6 (0.8 mm). DW_OD loops round under the micro:bit because a wide BAT− track
+  splits the row between U3 and Q6 on both layers. It is a gate signal the DW01A switches only on a fault, so
+  the length does no harm.
+- Q8's source reaches GND through two vias beside its pad, as Q5's does through one. R18's GND pad has a short
+  track to the GND via above it, since Q6 took one of its pour spokes.
+- Moving Q6/Q8 there re-routed a VMOT section (now 479 mm in all, 23 vias, was 471 mm and 21 vias) and a +3V3
+  section (458 mm, 11 vias, was 460 mm and 9 vias).
 - Re-routed to make room: MOT_EN (now 68 mm, was 57 mm), one section each of PB_SDA and PB_SCL, and around J1/J3
   BAT_RAW, BAT−, BAT+, BAT_SENSE, NEO_D6 and the Q2 gate.
 - Three GND stitching vias added where the new tracks cut off small pieces of the GND pour.
 
+Silkscreen: each functional block has a thin outline (0.12 mm) and a short label on the front: BATTERY, USB-C
+(already labelled USB CHG), CHARGER 5V, PROTECTION, MOTOR SW, 3V3 LDO, ADC, MOTOR PWM, I/O EXP, OLED I2C,
+BUZZER, I2C + NEO, LIGHT and DRIVER FL/FR/RL/RR. The outlines follow the parts and stop at the board edge. The
+17 references a line would have crossed were moved beside their part.
+
 DRC with schematic parity: 0 unconnected pads, 0 footprint differences, no clearance, short or dangling-track
-errors. The remaining items were all there before: silkscreen warnings (now 453, was 454), 4 co-located holes
+errors. The remaining items were all there before: silkscreen warnings (now 451, was 454), 4 co-located holes
 for the C12/C15, C13/C14, J9/J12 and J10/J13 alternative footprints, and 1 footprint that differs from the
 library.
 
-Still to check by eye in KiCad: the new tracks were placed by a script, so some take longer paths than a person
-would draw (DW_OD most of all). Nothing has been checked against a real 18650 or a stalled motor.
+Still to check by eye in KiCad: the new tracks and the outlines were placed by a script, so some tracks take
+longer paths than a person would draw (DW_OD most of all), and 11 outline segments touch a neighbouring part's
+silk in tight spots (J3, U11/C44, Q4, the micro:bit "3V" pin label). Nothing has been checked against a real 18650 or a stalled motor.
 
 ## Still open from the review
 
