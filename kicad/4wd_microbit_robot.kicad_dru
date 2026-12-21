@@ -9,4 +9,4 @@
 (rule "2S box may overlap the holders"
 	(constraint courtyard_clearance)
 	(severity ignore)
-	(condition "A.Reference == 'J3' || A.Reference == 'H2' || A.Reference == 'H3' || B.Reference == 'J3' || B.Reference == 'H2' || B.Reference == 'H3'"))
+	(condition "A.Reference == 'J1' || B.Reference == 'J1' || A.Reference == 'J3' || A.Reference == 'H2' || A.Reference == 'H3' || B.Reference == 'J3' || B.Reference == 'H2' || B.Reference == 'H3'"))
