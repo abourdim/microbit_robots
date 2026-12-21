@@ -11612,6 +11612,14 @@
 		(uuid "5ae6aa5e-4772-432b-b7d6-9b9bc5e164ea"))
 	(wire
 		(pts
+			(xy 478.79 48.26)
+			(xy 478.79 45.72))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5c1dc5eb-ae0a-4dff-a25a-d2e6cbae4da8"))
+	(wire
+		(pts
 			(xy 294.64 365.76)
 			(xy 292.1 365.76))
 		(stroke
@@ -11892,6 +11900,14 @@
 		(uuid "94a9679b-3e9a-4626-a1c5-b301cf63f765"))
 	(wire
 		(pts
+			(xy 476.25 50.8)
+			(xy 478.79 50.8))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "94af1eff-3ec3-4180-93fc-3247cbc03997"))
+	(wire
+		(pts
 			(xy 543.56 53.34)
 			(xy 543.56 45.72))
 		(stroke
@@ -11922,6 +11938,14 @@
 			(width 0)
 			(type default))
 		(uuid "9cd0c786-16f5-4aea-9953-d7c5c676f864"))
+	(wire
+		(pts
+			(xy 476.25 48.26)
+			(xy 478.79 48.26))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9e1507fa-e97a-4657-b198-c2dfe1bc59ba"))
 	(wire
 		(pts
 			(xy 408.94 381)
@@ -11970,6 +11994,14 @@
 			(width 0)
 			(type default))
 		(uuid "a76f1f52-c053-489b-a077-a46525278938"))
+	(wire
+		(pts
+			(xy 478.79 54.61)
+			(xy 478.79 50.8))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a7881dda-707f-4861-a706-a3f393770c9e"))
 	(wire
 		(pts
 			(xy 353.06 378.46)
@@ -12811,6 +12843,13 @@
 				(size 1.27 1.27))
 			(justify left bottom))
 		(uuid "5be2b017-31c4-41b2-b931-b998158c3d20"))
+	(label "BAT_RAW"
+		(at 478.79 45.72 90)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify left bottom))
+		(uuid "5c0ac814-3c54-457f-8f06-a5685f2f65ae"))
 	(label "M_RL_IA"
 		(at 439.42 421.64 0)
 		(effects
@@ -16714,6 +16753,61 @@
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR082")
+					(unit 1)))))
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 471.17 48.26 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "25c8a454-9325-4425-983c-7439c8c3fa75")
+		(property "Reference" "J3"
+			(at 468.63 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(property "Value" "Screw_Terminal_01x02"
+			(at 466.09 58.42 90)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)
+				(hide yes)))
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MPT-0,5-2-2.54_1x02_P2.54mm_Horizontal"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" "~"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC" "C5188442"
+			(at 471.17 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "e3201264-4709-496a-b740-8c9f7dcecd50"))
+		(pin "2"
+			(uuid "c06512d4-5ae1-4deb-a2ce-f0bc687533b8"))
+		(instances
+			(project "4wd_microbit_robot_4aa"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "J3")
 					(unit 1)))))
 	(symbol
 		(lib_id "power:+3V3")
@@ -40283,7 +40377,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "363b6121-54f8-4fce-baba-90cf88270c7f")
+		(uuid "0969157b-057b-45ea-b13c-3e08447ec714")
 		(property "Reference" "#PWR0901"
 			(at 492.76 38.1 0)
 			(effects
@@ -40313,11 +40407,55 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "6a5dd77e-0311-4336-b8df-d3c0b12b1ee0"))
+			(uuid "0d90e89b-e643-4983-884c-4a9127d495c5"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0901")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:GND")
+		(at 478.79 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43b5c3c2-ff64-469b-8cda-dea7fb7755b0")
+		(property "Reference" "#PWR0902"
+			(at 478.79 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 478.79 61.045 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 478.79 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 478.79 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 478.79 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "1"
+			(uuid "1cb5faf8-75fa-4702-a43e-6af58ce976cc"))
+		(instances
+			(project "4wd_microbit_robot_4aa"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0902")
 					(unit 1)))))
 	(symbol
 		(lib_id "power:GND")
@@ -40327,8 +40465,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "acddc2e1-f7af-4cde-b0c2-9190d1d9798a")
-		(property "Reference" "#PWR0902"
+		(uuid "26c94afc-bc47-4f3f-add5-eef892f479dc")
+		(property "Reference" "#PWR0903"
 			(at 184.15 504.19 0)
 			(effects
 				(font
@@ -40357,11 +40495,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "8d7c39de-bbcc-44f9-86c1-82250af1d6f8"))
+			(uuid "adb80e03-4b12-4eb5-a0a2-62c35c5fb4e6"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0902")
+					(reference "#PWR0903")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:Fuse")
@@ -40371,7 +40509,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "de4926bf-82a0-40c1-97da-8503f0aa9e11")
+		(uuid "a0fbea23-b871-4a15-a710-8b6b2b4d3bd0")
 		(property "Reference" "F1"
 			(at 602.44 46.99 0)
 			(effects
@@ -40421,9 +40559,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "c4341387-6db6-4631-a221-8b9abbcf02e3"))
+			(uuid "fdf95873-40a6-44c6-b119-85b3e5cc7027"))
 		(pin "2"
-			(uuid "aa86af4c-b32b-4e01-89ed-4dd6de0e0981"))
+			(uuid "50f5b4f1-fe7d-46fb-b031-6418df8654eb"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40435,14 +40573,14 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "ed86c820-5c54-466b-b3cb-8305e97dd449"))
+		(uuid "a34635f3-aaae-4ebf-9cb5-a945c422cbee"))
 	(label "BAT_F"
 		(at 599.44 52.07 270)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "c7224eab-3bc8-4f2a-9dda-7a90d797c359"))
+		(uuid "ed399774-f65c-4ee5-a71f-dcf6b8b49406"))
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 617.22 48.26 0)
@@ -40451,7 +40589,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2f009e7f-d6a1-4454-817b-ab47fe2a1aa6")
+		(uuid "7523115b-39ea-492c-88fa-01e3e8ffb819")
 		(property "Reference" "Q4"
 			(at 620.22 46.99 0)
 			(effects
@@ -40501,11 +40639,11 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "cf04720d-7e2e-4d3a-9856-1570d2a1db83"))
+			(uuid "5962dd65-fc75-41e7-80af-2a927d1fcef1"))
 		(pin "3"
-			(uuid "99658391-3f0d-4608-8424-0797879f4ed7"))
+			(uuid "fb168bae-9e58-4e31-a500-057c2b0b918a"))
 		(pin "2"
-			(uuid "8f3a040e-f10f-4832-8cd7-255b1331ffaf"))
+			(uuid "5258287b-4557-4f9a-8477-8955158c3273"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40517,21 +40655,21 @@
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "d345761a-b499-42d5-8069-2198b148c357"))
+		(uuid "95582b5b-f921-44ff-b145-0148b20839e5"))
 	(label "BAT+"
 		(at 619.76 43.18 90)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "d7d6dc53-1b9d-4c4a-8e1d-54f06ac536cb"))
+		(uuid "d4d1f358-269c-4108-881d-60ada138195d"))
 	(label "BAT_REV"
 		(at 619.76 53.34 270)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "a6c496fe-41f6-4362-9b93-02f09a36e4d2"))
+		(uuid "a3abe9f6-0e2a-423b-9d78-37646e7b734e"))
 	(symbol
 		(lib_id "Device:R")
 		(at 635 48.26 0)
@@ -40540,7 +40678,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b53f8825-7ede-4784-a132-890cf1322535")
+		(uuid "0567ad23-692b-44f4-a1ec-652c88975bbe")
 		(property "Reference" "R10"
 			(at 638 46.99 0)
 			(effects
@@ -40590,9 +40728,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "d0bf28b8-412c-4e08-9e8e-66aa97076f7f"))
+			(uuid "fea09ce6-2cfb-44e2-9ce1-aa57b75a8477"))
 		(pin "2"
-			(uuid "1ab416fb-0e66-4dc8-955e-f1f409a2892e"))
+			(uuid "6c131880-cfc8-43ac-b2bd-58e0f55e473f"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40604,14 +40742,14 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "60bf0cd1-54f2-4ae1-8138-52d3e9c1ef9e"))
+		(uuid "e8e9b210-359e-4ea8-807b-ab413ffdf3b3"))
 	(label "PWR_G"
 		(at 635 52.07 270)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "67deca06-4526-4f1b-bc70-2eacb448a68e"))
+		(uuid "031cd31f-f393-4b91-acc4-a6ccf8e275af"))
 	(symbol
 		(lib_id "4wd_camera_robot:SK12D07VG4")
 		(at 652.78 48.26 0)
@@ -40620,7 +40758,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1ab16b22-667f-4860-9f0c-e474f2d9451e")
+		(uuid "51c7e36e-087f-4eeb-aff9-e66c7e484c4c")
 		(property "Reference" "SW1"
 			(at 655.78 46.99 0)
 			(effects
@@ -40670,11 +40808,11 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "04992bce-f546-460e-b6ff-5d32374f24e3"))
+			(uuid "3073f08f-9ab7-40b6-8355-01f62f797b06"))
 		(pin "COM"
-			(uuid "0b62a73e-d703-498d-ac48-458c08a4fd93"))
+			(uuid "b826a287-4f44-4b5f-b1bf-86f18fd8b16a"))
 		(pin "2"
-			(uuid "5d58977d-cfc7-4a5b-a582-e44fa06266b0"))
+			(uuid "8c3545c6-11db-4cd9-b8b2-79f04a2ecde2"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40688,8 +40826,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "32a7a4ff-f78f-47ec-abdd-d6adc8d3869e")
-		(property "Reference" "#PWR0903"
+		(uuid "fa0dccb9-eccb-404e-b647-2894518cbedf")
+		(property "Reference" "#PWR0904"
 			(at 650.24 40.64 0)
 			(effects
 				(font
@@ -40718,11 +40856,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "aed4db78-f66e-4d9e-9bdd-58451a4d7e0b"))
+			(uuid "a9689c50-220c-46c3-9e00-7ceeb286104e"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0903")
+					(reference "#PWR0904")
 					(unit 1)))))
 	(label "PWR_G"
 		(at 652.78 53.34 270)
@@ -40730,10 +40868,10 @@
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "8b5f8a85-ee96-4582-90cb-593ae933a1da"))
+		(uuid "c502c7f5-a04c-4477-b781-5ffdbf75ba40"))
 	(no_connect
 		(at 655.32 40.64)
-		(uuid "c8076409-2f08-41d4-b766-397df51c72cd"))
+		(uuid "42c1f87d-b563-49f2-b323-e8d6894dfa22"))
 	(symbol
 		(lib_id "Regulator_Switching:TPS565208")
 		(at 604.52 76.2 0)
@@ -40742,7 +40880,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a861ff46-df04-4bf6-a103-f7f3215552da")
+		(uuid "8fe30114-ce24-40b1-99b2-21088d07057c")
 		(property "Reference" "U2"
 			(at 607.52 74.93 0)
 			(effects
@@ -40792,17 +40930,17 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "3"
-			(uuid "d76f1100-d4b9-4e65-a55b-00806f28ca91"))
+			(uuid "399accd3-bbc5-4580-8d9c-e627675834df"))
 		(pin "5"
-			(uuid "642a6a52-4baa-4743-9120-f3b6259818e6"))
+			(uuid "ddb3e8f2-d420-4c35-89d2-0b98e0ba4410"))
 		(pin "1"
-			(uuid "21191b98-01a6-48d5-b5af-de428c1df2d5"))
+			(uuid "be3129dc-ffca-422c-bd6b-8b877bcd9465"))
 		(pin "2"
-			(uuid "152b89dd-b528-4525-bbf9-df4df43f4551"))
+			(uuid "c588cfd5-4777-47a6-a935-719b733400d0"))
 		(pin "6"
-			(uuid "b5adcc0a-8405-4459-918a-d36326b63fde"))
+			(uuid "f0df8c98-257e-4825-8d98-738e5c0dc1d3"))
 		(pin "4"
-			(uuid "b6d28444-55a6-4f2b-b218-40dfb8f1280e"))
+			(uuid "3f8d324f-8c2f-4a9b-bba6-45cdeee18590"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40814,14 +40952,14 @@
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "90c31c93-5938-442b-91b7-21b4a660544e"))
+		(uuid "c6922ca5-095c-4059-adf5-ea78a1f26993"))
 	(label "BUCK_EN"
 		(at 594.36 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "568a8fe5-1f54-4bce-a9b6-04ac447d5492"))
+		(uuid "c30df5c3-27f9-4bd0-b2b1-f11e32f588a2"))
 	(symbol
 		(lib_id "power:GND")
 		(at 604.52 83.82 0)
@@ -40830,8 +40968,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cd879500-6e3a-47ba-8088-ccac29fae90b")
-		(property "Reference" "#PWR0904"
+		(uuid "b92e30ff-b904-404f-945e-3ea2ef70a50a")
+		(property "Reference" "#PWR0905"
 			(at 604.52 83.82 0)
 			(effects
 				(font
@@ -40860,11 +40998,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "f2ba1805-df38-4376-8aa4-0c46fe48dcd8"))
+			(uuid "fed4511e-4284-429b-9b3f-516a8c1e4006"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0904")
+					(reference "#PWR0905")
 					(unit 1)))))
 	(label "BUCK_SW"
 		(at 614.68 73.66 0)
@@ -40872,21 +41010,21 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "d652800f-d4bd-4706-aec6-77377d7e3f41"))
+		(uuid "0323a32b-88a3-407d-b513-0505b3f99e09"))
 	(label "BUCK_BST"
 		(at 614.68 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "936ae94d-aea5-4f2e-8837-68dae548e357"))
+		(uuid "10c414dc-d6b9-4e43-8082-d08f9d5c33db"))
 	(label "BUCK_FB"
 		(at 614.68 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "cb46d5b5-2002-40ce-81f5-4f51945258a8"))
+		(uuid "dc3cc291-59cf-40c9-a84c-16c4a0295362"))
 	(symbol
 		(lib_id "Device:C")
 		(at 635 76.2 0)
@@ -40895,7 +41033,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a6eab2dc-cbb8-4972-ad09-8cd9a2251b44")
+		(uuid "5b5781b0-70fc-44c1-a49e-23e943c9e4db")
 		(property "Reference" "C73"
 			(at 638 74.93 0)
 			(effects
@@ -40945,9 +41083,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "266352be-a4d6-434b-a74c-6b3329409038"))
+			(uuid "8cec72e2-60c9-4ffc-bfde-5d99cafc9140"))
 		(pin "2"
-			(uuid "3aa3dc25-a6dd-4e05-b0a8-220220182ff3"))
+			(uuid "14bef1c4-5d45-4f50-b4f3-fc404e781ce6"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -40959,14 +41097,14 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "52b58159-934f-4bac-8bb2-74b167af540d"))
+		(uuid "84e36262-3cdc-4fc4-94a1-dff2ae97143c"))
 	(label "BUCK_SW"
 		(at 635 80.01 270)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "50eb3f25-7d2a-497b-84e7-5a139d62fc00"))
+		(uuid "7417772c-df43-4f9c-a646-0caf53e1ab15"))
 	(symbol
 		(lib_id "Device:L")
 		(at 652.78 76.2 0)
@@ -40975,7 +41113,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "30834385-e32d-479a-905e-db4a26ad4074")
+		(uuid "b5aa6cd6-f94f-4a8b-b1a3-2a9832fbf36c")
 		(property "Reference" "L1"
 			(at 655.78 74.93 0)
 			(effects
@@ -41025,9 +41163,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "acb9b7e2-2bc2-4d48-a7a4-037d7e02b631"))
+			(uuid "362369bb-2137-4f6f-a652-18b1b551cc8a"))
 		(pin "2"
-			(uuid "98a67bb2-6a4c-4641-b6bc-8459f64b2d7d"))
+			(uuid "c780df62-14f5-46e3-a687-2f39174af6ed"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41039,7 +41177,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "6b88769d-624f-4d60-9555-7db03888c096"))
+		(uuid "b9f0282e-92ee-471b-a3d0-aa35779ff0d9"))
 	(symbol
 		(lib_id "power:VCC")
 		(at 652.78 80.01 180)
@@ -41048,8 +41186,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ff5db72a-78ac-4cbb-a7b4-cf5de13fee5a")
-		(property "Reference" "#PWR0905"
+		(uuid "cff42093-2d18-4a61-ade9-7a4187885e9d")
+		(property "Reference" "#PWR0906"
 			(at 652.78 80.01 0)
 			(effects
 				(font
@@ -41078,11 +41216,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "b6baf14d-7df9-4033-b8b9-52b1e2f2a980"))
+			(uuid "7435fee8-255e-4553-8a4e-3ede87a8884d"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0905")
+					(reference "#PWR0906")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:C")
@@ -41092,7 +41230,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "15d09a25-9536-4c8c-a29d-914b3cf7a7df")
+		(uuid "78000f72-8066-47bb-a58d-39bbe36cfa35")
 		(property "Reference" "C2"
 			(at 602.44 100.33 0)
 			(effects
@@ -41142,9 +41280,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "046552be-e75c-4933-8e58-4dd04f16b335"))
+			(uuid "df05ee3f-49f8-4de1-9e65-dc73d9a90882"))
 		(pin "2"
-			(uuid "f648a3b4-bd00-4050-842a-058e9afba420"))
+			(uuid "d9863a1a-b157-41f3-aa19-84a57958497b"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41156,7 +41294,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "db5c0060-a6f8-4cf7-819d-9b5672638ce2"))
+		(uuid "196a1403-2b49-48d4-873e-65a0b249f059"))
 	(symbol
 		(lib_id "power:GND")
 		(at 599.44 105.41 0)
@@ -41165,8 +41303,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e15c6e99-f1e8-4d52-95f7-5b115ba2125f")
-		(property "Reference" "#PWR0906"
+		(uuid "8607f26c-f3d2-41c1-9b43-a75edcccad9f")
+		(property "Reference" "#PWR0907"
 			(at 599.44 105.41 0)
 			(effects
 				(font
@@ -41195,11 +41333,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "4c7668c0-27c0-413a-af37-f5facb28c8a0"))
+			(uuid "887637ae-0cd3-4b0f-877e-a7800f2e7b46"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0906")
+					(reference "#PWR0907")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:C")
@@ -41209,7 +41347,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e5bef424-b302-4a5c-870f-4c0779c3773d")
+		(uuid "e803dc3f-7a48-45cb-b49a-00206b477a33")
 		(property "Reference" "C6"
 			(at 615.14 100.33 0)
 			(effects
@@ -41259,9 +41397,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "1d1203d9-df51-4d7e-9e33-c94b6685e5f7"))
+			(uuid "a6cf6ef3-b34e-447f-8031-f945f8fe883b"))
 		(pin "2"
-			(uuid "08f02826-c41b-4891-9b83-bebe01d8c0d0"))
+			(uuid "ed4b8952-b9c8-4fe8-b04d-9dd07a931877"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41273,7 +41411,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "6aec1ef8-3eb5-4804-b654-0bf19dd76350"))
+		(uuid "fc251445-a18b-40cb-9e2e-f014ca3df7c1"))
 	(symbol
 		(lib_id "power:GND")
 		(at 612.14 105.41 0)
@@ -41282,8 +41420,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8ff5726d-dfc3-4ac9-95e2-df7218847a9e")
-		(property "Reference" "#PWR0907"
+		(uuid "9dec5a9b-7854-4aef-a0f0-c3e82491fa54")
+		(property "Reference" "#PWR0908"
 			(at 612.14 105.41 0)
 			(effects
 				(font
@@ -41312,11 +41450,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "4453552f-b417-4454-8ebf-6eefdf797101"))
+			(uuid "a526d885-4afc-4f7a-99e3-661fbc3cfbb6"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0907")
+					(reference "#PWR0908")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:R")
@@ -41326,7 +41464,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ceee5172-3bda-4cd6-bb6e-f403bf85652b")
+		(uuid "3afc92c0-667b-425b-9633-23ba2be1332c")
 		(property "Reference" "R19"
 			(at 627.84 100.33 0)
 			(effects
@@ -41376,9 +41514,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "2c66b274-e733-42ea-a0cd-1d8f9357ef6a"))
+			(uuid "556cd368-5ff6-4ad9-9ce2-a48c6505d44a"))
 		(pin "2"
-			(uuid "eb49410c-734e-42f9-9cd0-06b9fba07f43"))
+			(uuid "5f6b8624-1afd-480e-bf22-11d3663e9a30"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41390,14 +41528,14 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "0bff7ffe-b7cb-4ef9-b418-8c05deaf00cc"))
+		(uuid "52ad5246-7401-4fa1-93b7-de08880d9a4f"))
 	(label "BUCK_EN"
 		(at 624.84 105.41 270)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "af4d1127-3d76-4f0f-9a85-b7c712e66a36"))
+		(uuid "86be2327-71c7-4800-8f1f-7026b12a1cbe"))
 	(symbol
 		(lib_id "Device:R")
 		(at 637.54 101.6 0)
@@ -41406,7 +41544,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3b30b7bd-1528-4f07-bbfb-3aee9915d794")
+		(uuid "a76c1ef4-7606-4bff-9fc9-da9b9e4497d7")
 		(property "Reference" "R13"
 			(at 640.54 100.33 0)
 			(effects
@@ -41456,9 +41594,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "d34d89a5-1dd5-486f-8745-59474af18c95"))
+			(uuid "202b277d-4d88-428d-a980-533413131a05"))
 		(pin "2"
-			(uuid "4db82daa-960c-4e7c-bff7-361fe92b26cb"))
+			(uuid "c9f9e847-fae5-4231-bd69-1c70125f9c0e"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41472,8 +41610,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0083f60f-e8c2-43bb-9141-d9e1da3466fc")
-		(property "Reference" "#PWR0908"
+		(uuid "67db816b-b957-4d06-9a99-51411407349b")
+		(property "Reference" "#PWR0909"
 			(at 637.54 97.79 0)
 			(effects
 				(font
@@ -41502,11 +41640,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "87b4e64a-e4cd-4f89-9e3c-6d22cc9cd5ec"))
+			(uuid "ba6d9c45-50a3-4ba0-9b3e-4c655791acbe"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0908")
+					(reference "#PWR0909")
 					(unit 1)))))
 	(label "BUCK_FB"
 		(at 637.54 105.41 270)
@@ -41514,7 +41652,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "3ac4d3f1-c610-4291-8e67-ba76bc410828"))
+		(uuid "a99d2483-3dea-414b-a45c-8eb888164913"))
 	(symbol
 		(lib_id "Device:R")
 		(at 650.24 101.6 0)
@@ -41523,7 +41661,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2965b354-c998-416d-8f85-ccf7c37e6438")
+		(uuid "6877966c-8e6a-4a15-a2a9-e53934689785")
 		(property "Reference" "R18"
 			(at 653.24 100.33 0)
 			(effects
@@ -41573,9 +41711,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "fd30981f-fc8d-4cbd-9192-ccb034a3968d"))
+			(uuid "47aab499-412d-468d-80ea-7829c329eec0"))
 		(pin "2"
-			(uuid "8f86488d-55f5-451a-b23f-a4e9c40a4673"))
+			(uuid "157c681c-40d9-4f12-aae6-785d4c74d11c"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41587,7 +41725,7 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "5e3d38ac-7782-4bc3-aa1c-157b0a191ac4"))
+		(uuid "2e25dcc9-ee23-4af3-9e1f-e9ee7a0dc5d3"))
 	(symbol
 		(lib_id "power:GND")
 		(at 650.24 105.41 0)
@@ -41596,8 +41734,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e6299aaa-0ccf-4a64-aa4d-a6d7aabe43ea")
-		(property "Reference" "#PWR0909"
+		(uuid "da0f120e-1087-45ef-b46d-f47bf43ea297")
+		(property "Reference" "#PWR0910"
 			(at 650.24 105.41 0)
 			(effects
 				(font
@@ -41626,11 +41764,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "f9826449-d1ee-42d3-9e58-96cc08124044"))
+			(uuid "26dbdf2b-05f8-493d-9d29-66157934e0c4"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0909")
+					(reference "#PWR0910")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:C")
@@ -41640,7 +41778,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fc9100d8-e0d9-463e-9161-474ebadd1f4c")
+		(uuid "f36edd80-142c-44f2-8806-e27ebf01c215")
 		(property "Reference" "C71"
 			(at 665.94 100.33 0)
 			(effects
@@ -41690,9 +41828,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "99400224-234b-4fdb-a92a-6c4ee1c476f9"))
+			(uuid "07031362-d24e-4fbb-857e-c2f649ef058a"))
 		(pin "2"
-			(uuid "32c751e8-5ae1-4eb7-92aa-0a28d85ada7d"))
+			(uuid "c0c08270-00f0-41c3-a8bf-cbe2a916f37b"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41706,8 +41844,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "49a278a5-16e7-416a-97f0-05dd610f9977")
-		(property "Reference" "#PWR0910"
+		(uuid "0c760735-a146-405b-9c9e-bb80882dda50")
+		(property "Reference" "#PWR0911"
 			(at 662.94 97.79 0)
 			(effects
 				(font
@@ -41736,11 +41874,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "7cf85e2b-ae96-4acd-aca1-db04d756a68f"))
+			(uuid "19d88ee0-6da0-4d9b-8027-81794d53200f"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0910")
+					(reference "#PWR0911")
 					(unit 1)))))
 	(symbol
 		(lib_id "power:GND")
@@ -41750,8 +41888,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "74d943f9-451f-42f4-a552-cb58eb75fdcc")
-		(property "Reference" "#PWR0911"
+		(uuid "49c0300e-bcb0-46bc-bdbb-743b95d51377")
+		(property "Reference" "#PWR0912"
 			(at 662.94 105.41 0)
 			(effects
 				(font
@@ -41780,11 +41918,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "9b5170d3-1a4c-4f1e-99bd-289a7dc162bc"))
+			(uuid "09f5d103-1148-4515-b112-02e251c24a96"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0911")
+					(reference "#PWR0912")
 					(unit 1)))))
 	(symbol
 		(lib_id "Device:C")
@@ -41794,7 +41932,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "45daefd1-a793-4d5a-be82-10cffe2e9f5c")
+		(uuid "b2ae637a-b805-4eb5-9114-1e23d1e08408")
 		(property "Reference" "C72"
 			(at 678.64 100.33 0)
 			(effects
@@ -41844,9 +41982,9 @@
 					(size 1.27 1.27))
 				(hide yes)))
 		(pin "1"
-			(uuid "8fe76cc4-66fe-4ea4-84f2-c5dc6f2ce161"))
+			(uuid "b5fb809e-6354-4a6c-a520-a848672fb021"))
 		(pin "2"
-			(uuid "06d0414e-875d-41c1-9c8b-fd16a85e1ee6"))
+			(uuid "6293bc4b-c76e-4b88-9ceb-b8537fbd6f2d"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -41860,8 +41998,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1d3dbd7d-834d-4f0e-9f75-5becee58f903")
-		(property "Reference" "#PWR0912"
+		(uuid "1d479ab5-f18a-4233-a2ed-043992ed099f")
+		(property "Reference" "#PWR0913"
 			(at 675.64 97.79 0)
 			(effects
 				(font
@@ -41890,11 +42028,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "99067038-368c-473c-9010-cc6ddbca605f"))
+			(uuid "826c6c0c-a2d2-4186-84ab-b2ca08d63258"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0912")
+					(reference "#PWR0913")
 					(unit 1)))))
 	(symbol
 		(lib_id "power:GND")
@@ -41904,8 +42042,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "79e4b9d7-c670-479b-97b5-33341c68b7f5")
-		(property "Reference" "#PWR0913"
+		(uuid "184c6f83-26c6-4f60-b0ec-b10e35af27a6")
+		(property "Reference" "#PWR0914"
 			(at 675.64 105.41 0)
 			(effects
 				(font
@@ -41934,18 +42072,18 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "64ff055e-76f4-4193-a39e-931bedd20e30"))
+			(uuid "f15eaa28-7281-44d7-b84b-900d7be218a1"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0913")
+					(reference "#PWR0914")
 					(unit 1)))))
 	(no_connect
 		(at 55.88 381)
-		(uuid "a9b431fb-bd99-4445-b628-7fd70bace916"))
+		(uuid "7405a2e8-c9e0-4028-af29-3cfba7578a11"))
 	(no_connect
 		(at 55.88 383.54)
-		(uuid "7509e7dd-ea9b-45f4-b580-38b4aaa97264"))
+		(uuid "f6c4e557-34fd-4878-b7fa-a592e8b2fd14"))
 	(symbol
 		(lib_id "power:VCC")
 		(at 242.57 504.19 180)
@@ -41954,8 +42092,8 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "887a743b-e7a6-4973-9103-d22d3d671a13")
-		(property "Reference" "#PWR0914"
+		(uuid "1fee5609-27e9-477f-8d1d-8bac116ccf67")
+		(property "Reference" "#PWR0915"
 			(at 242.57 504.19 0)
 			(effects
 				(font
@@ -41984,11 +42122,11 @@
 				(font
 					(size 1.27 1.27))))
 		(pin "1"
-			(uuid "eca31583-5a3c-4e36-b521-0ae3e7ad1fa1"))
+			(uuid "78c7fc19-8a30-4a58-a9bd-35cf4af5c9d8"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0914")
+					(reference "#PWR0915")
 					(unit 1)))))
 	(label "BAT+"
 		(at 201.93 504.19 180)
@@ -41996,21 +42134,21 @@
 			(font
 				(size 1.27 1.27))
 			(justify right bottom))
-		(uuid "a0557870-53c8-4cb1-90cb-00a1b68a64a4"))
+		(uuid "5be3d22d-a197-4f5c-a746-1e241d1cf185"))
 	(label "BAT_F"
 		(at 530.86 45.72 90)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "3f88c46f-07c7-42f0-ad45-6bcd935c5039"))
+		(uuid "40e8daba-1778-44c9-bca9-bcc565f8e935"))
 	(label "BAT+"
 		(at 541.02 43.18 90)
 		(effects
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "5c1d945f-b13f-4958-a86d-8906523609f4"))
+		(uuid "cde65f4c-94c5-4e79-9479-eea5bcd38dcd"))
 	(text "4xAA power (21 Dec 2026): J1 -> F1 4 A -> Q2 reverse block -> Q4 main switch (SW1 pulls its gate to GND = ON) -> BAT+ 4.4-6.4 V\\nBAT+ -> U2 TPS565208 + L1 4.7 uH -> VSYS 5 V (R13/R18 51k/9.1k = 5.02 V). Below ~5.4 V in, VSYS follows the pack.\\nBAT_SENSE: R5 470k / R15 150k (6.4 V -> 1.55 V on ADS7830 CH6)."
 		(exclude_from_sim no)
 		(at 599.44 40.64 0)
@@ -42018,4 +42156,4 @@
 			(font
 				(size 1.27 1.27))
 			(justify left bottom))
-		(uuid "7565cf24-46af-4078-95f8-74987e22d3aa")))
+		(uuid "2d3b8d11-a5b7-4c44-994d-01e67f34714d")))

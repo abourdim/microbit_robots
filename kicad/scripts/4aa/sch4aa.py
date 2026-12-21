@@ -35,7 +35,7 @@ def pin_pos(s):
         res[num]=((P(x+X),P(y-Y)),(a+r)%360)
     return res
 syms=find(T,'symbol')
-REMOVE=set("BT1 J2 J3 U2 U3 L1 Q4 Q5 SW1 R45 R46 R47 R48 R49 C2 R10 R13 R18 R19 C6 C71 C72 C73 C74 C75 C8 C10".split())
+REMOVE=set("BT1 J2 U2 U3 L1 Q4 Q5 SW1 R45 R46 R47 R48 R49 C2 R10 R13 R18 R19 C6 C71 C72 C73 C74 C75 C8 C10".split())
 rm_syms=[s for s in syms if prop(s,'Reference')[2] in REMOVE]
 removed_pts=set()
 for s in rm_syms:

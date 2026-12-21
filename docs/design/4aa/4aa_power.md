@@ -106,6 +106,15 @@ Things to check:
   (C12/C15, C13/C14) share holes on purpose, SW1's two metal tabs are tied to GND on the board but have no pin in
   the symbol, and silkscreen cosmetics inherited from the original board.
 
+## Battery input (rule: always keep the switch, the Phoenix terminal and the JST)
+
+The left column "BATTERY IN" has, from top to bottom:
+* J3 Phoenix MPT 2-pin screw terminal (2.54 mm, LCSC C5188442), wire entry towards the board edge, + on top.
+* J1 JST-PH 2-pin socket (vertical, LCSC C5359599), + on the left.
+* SW1 slide switch SK12D07VG4 (main power cut-off).
+
+J3 and J1 are in parallel on BAT_RAW / GND, both go through the fuse F1, so the AA pack can be screwed or plugged.
+
 Before ordering: measure the holder (62 x 58 x 15 mm assumed) and check the plug polarity with a meter.
 
 Scripts: `kicad/scripts/4aa/` (`place.py` applies `layout.json` to the 1-cell board, `fit.py` places reference
