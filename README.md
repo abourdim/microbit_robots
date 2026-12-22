@@ -13,7 +13,7 @@ Website: https://abourdim.github.io/microbit_robots/
 | [2wd_2s](2wd_2s) | 2 driven, ball caster | two 18650 in series, charged off the board | 134.9 x 146.4 | [2wd_microbit_robot_2s](2wd_2s/kicad/2wd_microbit_robot_2s.kicad_pro) |
 | [2wd_4aa](2wd_4aa) | 2 driven, ball caster | four AA, alkaline or NiMH | 134.9 x 143.8 | [2wd_microbit_robot_4aa](2wd_4aa/kicad/2wd_microbit_robot_4aa.kicad_pro) |
 
-None of the boards has been fabricated yet. On 22 December 2026 each project was checked from its folder here with KiCad 9.0.6: ERC 0 errors, DRC 0 errors, 0 unconnected, board matches schematic.
+None of the boards has been fabricated yet. On 22 December 2026, after the QR code change, each project was checked from its folder here with KiCad 9.0.6: ERC 0 errors, DRC 0 errors, 0 unconnected, board matches schematic.
 
 - Order files for the 4WD 1S: [4wd_1s/kicad/outputs/order-files](4wd_1s/kicad/outputs/order-files)
 - Workshop guide for the 4WD 1S (12 missions, in French, English and Arabic): [open the guide](https://abourdim.github.io/microbit_robots/4wd_1s/docs/assembly/atelier.html)
