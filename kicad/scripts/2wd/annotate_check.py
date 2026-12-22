@@ -28,5 +28,6 @@ for f in b.GetFootprints():
     if r in comps and f.GetValue() != comps[r]: say(r, 'value', f.GetValue(), '-> schematic', comps[r])
     for p in f.Pads():
         w = want.get((r, p.GetNumber()))
+        if not w and p.GetNetname() and r in comps: say(r, 'pad', p.GetNumber(), p.GetNetname(), '-> no pin in the schematic, an update would clear it')
         if w and w != p.GetNetname(): say(r, 'pad', p.GetNumber(), p.GetNetname(), '-> schematic', w)
 print('annotation and board match the schematic' if not bad else f'{bad} differences')

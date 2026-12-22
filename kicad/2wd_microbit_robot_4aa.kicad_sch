@@ -1695,7 +1695,9 @@
 					(number "2"
 						(effects
 							(font
-								(size 1.016 1.016))))))
+								(size 1.016 1.016)))))
+(pin passive line (at -7.62 2.54 0) (length 2.54) (name "M1" (effects (font (size 1.016 1.016)))) (number "M1" (effects (font (size 1.016 1.016)))))
+(pin passive line (at -7.62 0 0) (length 2.54) (name "M2" (effects (font (size 1.016 1.016)))) (number "M2" (effects (font (size 1.016 1.016))))))
 			(embedded_fonts no))
 		(symbol "4wd_camera_robot:TCRT5000"
 			(pin_names
@@ -31735,6 +31737,53 @@
 				(size 1.27 1.27))
 			(justify left bottom))
 		(uuid "a03f49fc-2d27-4177-8cdd-c5bde9976cb7"))
+	(wire (pts (xy 645.16 45.72) (xy 645.16 48.26)) (stroke (width 0) (type default)) (uuid "d580debf-1101-42e3-bb96-f546b7328552"))
+	(wire (pts (xy 645.16 48.26) (xy 645.16 50.8)) (stroke (width 0) (type default)) (uuid "b8909b5c-3404-4401-a9ca-2f08e513a262"))
+	(junction (at 645.16 48.26) (diameter 0) (color 0 0 0 0) (uuid "79d983be-eada-420a-a197-b7f8570ab81a"))
+	(symbol
+		(lib_id "power:GND")
+		(at 645.16 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ebb4612-9fc9-499d-873a-1f2ceefb6e7f")
+		(property "Reference" "#PWR0916"
+			(at 645.16 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Value" "GND"
+			(at 645.16 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" ""
+			(at 645.16 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Datasheet" ""
+			(at 645.16 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(property "Description" ""
+			(at 645.16 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "1"
+			(uuid "1fcd479d-a9f8-4266-aeee-6e5494f931da"))
+		(instances
+			(project "4wd_microbit_robot_4aa"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0916")
+					(unit 1)))))
 	(sheet_instances
 		(path "/"
 			(page "1")))
@@ -32183,6 +32232,8 @@
 			(uuid "b826a287-4f44-4b5f-b1bf-86f18fd8b16a"))
 		(pin "2"
 			(uuid "8c3545c6-11db-4cd9-b8b2-79f04a2ecde2"))
+		(pin "M1" (uuid "5c181429-384c-4daa-a218-6fc53f6c199a"))
+		(pin "M2" (uuid "434075cd-d09c-4745-afae-7ddb66e6e7ea"))
 		(instances
 			(project "4wd_microbit_robot_4aa"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
