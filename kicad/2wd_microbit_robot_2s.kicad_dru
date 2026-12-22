@@ -5,8 +5,8 @@
 	(severity ignore)
 	(condition "(A.Reference == 'J9' && B.Reference == 'J12') || (A.Reference == 'J12' && B.Reference == 'J9') || (A.Reference == 'J10' && B.Reference == 'J13') || (A.Reference == 'J13' && B.Reference == 'J10') || (A.Reference == 'C13' && B.Reference == 'C14') || (A.Reference == 'C14' && B.Reference == 'C13') || (A.Reference == 'C12' && B.Reference == 'C15') || (A.Reference == 'C15' && B.Reference == 'C12')"))
 
-# The 2S box (J3 wire pads, H2/H3 screw holes) is an alternative to the two holders: only one is fitted.
-(rule "2S box may overlap the holders"
+# The 2S box screw holes H2/H3 are under the two holders: only one of the two is fitted.
+(rule "2S box holes may overlap the holders"
 	(constraint courtyard_clearance)
 	(severity ignore)
-	(condition "A.Reference == 'J1' || B.Reference == 'J1' || A.Reference == 'J3' || A.Reference == 'H2' || A.Reference == 'H3' || B.Reference == 'J3' || B.Reference == 'H2' || B.Reference == 'H3'"))
+	(condition "A.Reference == 'H2' || A.Reference == 'H3' || B.Reference == 'H2' || B.Reference == 'H3'"))

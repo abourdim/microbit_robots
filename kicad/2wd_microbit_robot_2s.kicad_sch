@@ -46481,9 +46481,13 @@
 		)
 		(uuid "33acfe79-71ea-4ae9-b8b1-0fe34e18cb6c")
 	)
+	(no_connect
+		(at 614.68 53.34)
+		(uuid "0c6b1f0e-3c55-4b52-9d5e-8a1f6f1f2a10")
+	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 612.14 55.88 0)
+		(lib_id "4wd_camera_robot:SK12D07VG4")
+		(at 612.14 60.96 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -46491,7 +46495,7 @@
 		(dnp no)
 		(uuid "86914e7f-e68e-490f-9cb4-0f6a7e22d6b4")
 		(property "Reference" "SW1"
-			(at 615.95 54.61 0)
+			(at 618.49 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46499,8 +46503,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "POWER 12x12"
-			(at 615.95 57.15 0)
+		(property "Value" "POWER slide"
+			(at 618.49 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46508,7 +46512,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm_Wuerth-430476085716"
+		(property "Footprint" "4wd_camera_robot:SK12D07VG4"
 			(at 612.14 55.88 0)
 			(effects
 				(font
@@ -46526,7 +46530,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "POWER: 12x12 push button, pressed in = ON (use a self-locking 12x12)"
+		(property "Description" "main power slide switch, rear edge (carries gate current only)"
 			(at 612.14 55.88 0)
 			(effects
 				(font
@@ -46535,7 +46539,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C17702627"
+		(property "LCSC" "C393937"
 			(at 612.14 55.88 0)
 			(effects
 				(font
@@ -46553,7 +46557,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A)"
+		(property "MPN" "SK12D07VG4, in stock"
 			(at 612.14 55.88 0)
 			(effects
 				(font
@@ -46568,6 +46572,9 @@
 		(pin "2"
 			(uuid "c113e4a9-cb69-4e14-8471-8111078a4d5a")
 		)
+		(pin "COM"
+			(uuid "5e1f8a52-7c1d-4b0e-9a34-2d6c1f0b7e11")
+		)
 		(instances
 			(project "4wd_microbit_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -46579,7 +46586,7 @@
 	)
 	(wire
 		(pts
-			(xy 607.06 55.88) (xy 604.52 55.88)
+			(xy 612.14 66.04) (xy 604.52 66.04)
 		)
 		(stroke
 			(width 0)
@@ -46588,7 +46595,7 @@
 		(uuid "332b311d-79a4-4d0b-b40a-30d2f97b8897")
 	)
 	(label "PWR_G"
-		(at 604.52 55.88 180)
+		(at 604.52 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46599,7 +46606,7 @@
 	)
 	(wire
 		(pts
-			(xy 617.22 55.88) (xy 619.76 55.88)
+			(xy 609.6 53.34) (xy 604.52 53.34)
 		)
 		(stroke
 			(width 0)
@@ -46609,7 +46616,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 619.76 55.88 0)
+		(at 604.52 53.34 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -46617,7 +46624,7 @@
 		(dnp no)
 		(uuid "558df188-0e04-4a19-b31d-16c84ae42bd4")
 		(property "Reference" "#PWR0354"
-			(at 619.76 55.88 0)
+			(at 604.52 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46626,7 +46633,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 619.76 59.69 0)
+			(at 604.52 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46634,7 +46641,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 619.76 55.88 0)
+			(at 604.52 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46643,7 +46650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 619.76 55.88 0)
+			(at 604.52 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46652,7 +46659,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 619.76 55.88 0)
+			(at 604.52 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -46672,7 +46679,7 @@
 			)
 		)
 	)
-	(text "Q2 blocks a pack put in backwards. SW1 pressed in (ON) pulls the gate of Q4\nto GND and the pack reaches BAT+. Off: R18 keeps Q4 off\n(only the 470k cell divider R48/R49 stays on the pack, ~4.5 uA)."
+	(text "Q2 blocks a pack put in backwards. SW1 slid to ON pulls the gate of Q4\nto GND and the pack reaches BAT+. Off: R18 keeps Q4 off\n(only the 470k cell divider R48/R49 stays on the pack, ~4.5 uA)."
 		(exclude_from_sim no)
 		(at 527.00 70.50 0)
 		(effects
