@@ -7,6 +7,7 @@
 - NeoPixel chain: 20 LEDs. 0-9 rear right, 10-19 rear left.
 - PCA9685: channels 0-3 are free; 4-7 still drive the rear motors as on the 4WD.
 - Parts with the same function are grouped, outlined and labelled on the top silkscreen.
+- Each of the 5 micro:bit holes has 8 small plated holes (0.4 mm) in its ring, on the same net.
 - Connectors are named on both sides, pin by pin; the bottom labels read from below.
 - Compact layout: the buzzer, I2C mux and light sit beside the front sensor sockets and everything behind them moved 14 mm forward. Outline 135.1 x 144.0 mm (was 158.0), board area 137 cm2 (was 149). The longer version is commit a397e0c.
 - Use plain 43 mm wheels, not mecanum.
