@@ -155,7 +155,7 @@ function drawBoard() {
 
 
 /* ---------- modules plugged on the board (not footprints of their own): OLED eyes and laser ---------- */
-const CHAIN = [11, 12, 13, 17, 18, 19, 36, 37, 38, 39, 8, 32, 33, 34, 35, 9, 10, 14, 15, 16, 20, 21, 22, 26, 27, 28, 40, 41, 42, 43, 23, 44, 45, 46, 47, 24, 25, 29, 30, 31].map(n => 'D' + n); /* NeoPixels in data order: FL, FR, RR, RL */
+const CHAIN = [5, 6, 7, 11, 12, 13, 29, 30, 31, 33, 2, 26, 27, 28, 32, 3, 4, 8, 9, 10, 14, 15, 16, 20, 21, 22, 34, 35, 36, 40, 17, 37, 38, 39, 41, 18, 19, 23, 24, 25].map(n => 'D' + n); /* NeoPixels in data order: FL, FR, RR, RL */
 const WHEELS = {FL: [52.34, 44.45], FR: [212.5, 44.45], RR: [212.5, 130.4], RL: [52.34, 130.4]};
 const EYES = [[118.2, 20], [146.6, 20]];
 const moduleBoard = (x, y, w, h, fill) => `<rect x="${x - w / 2 + .5}" y="${y - h / 2 + .8}" width="${w}" height="${h}" rx="1" fill="#000" opacity=".35"/><rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="1" fill="${fill}" stroke="#0008" stroke-width=".3"/>`;

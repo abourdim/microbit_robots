@@ -71,7 +71,7 @@ const FX = {
     let live = true, busy = false;
     $('ctlb').innerHTML = `<div class="row">${btn('run', T('i2c'))}</div>`;
     const run = async () => { if (busy) return; busy = true; show('off'); read('');
-      for (const [r, a] of [['U7', '20'], ['U6', '40'], ['U5', '48'], ['U10', '71']]) { if (!live) return;
+      for (const [r, a] of [['U8', '20'], ['U7', '40'], ['U6', '48'], ['U11', '71']]) { if (!live) return;
         const [x, y] = centre(P[r]);
         $('fx').insertAdjacentHTML('beforeend', ringAt(x, y) + `<rect x="${x - 7}" y="${y - 12}" width="14" height="7" rx="2" fill="#ffd400" stroke="#1d1a2b" stroke-width=".5"/><text class="lab" x="${x}" y="${y - 8.2}">0x${a}</text>`);
         read(`${r} : 0x${a}`); await wait(750) }
@@ -89,7 +89,7 @@ const FX = {
     return () => clearInterval(timer);
   },
   bump() {
-    const B = {SW5: [4, 4], SW6: [0, 4], SW7: [4, 0], SW8: [0, 0], SW3: [1, 2], SW4: [3, 2]};
+    const B = {SW4: [4, 4], SW5: [0, 4], SW6: [4, 0], SW7: [0, 0], SW2: [1, 2], SW3: [3, 2]};
     $('ctlb').innerHTML = `<div class="row">${esc(T('bumpHint'))}</div>`;
     $('fx').innerHTML = Object.keys(B).map(r => { const [x, y] = centre(P[r]), big = P[r].bh > 8; return ringAt(x, y, 5) + `<rect class="hit" data-r="${r}" x="${x - (big ? 9 : 5)}" y="${y - (big ? 8 : 5)}" width="${big ? 18 : 10}" height="${big ? 16 : 10}" rx="3"/>` }).join('');
     const hit = (e, v) => { const h = e.target.closest('.hit'); if (!h) return; h.classList.toggle('on', v); px(...B[h.dataset.r], v);
@@ -132,7 +132,7 @@ const FX = {
   },
   light() {
     $('ctlb').innerHTML = rng('lu', T('lum'), 0, 100, 80);
-    const [x, y] = centre(P.R43);
+    const [x, y] = centre(P.R49);
     slide(() => { const v = +$('lu').value, night = v < 30; $('luo').textContent = v + ' %'; read(T(night ? 'night' : 'day'));
       $('stage').classList.toggle('night', night); show(night ? 'asleep' : 'happy'); leds(() => night ? '#ffd9a0' : null);
       $('fx').innerHTML = `<rect x="-100" y="-100" width="500" height="500" fill="#060914" opacity="${(.72 * Math.max(0, 1 - v / 60)).toFixed(2)}" style="pointer-events:none"/>` + ringAt(x, y, 6);
