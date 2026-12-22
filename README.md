@@ -20,4 +20,6 @@ Compact version: the front groups sit in one band and everything behind them mov
 
 Labels: every connector has its name and pin functions on the top and, mirrored to read from below, on the bottom. Style shared with the other boards (`conlbl.py`), with hand-placed exceptions in `labels_2s.py`; run both after `tidy.py`.
 
+micro:bit holes: each of the five plated 3.2 mm holes has 8 vias (0.4 mm drill, 0.8 mm copper) in its 6 mm ring, on the hole's own net. Applied with `kicad/scripts/2wd/ringvia.py`.
+
 ![top and bottom](2wd_2s_top_bottom.png)
