@@ -24,6 +24,8 @@ The guides in `4wd_2s/docs/assembly` and `4wd_4aa/docs/assembly` are older copie
 
 The QR codes printed on the boards open `https://abourdim.github.io/microbit_robots/<folder>/`, for example `.../4wd_1s/`. **Do not rename the six folders or this repository**: a printed code cannot be changed. What the page shows can be changed at any time, in `site/site.js`.
 
+The QR codes on the workshop posters open `https://abourdim.github.io/microbit_robots/missions/`, which leads to the workshop guide. Keep that folder too. If the guide moves, change the address in `missions/index.html`.
+
 GitHub Pages serves the `main` branch from the root folder.
 
 ## History
