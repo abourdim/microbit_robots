@@ -1,0 +1,6 @@
+(version 1)
+# Either/or footprints: only one of each pair is fitted, so their courtyards may overlap.
+(rule "alternate footprints may overlap"
+	(constraint courtyard_clearance)
+	(severity ignore)
+	(condition "(A.Reference == 'J9' && B.Reference == 'J12') || (A.Reference == 'J12' && B.Reference == 'J9') || (A.Reference == 'J10' && B.Reference == 'J13') || (A.Reference == 'J13' && B.Reference == 'J10') || (A.Reference == 'C13' && B.Reference == 'C14') || (A.Reference == 'C14' && B.Reference == 'C13') || (A.Reference == 'C12' && B.Reference == 'C15') || (A.Reference == 'C15' && B.Reference == 'C12')"))
