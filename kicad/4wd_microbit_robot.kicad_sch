@@ -57823,7 +57823,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "422aaae9-4ef6-4149-a459-f10733518a57")
-		(property "Reference" "BT1"
+		(property "Reference" "BT2"
 			(at 478.79 100.33 0)
 			(effects
 				(font
@@ -57904,7 +57904,7 @@
 		(instances
 			(project "4wd_microbit_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "BT1")
+					(reference "BT2")
 					(unit 1)
 				)
 			)
@@ -58014,7 +58014,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ce0efefc-3c97-4985-89cb-c3a5ecf66333")
-		(property "Reference" "BT2"
+		(property "Reference" "BT1"
 			(at 478.79 59.69 0)
 			(effects
 				(font
@@ -58095,7 +58095,7 @@
 		(instances
 			(project "4wd_microbit_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "BT2")
+					(reference "BT1")
 					(unit 1)
 				)
 			)
@@ -58958,7 +58958,7 @@
 		(uuid "33acfe79-71ea-4ae9-b8b1-0fe34e18cb6c")
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
+		(lib_id "4wd_camera_robot:SK12D07VG4")
 		(at 612.14 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -58967,82 +58967,41 @@
 		(dnp no)
 		(uuid "86914e7f-e68e-490f-9cb4-0f6a7e22d6b4")
 		(property "Reference" "SW1"
-			(at 615.95 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+			(at 616.0 53.34 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
-		(property "Value" "POWER 12x12"
-			(at 615.95 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
+		(property "Value" "POWER slide"
+			(at 616.0 58.42 0)
+			(effects (font (size 1.27 1.27)) (justify left))
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm_Wuerth-430476085716"
+		(property "Footprint" "4wd_camera_robot:SK12D07VG4"
 			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Datasheet" ""
 			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "Description" "POWER: 12x12 push button, pressed in = ON (use a self-locking 12x12)"
+		(property "Description" "Slide switch SPDT, right angle"
 			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC" "C17702627"
+		(property "LCSC" "C393937"
 			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
-		(property "LCSC_status" "ok"
+		(property "MPN" "SK12D07VG4"
 			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A)"
-			(at 612.14 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+			(effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(pin "1"
-			(uuid "071834c1-2054-46ae-9dde-9c22e7161724")
+			(uuid "f6cbd66a-2c1f-405b-86f2-09de9e88dc00")
+		)
+		(pin "COM"
+			(uuid "0a7444a8-584c-43e4-bb36-dffbd6432f64")
 		)
 		(pin "2"
-			(uuid "c113e4a9-cb69-4e14-8471-8111078a4d5a")
+			(uuid "a16f3bbd-bcc9-4cef-9c26-d19bdb1a35da")
 		)
 		(instances
 			(project "4wd_microbit_robot"
@@ -59053,18 +59012,8 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 607.06 55.88) (xy 604.52 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "332b311d-79a4-4d0b-b40a-30d2f97b8897")
-	)
 	(label "PWR_G"
-		(at 604.52 55.88 180)
+		(at 612.14 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59072,16 +59021,6 @@
 			(justify right bottom)
 		)
 		(uuid "b24cfdc1-505a-4c1a-9fc8-017b753789ad")
-	)
-	(wire
-		(pts
-			(xy 617.22 55.88) (xy 619.76 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7209e512-5a83-4265-866b-722b3b7ff8d0")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -63161,6 +63100,40 @@
 			(justify right bottom)
 		)
 		(uuid "983756e3-9257-482b-b1ee-4eb023a1be75")
+	)
+	(wire
+		(pts
+			(xy 609.6 48.26) (xy 609.6 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6490d1a-bd29-49c4-aa56-0902459d1eb2")
+	)
+	(wire
+		(pts
+			(xy 609.6 45.72) (xy 619.76 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bd6013a-e642-4a06-9672-cff310374dc2")
+	)
+	(wire
+		(pts
+			(xy 619.76 45.72) (xy 619.76 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16233485-5c81-418a-b666-c24d6c897d68")
+	)
+	(no_connect
+		(at 614.68 48.26)
+		(uuid "14c99d92-4167-40c3-83a5-70b59fea0e74")
 	)
 	(sheet_instances
 		(path "/"
