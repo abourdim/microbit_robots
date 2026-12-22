@@ -28,4 +28,9 @@ for d in b.GetDrawings():
         else: o['edge'].append([(M(d.GetStart().x), M(d.GetStart().y)), (M(d.GetEnd().x), M(d.GetEnd().y))])
     elif d.GetLayer() in (pcbnew.F_Mask, pcbnew.B_Mask) and d.GetClass() == 'PCB_SHAPE':
         i = 0 if d.GetLayer() == pcbnew.F_Mask else 1; q = polys(d, d.GetLayer(), w / 2 + .1); o['obs'][i] += q; o['vobs'] += polys(d, d.GetLayer(), VD / 2 + .1)
+for f in b.GetFootprints():                                    # slots and holes drawn inside a footprint
+    for d in f.GraphicalItems():
+        if d.GetLayer() == pcbnew.Edge_Cuts:
+            q = pcbnew.SHAPE_POLY_SET(); d.TransformShapeToPolygon(q, pcbnew.Edge_Cuts, 0, F(0.01), pcbnew.ERROR_OUTSIDE)
+            for i in range(q.OutlineCount()): ch = q.Outline(i); o['edge'].append([(M(ch.CPoint(k).x), M(ch.CPoint(k).y)) for k in range(ch.PointCount())])
 json.dump(o, open(sys.argv[5], 'w'))

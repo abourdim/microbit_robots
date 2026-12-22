@@ -7,6 +7,7 @@
 - NeoPixel chain: 20 LEDs. 0-9 rear right, 10-19 rear left.
 - PCA9685: channels 0-3 are free; 4-7 still drive the rear motors as on the 4WD.
 - Parts with the same function are grouped, outlined and labelled on the top silkscreen.
+- Compact layout: the buzzer, I2C mux and light sit beside the front sensor sockets and everything behind them moved 14 mm forward. Outline 135.1 x 144.0 mm (was 158.0), board area 137 cm2 (was 149). The longer version is the tag `full-size`.
 - Use plain 43 mm wheels, not mecanum.
 
 Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
