@@ -143,3 +143,10 @@ nudge would hit neighbouring tracks. 3V3 LDO is U4, C7 and
 C9; the 470 uF bulk capacitor C11 has its own VSYS BULK outline. Group lists: `kicad/scripts/4aa/layout.json`.
 Before each check the schematic is annotated (no missing or duplicate references, existing ones kept) and the PCB
 fields are synced from the schematic netlist (`routing/sync.py`), then ERC, DRC and parity are run.
+
+## Connector labels (22 Dec 2026)
+
+Every connector and bumper switch is labelled on both sides, by `kicad/scripts/4aa/routing/conlbl.py`:
+pin names 0.8 mm high, written across the pin row just outside the part outline (0.6 mm along the row where a
+3-character name has no room across it), and the connector name 1.0 mm high along the row on the other side.
+The bottom copy is mirrored so it reads from below. The servo names that were shifted by one (J18/J19) are fixed.
