@@ -1,4 +1,5 @@
-// Text and links of the web pages. A page with <body data-board="4wd_1s"> shows that robot; without it, the list of six.
+// Text and links of the web pages. A page with <body data-board="4wd_1s"> shows the 4WD 1S robot; without it, the list of six.
+const folder = b => b.replace('_', '_microbit_robot_');   // 4wd_1s -> 4wd_microbit_robot_1s
 const REPO = 'https://github.com/abourdim/microbit_robots';
 const GUIDE = {'4wd_1s': 'docs/assembly/atelier.html'};   // robots that have their own mission book, path inside the robot's folder
 const NAMES = {'4wd_1s': '4WD 1S', '4wd_2s': '4WD 2S', '4wd_4aa': '4WD 4×AA', '2wd_1s': '2WD 1S', '2wd_2s': '2WD 2S', '2wd_4aa': '2WD 4×AA'};
@@ -53,11 +54,11 @@ function robot(t) {
   const guide = GUIDE[board] ? `<a class="main" href="${GUIDE[board]}?lang=${lang}">${t.guide}</a>` : '';
   return `<div class="robot"><div>${picture(board)}<p class="note">${t.drawing}</p></div><div>
     <h1 dir="ltr">${NAMES[board]}</h1><p>${comma(summary(board, t))}</p><p class="power">${t.care[board.split('_')[1]]}</p>
-    <div class="go">${guide}<a href="${REPO}/tree/main/${board}">${t.files}</a><a href="../?lang=${lang}">${t.all}</a></div>
+    <div class="go">${guide}<a href="${REPO}/tree/main/${folder(board)}">${t.files}</a><a href="../?lang=${lang}">${t.all}</a></div>
     <p class="note">${t.state}</p></div></div>`;
 }
 const list = t => `<h1>${t.title}</h1><p>${t.intro}</p><ul class="list">${Object.keys(NAMES).map(b =>
-  `<li><a href="${b}/?lang=${lang}">${picture(b)}<h2 dir="ltr">${NAMES[b]}</h2><span>${comma(summary(b, t))}</span></a></li>`).join('')}</ul>`;
+  `<li><a href="${folder(b)}/?lang=${lang}">${picture(b)}<h2 dir="ltr">${NAMES[b]}</h2><span>${comma(summary(b, t))}</span></a></li>`).join('')}</ul>`;
 
 function draw() {
   const t = TEXT[lang], h = document.documentElement;
