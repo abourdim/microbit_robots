@@ -145,6 +145,8 @@ BT1 (18650 holder), J1 (JST-PH) and J3 (screw terminal) are all fitted and all c
 
 ### Fix
 
+*(J1 was put back on 22 December 2026, see [Rear power input](#rear-power-input-22-december-2026).)*
+
 Keep two battery inputs, the 18650 holder and a Phoenix screw terminal, and drop the JST:
 
 | Ref | Change |
@@ -211,6 +213,26 @@ library.
 Still to check by eye in KiCad: the new tracks and the outlines were placed by a script, so some tracks take
 longer paths than a person would draw (DW_OD most of all), and 11 outline segments touch a neighbouring part's
 silk in tight spots (J3, U11/C44, Q4, the micro:bit "3V" pin label). Nothing has been checked against a real 18650 or a stalled motor.
+
+## Rear power input (22 December 2026)
+
+Rule for all boards: the JST, the Phoenix terminal and the power switch sit at the rear edge, on the top side,
+facing backwards. This replaces the "J1 not fitted" part of fix 3.
+
+| Ref | Now |
+|---|---|
+| J1 | JST-PH S2B-PH-K-S (C173752), **fitted again**, same place: (114.0, 146.6) |
+| J3 | Phoenix MPT 0.5, unchanged: (123.1, 149.35) |
+| SW1 | the 12x12 button at the front is replaced by a right-angle push button, C&K PTS645VK39-2 LFS (C285519), at (154.5, 149.8), pressed from the rear |
+
+- SW1 stays a push button, not the slide switch of the 4xAA board: the IP5306 KEY pin needs short presses (one
+  press on, two presses within 1 s off). A slide switch would read as one long press and would not cut the battery.
+- **Connect only one of BT1, J1 or J3.** The back silkscreen says so.
+- **J1 limits:** JST-PH is rated 2 A and the IP5306 charges at about 2.1 A. Only plug in a cell that accepts a
+  2.1 A charge, never a small LiPo. BT1 or J3 is the better choice for charging and for full load.
+- PWR_BTN re-routed from R49 to the rear (2 vias); the VSYS track on the back moved 1.9 mm forward round the
+  button's support pins.
+- DRC: 0 errors, 0 unconnected, schematic parity clean. Not built or tested yet.
 
 ## Still open from the review
 

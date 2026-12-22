@@ -24750,7 +24750,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Phoenix screw terminal, battery input next to J1: use BT1 or J3, never both"
+		(property "Description" "Phoenix screw terminal, battery input next to J1: connect only one of BT1, J1 or J3"
 			(at 471.17 48.26 0)
 			(effects
 				(font
@@ -33009,7 +33009,7 @@
 				)
 			)
 		)
-		(property "Value" "POWER 12x12"
+		(property "Value" "POWER side push"
 			(at 861.06 38.895 0)
 			(effects
 				(font
@@ -33017,7 +33017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH-12mm_Wuerth-430476085716"
+		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -33044,7 +33044,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C17702627"
+		(property "LCSC" "C285519"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -33062,7 +33062,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "DEALON TC-1212DR-9.5H 12x12 THT (option A)"
+		(property "MPN" "C&K PTS645VK39-2 LFS, right angle, rear edge"
 			(at 861.06 35.56 0)
 			(effects
 				(font
@@ -51918,7 +51918,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "fa06eb58-1223-40f3-bd31-1c268ea8cc36")
 		(property "Reference" "J1"
 			(at 488.96 36.83 0)
@@ -51954,7 +51954,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "JST battery input: connect only one of BT1, J1 or J3"
 			(at 487.68 35.56 0)
 			(effects
 				(font
@@ -51981,7 +51981,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "S2B-PH-K-S; do not fit: JST-PH is rated 2 A and the IP5306 charges at 2.1 A"
+		(property "MPN" "S2B-PH-K-S; rated 2 A: only a cell that accepts a 2.1 A charge"
 			(at 487.68 35.56 0)
 			(effects
 				(font

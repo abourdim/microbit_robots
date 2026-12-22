@@ -468,7 +468,7 @@ const tour = {fr: [
   [73.8, 87.3, 'Les bras', 'Deux servomoteurs, un de chaque côté.', 10],
   [212.5, 130.4, 'Les moteurs', 'Quatre moteurs, un par roue.', 11],
   [106, 99.5, 'La batterie', 'Une 18650, comme dans un vélo électrique. Elle se recharge par USB-C.', 8],
-  [126, 71.7, 'Le bouton POWER', 'Un appui : allumé. Deux appuis rapides : éteint.', 2],
+  [152.3, 150, 'Le bouton POWER', 'Un appui : allumé. Deux appuis rapides : éteint.', 2],
 ]};
 
 const ui = {fr: {
