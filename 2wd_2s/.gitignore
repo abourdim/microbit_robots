@@ -1,0 +1,13 @@
+# KiCad local and generated files
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+#auto_saved_files#
+*-bak
+~*.lck
+__pycache__/
+
+# Local archives (old zip snapshots)
+archive/
