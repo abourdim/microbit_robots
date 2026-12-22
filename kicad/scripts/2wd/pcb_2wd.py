@@ -195,7 +195,7 @@ def trim(net):
         for j in range(len(N)):
             if i != j and bb[i].Intersects(bb[j]):
                 for L in LL:
-                    if N[i].IsOnLayer(L) and N[j].IsOnLayer(L) and any(N[j].GetEffectiveShape(L).Collide(q, wid(N[i], L)) for q in ends(N[i])): adj[i].add(j); adj[j].add(i); break
+                    if N[i].IsOnLayer(L) and N[j].IsOnLayer(L) and any(N[j].GetEffectiveShape(L).Collide(q, 1000) for q in ends(N[i])): adj[i].add(j); adj[j].add(i); break
     live = set(range(len(N))); pads_ = range(len(T), len(N))
     def ncomp():
         seen = set(); c = 0
@@ -212,6 +212,10 @@ def trim(net):
         live.discard(i)
         if ncomp() > base: live.add(i)
         else: b.Delete(T[i]); cut += 1
+    while True:                                   # leaves: copper touching at most one other piece of the net
+        leaf = [i for i in live if i < len(T) and len(adj[i] & live) <= 1 and (net != '/NEO_DIN' or front_(i))]
+        if not leaf: break
+        for i in leaf: live.discard(i); b.Delete(T[i]); cut += 1
     seen = set(pads_); st = list(pads_)
     while st:
         for v in adj[st.pop()]:
@@ -219,9 +223,24 @@ def trim(net):
     for i in range(len(T)):
         if i in live and i not in seen: b.Delete(T[i]); cut += 1
     print('  ', net, 'dead front branches cut', cut, 'pad islands', base)
+def heal(net):
+    # a track end whose round cap overlaps another track, but whose centre misses it: add the short link KiCad needs
+    T = [t for t in b.GetTracks() if t.GetNetname() == net and t.GetClass() == 'PCB_TRACK']; n = 0
+    for t in T:
+        for q in (t.GetStart(), t.GetEnd()):
+            for o in T:
+                if o.m_Uuid.AsString() == t.m_Uuid.AsString() or o.GetLayer() != t.GetLayer() or not o.GetBoundingBox().Intersects(t.GetBoundingBox()): continue
+                if o.GetEffectiveShape().Collide(q, 1000) or not o.GetEffectiveShape().Collide(q, t.GetWidth() // 2): continue
+                a, c = o.GetStart(), o.GetEnd(); L2 = (c.x - a.x) ** 2 + (c.y - a.y) ** 2
+                f = 0 if not L2 else max(0, min(1, ((q.x - a.x) * (c.x - a.x) + (q.y - a.y) * (c.y - a.y)) / L2))
+                k = pcbnew.PCB_TRACK(b); k.SetStart(q); k.SetEnd(pcbnew.VECTOR2I(int(a.x + f * (c.x - a.x)), int(a.y + f * (c.y - a.y))))
+                k.SetWidth(t.GetWidth()); k.SetLayer(t.GetLayer()); k.SetNet(t.GetNet()); b.Add(k); n += 1
+    print('  ', net, 'near-miss joins closed', n)
+for q in ('VSYS', 'VMOT'): heal(q)
 for q in ('VSYS', 'VMOT', '/NEO_DIN'): trim(q)
+KEEP = ('VSYS', 'VMOT', '/NEO_DIN')               # trim() already cleaned these; a bare end may still feed a mid-track joint
 while True:
-    dead = [t for t in dangling() if t.GetNetname() in ('VSYS', 'VMOT', '/NEO_DIN') or t.m_Uuid.AsString() not in old]
+    dead = [t for t in dangling() if t.m_Uuid.AsString() not in old and t.GetNetname() not in KEEP]
     if not dead: break
     for t in dead: b.Delete(t)
 tb = b.GetTitleBlock(); tb.SetTitle(title); tb.SetDate('2026-12-21'); tb.SetRevision('v1'); b.SetTitleBlock(tb)

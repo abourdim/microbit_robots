@@ -10,10 +10,17 @@ for it in list(b.GetTracks()) + list(b.GetPads()):
     pad = it.GetClass() == 'PAD'
     for i, L in enumerate(Ls):
         if it.IsOnLayer(L):
-            if it.GetNetname() == net: o['own'].append({'l': i, 'p': polys(it, L, 0), 'id': it.m_Uuid.AsString(), 'pad': pad, 'pts': [(M(q.x), M(q.y)) for q in ([it.GetPosition()] if it.GetClass() != 'PCB_TRACK' else [it.GetStart(), it.GetEnd()])]})
+            if it.GetNetname() == net: o['own'].append({'l': i, 'p': polys(it, L, -0.05), 'id': it.m_Uuid.AsString(), 'pad': pad, 'pts': [(M(q.x), M(q.y)) for q in ([it.GetPosition()] if it.GetClass() != 'PCB_TRACK' else [it.GetStart(), it.GetEnd()])]})
             else: o['obs'][i] += polys(it, L, c + w / 2); o['vobs'] += polys(it, L, c + VD / 2)
     if pad and it.HasHole(): q = it.GetPosition(); o['holes'].append((M(q.x), M(q.y), M(max(it.GetDrillSize().x, it.GetDrillSize().y)) / 2))
     elif it.GetClass() == 'PCB_VIA': q = it.GetPosition(); o['holes'].append((M(q.x), M(q.y), M(it.GetDrillValue()) / 2))
+for z in b.Zones():
+    if z.GetNetname() == net:
+        for i, L in enumerate(Ls):
+            if z.IsOnLayer(L):
+                s = z.GetFilledPolysList(L)
+                for k in range(s.OutlineCount()):
+                    ch = s.Outline(k); o['own'].append({'l': i, 'p': [[(M(ch.CPoint(j).x), M(ch.CPoint(j).y)) for j in range(ch.PointCount())]], 'id': f'z{i}-{k}', 'pad': False, 'pts': []})
 for d in b.GetDrawings():
     if d.GetLayer() == pcbnew.Edge_Cuts:
         if d.GetShapeStr() == 'Polygon':

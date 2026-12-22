@@ -21,22 +21,34 @@ B = [np.array(ras(d['obs'][i], [(e, EC + w / 2) for e in d['edge']])) for i in (
 VB = hol(ras(d['vobs'], [(e, EC + VR) for e in d['edge']]), 0.15 + 0.25)
 new = []
 own = d['own']
-def cl():
-    par = list(range(len(own))); m = []
-    for o in own: m.append(np.array(ras(o['p'])))
-    def rt(i):
-        while par[i] != i: i = par[i]
-        return i
-    for i in range(len(own)):
-        for j in range(i):
-            if rt(i) != rt(j) and ((own[i]['id'] == own[j]['id']) or (own[i]['l'] == own[j]['l'] and (m[i] & m[j]).any())): par[rt(i)] = rt(j)
-    g = {}
-    for i in range(len(own)): g.setdefault(rt(i), []).append(i)
-    return list(g.values()), m
-gs, m = cl(); print('islands', len(gs))
+def crop(o):
+    pts = [q for p in o['p'] for q in P(p)]; x0 = int(min(q[0] for q in pts)); y0 = int(min(q[1] for q in pts)); x1 = int(max(q[0] for q in pts)) + 2; y1 = int(max(q[1] for q in pts)) + 2
+    im = Image.new('1', (x1 - x0, y1 - y0)); dr = ImageDraw.Draw(im)
+    for p in o['p']: dr.polygon([(x - x0, y - y0) for x, y in P(p)], fill=1, outline=1)
+    return x0, y0, x1, y1, np.array(im)
+m = [crop(o) for o in own]; par = list(range(len(own)))
+def rt(i):
+    while par[i] != i: par[i] = par[par[i]]; i = par[i]
+    return i
+first = {}
+for i, o in enumerate(own):
+    if o['id'] in first: par[rt(i)] = rt(first[o['id']])
+    else: first[o['id']] = i
+for i in range(len(own)):
+    a = m[i]
+    for j in range(i):
+        c = m[j]
+        if own[i]['l'] != own[j]['l'] or a[0] >= c[2] or c[0] >= a[2] or a[1] >= c[3] or c[1] >= a[3] or rt(i) == rt(j): continue
+        x0, y0, x1, y1 = max(a[0], c[0]), max(a[1], c[1]), min(a[2], c[2]), min(a[3], c[3])
+        if (a[4][y0 - a[1]:y1 - a[1], x0 - a[0]:x1 - a[0]] & c[4][y0 - c[1]:y1 - c[1], x0 - c[0]:x1 - c[0]]).any(): par[rt(i)] = rt(j)
+g = {}
+for i in range(len(own)): g.setdefault(rt(i), []).append(i)
+gs = sorted(g.values(), key=len)
+haspad = [q for q in gs if any(own[i]['pad'] for i in q)]; print('islands', len(gs), 'with pads', len(haspad)); gs = haspad
 masks = [[np.zeros((H, W), bool), np.zeros((H, W), bool)] for _ in gs]
-for k, g in enumerate(gs):
-    for i in g: masks[k][own[i]['l']] |= m[i]
+for k, q in enumerate(gs):
+    for i in q: x0, y0, x1, y1, z = m[i]; masks[k][own[i]['l']][y0:y1, x0:x1] |= z
+fail = 0
 while len(masks) > 1:
     S = masks[0]; T = [sum(q[l] for q in masks[1:]) > 0 for l in (0, 1)]
     dist = {}; pq = []; prev = {}
@@ -61,7 +73,9 @@ while len(masks) > 1:
             q = prev.get(s); turn = 0 if q is None or (y - q[1], x - q[2]) == (dy, dx) else .3
             v = dist[s] + c + turn
             if v < dist.get(n, 1e9): dist[n] = v; prev[n] = s; heapq.heappush(pq, (v + h(n[1], n[2]), n))
-    if not end: print('NO ROUTE'); sys.exit(1)
+    if not end:
+        print('NO ROUTE for one island, size', len(gs[order[0]]) if 'order' in globals() else '', 'at', [round(X0 + G * float(np.mean(np.nonzero(S[0] | S[1])[1])), 1), round(Y0 + G * float(np.mean(np.nonzero(S[0] | S[1])[0])), 1)])
+        fail += 1; masks.pop(0); continue
     path = [end]
     while path[-1] in prev: path.append(prev[path[-1]])
     print('route length mm', round(dist[end] * G, 1))
@@ -75,4 +89,4 @@ while len(masks) > 1:
     for l in (0, 1): masks[0][l] = masks[0][l] | masks[k][l]
     for l, y, x in path: masks[0][l][y, x] = True
     masks.pop(k)
-json.dump(new, open(sys.argv[2], 'w')); print('items', len(new))
+json.dump(new, open(sys.argv[2], 'w')); print('items', len(new), 'failed islands', fail); sys.exit(1 if fail and not new else 0)
