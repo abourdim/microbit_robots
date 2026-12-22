@@ -20,6 +20,11 @@ for n in kids(kids(nl, 'nets')[0], 'net'):
 
 # 2. footprints
 gone = []; removed = []
+# group outlines on the silkscreen: note what each frame holds before anything is removed
+frames = []
+for d in b.GetDrawings():
+    if d.GetLayer() == pcbnew.F_SilkS and d.GetClass() == 'PCB_SHAPE' and d.GetShapeStr() == 'Rect':
+        frames.append((d, {fp.GetReference() for fp in b.GetFootprints() if d.GetBoundingBox().Contains(fp.GetPosition())}))
 for fp in list(b.GetFootprints()):
     r = fp.GetReference()
     linked = fp.GetPath().AsString() not in ('', '/')
@@ -28,6 +33,20 @@ for fp in list(b.GetFootprints()):
 left = {fp.GetReference() for fp in b.GetFootprints()}
 print('removed', len(removed), ' '.join(sorted(removed)))
 print('in schematic, not on board:', sorted(set(comps) - left))
+for d, refs in frames:
+    if refs & {'U8', 'U9'}: b.Delete(d)                                         # frames of the front motor drivers
+    elif refs & {'R29', 'R30', 'R31', 'R32'}:                                   # pull-downs: refit to the four that stay
+        k = pcbnew.BOX2I()
+        for i, r in enumerate(sorted(refs & left)):
+            f = b.FindFootprintByReference(r); q = f.GetBoundingBox(False)
+            k = q if i == 0 else k; k.Merge(q)
+        k.Inflate(F(0.3)); d.SetStart(k.GetOrigin()); d.SetEnd(k.GetEnd())
+        for t in b.GetDrawings():
+            if t.GetClass() == 'PCB_TEXT' and t.GetText() == 'PWM PULL-DOWNS':  # keep the label centred beside its frame
+                c = t.GetBoundingBox().GetCenter(); side = c.x < k.GetLeft() or c.x > k.GetRight()
+                t.Move(pcbnew.VECTOR2I(0, k.GetCenter().y - c.y) if side else pcbnew.VECTOR2I(k.GetCenter().x - c.x, 0))
+for d in list(b.GetDrawings()):
+    if d.GetClass() == 'PCB_TEXT' and d.GetText() in ('MOTOR FL', 'MOTOR FR'): b.Delete(d)
 info = b.GetNetInfo()
 for t in b.GetTracks():
     if t.GetNetname() == '/NEO_D4': t.SetNet(b.FindNet('/NEO_DIN'))
