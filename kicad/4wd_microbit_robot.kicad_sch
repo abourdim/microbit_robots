@@ -15252,7 +15252,7 @@
 		)
 		(uuid "08342ec6-1135-4581-91d0-afeef2cdab71")
 	)
-	(text "micro:bit V2 lies flat, face up, on 5 x M3 bolts and 10 mm standoffs through its rings\n(P0, P1, P2, 3V, GND). No other edge-connector pin is used.\nP0: NeoPixel data through U13 to 5 V (R12 33 Ω, R11 10k pull-down). P1: I²C SDA, P2: I²C SCL (R1, R2 4.7k).\n3V is fed from +3V3 (U4 AP2112K). With the robot off, USB on the micro:bit powers +3V3.\nFirmware: turn sound off on P0 (V2 sends audio to P0 by default); I²C on P1/P2\n(MicroPython: i2c.init(sda=pin1, scl=pin2)); poll the XL9535, its INT_N is not wired.\nThe buzzer is on XL9535 P05 (BUZZ), the V2 has its own speaker as well."
+	(text "micro:bit V2 lies flat, face up, on 5 x M3 bolts and 10 mm standoffs through its rings\n(P0, P1, P2, 3V, GND). No other edge-connector pin is used.\nP0: NeoPixel data through U3 to 5 V (R9 33 Ω, R8 10k pull-down). P1: I²C SDA, P2: I²C SCL (R1, R2 4.7k).\n3V is fed from +3V3 (U5 AP2112K). With the robot off, USB on the micro:bit powers +3V3.\nFirmware: turn sound off on P0 (V2 sends audio to P0 by default); I²C on P1/P2\n(MicroPython: i2c.init(sda=pin1, scl=pin2)); poll the XL9535, its INT_N is not wired.\nThe buzzer is on XL9535 P05 (BUZZ), the V2 has its own speaker as well."
 		(exclude_from_sim no)
 		(at 22.86 66.04 0)
 		(effects
@@ -15274,7 +15274,7 @@
 		)
 		(uuid "0d0217ca-baaa-4eb7-be28-f45f4b3d6c6a")
 	)
-	(text "SW1 on: Q10 turns Q9 on (V5_RAW to VSYS, soft start R52 + C79) and C80 + R53 make Q11\npress KEY once for about 0.5 to 0.8 s.\nSW1 off: VSYS and 3.3 V are cut, MOT_EN falls and Q1 cuts the motors;\nthe IP5306 goes to standby after 32 s.\nThe IP5306 stays on the cell, so USB-C charges with SW1 on or off.\nSW1 carries only microamps (rated 0.3 A).\nIf the 5 V has stopped, slide SW1 off, wait 2 s, then on (two quick off-on moves count as a double press = off)."
+	(text "SW1 on: Q5 turns Q4 on (V5_RAW to VSYS, soft start R17 + C13) and C7 + R12 make Q3\npress KEY once for about 0.5 to 0.8 s.\nSW1 off: VSYS and 3.3 V are cut, MOT_EN falls and Q1 cuts the motors;\nthe IP5306 goes to standby after 32 s.\nThe IP5306 stays on the cell, so USB-C charges with SW1 on or off.\nSW1 carries only microamps (rated 0.3 A).\nIf the 5 V has stopped, slide SW1 off, wait 2 s, then on (two quick off-on moves count as a double press = off)."
 		(exclude_from_sim no)
 		(at 843.26 118.11 0)
 		(effects
@@ -15340,7 +15340,7 @@
 		)
 		(uuid "185d0f85-974e-481a-aaa1-9e73a853a364")
 	)
-	(text "RR ring 20-29: top 20: D20 (centre), 21: D21, 22: D22, 23: D26, 24: D27; bottom 25: D28 (centre), 26: D40, 27: D41, 28: D42, 29: D43"
+	(text "RR ring 20-29: top 20: D14 (centre), 21: D15, 22: D16, 23: D20, 24: D21; bottom 25: D22 (centre), 26: D34, 27: D35, 28: D36, 29: D40"
 		(exclude_from_sim no)
 		(at 765.02 240 0)
 		(effects
@@ -15373,7 +15373,7 @@
 		)
 		(uuid "2a80f155-48b0-4a42-bf4a-6988fbb4b9a1")
 	)
-	(text "LED rings: 10 XL-5050RGBC-2812B NeoPixels per wheel (5 on top, 5 underneath), one chain from micro:bit P0 through U13"
+	(text "LED rings: 10 XL-5050RGBC-2812B NeoPixels per wheel (5 on top, 5 underneath), one chain from micro:bit P0 through U3"
 		(exclude_from_sim no)
 		(at 762.508 193.04 0)
 		(effects
@@ -15461,7 +15461,7 @@
 		)
 		(uuid "500321df-e7de-451f-9a6d-c1e8d1e9a778")
 	)
-	(text "KEY pulse from Q11"
+	(text "KEY pulse from Q3"
 		(exclude_from_sim no)
 		(at 632.46 92.71 0)
 		(effects
@@ -15494,7 +15494,7 @@
 		)
 		(uuid "5ac6f973-8cca-409b-a213-5b5cc64f6c65")
 	)
-	(text "Ring RR, bottom side: 4 NeoPixels under the top ring LEDs, chained after D28; 100 nF on the diagonals"
+	(text "Ring RR, bottom side: 4 NeoPixels under the top ring LEDs, chained after D22; 100 nF on the diagonals"
 		(exclude_from_sim no)
 		(at 765.02 692.53 0)
 		(effects
@@ -15560,7 +15560,7 @@
 		)
 		(uuid "71e05a0b-f23e-4473-8987-80b4c37383f6")
 	)
-	(text "Ring FR, bottom side: 4 NeoPixels under the top ring LEDs, chained after D8; 100 nF on the diagonals"
+	(text "Ring FR, bottom side: 4 NeoPixels under the top ring LEDs, chained after D2; 100 nF on the diagonals"
 		(exclude_from_sim no)
 		(at 765.02 571.91 0)
 		(effects
@@ -15593,7 +15593,7 @@
 		)
 		(uuid "79c6aeee-b053-4c84-83c9-5575f5b91ee7")
 	)
-	(text "Ring FL, bottom side: 4 NeoPixels under the top ring LEDs, chained after D19; 100 nF on the diagonals"
+	(text "Ring FL, bottom side: 4 NeoPixels under the top ring LEDs, chained after D13; 100 nF on the diagonals"
 		(exclude_from_sim no)
 		(at 906.64 571.94 0)
 		(effects
@@ -15604,7 +15604,7 @@
 		)
 		(uuid "7dac2a39-327b-4dc0-bcb1-45ac1c73eee2")
 	)
-	(text "Motor power switch (Q1, Q3)"
+	(text "Motor power switch (Q1, Q6)"
 		(exclude_from_sim no)
 		(at 716.25 29.5 0)
 		(effects
@@ -15648,7 +15648,7 @@
 		)
 		(uuid "819266af-7d65-4f72-a980-4aa9605d69b1")
 	)
-	(text "U13 74AHCT1G125 lifts the\nP0 data from 3.3 V to 5 V\n(NeoPixels on VSYS = 5 V)."
+	(text "U3 74AHCT1G125 lifts the\nP0 data from 3.3 V to 5 V\n(NeoPixels on VSYS = 5 V)."
 		(exclude_from_sim no)
 		(at 114.3 86.36 0)
 		(effects
@@ -15670,7 +15670,7 @@
 		)
 		(uuid "8509ba85-4893-4a7d-a4f7-c9ac55ccc8c9")
 	)
-	(text "FR ring 10-19: bottom 10: D8 (centre), 11: D32, 12: D33, 13: D34, 14: D35; top 15: D9, 16: D10, 17: D14, 18: D15, 19: D16 (centre)"
+	(text "FR ring 10-19: bottom 10: D2 (centre), 11: D26, 12: D27, 13: D28, 14: D32; top 15: D3, 16: D4, 17: D8, 18: D9, 19: D10 (centre)"
 		(exclude_from_sim no)
 		(at 765.02 234 0)
 		(effects
@@ -15692,7 +15692,7 @@
 		)
 		(uuid "9bf9ec98-1d38-466e-b781-630cf1524cfa")
 	)
-	(text "C11 on VSYS (5 V), C12-C15 on VMOT (motors)"
+	(text "C21 on VSYS (5 V), C22-C25 on VMOT (motors)"
 		(exclude_from_sim no)
 		(at 837.94 160.02 0)
 		(effects
@@ -15769,7 +15769,7 @@
 		)
 		(uuid "b1acd851-5b08-4907-8849-321d63cf9e65")
 	)
-	(text "IP5306-I2C at I²C address 0x75, on PCA9546 channel 2 (PB_SDA / PB_SCL).\nDo not set SYS_CTL0 (0x00) bit 1 (boost always on): with SW1 off the chip must reach standby.\nIt turns off below ~45 mA after 32 s; R54-R56 keep the load above that while SW1 is on.\nRead 0x70 bit 3 (charging) and 0x71 bit 3 (full) to show the charge state.\nQ11 gives one short KEY press each time SW1 is switched on. INT not used.\nL1 1 µH, 9 A saturation. R45/C71 and R46/C75 are the snubbers of the datasheet (fig. 8)."
+	(text "IP5306-I2C at I²C address 0x75, on PCA9546 channel 2 (PB_SDA / PB_SCL).\nDo not set SYS_CTL0 (0x00) bit 1 (boost always on): with SW1 off the chip must reach standby.\nIt turns off below ~45 mA after 32 s; R18-R20 keep the load above that while SW1 is on.\nRead 0x70 bit 3 (charging) and 0x71 bit 3 (full) to show the charge state.\nQ3 gives one short KEY press each time SW1 is switched on. INT not used.\nL1 1 µH, 9 A saturation. R14/C10 and R15/C12 are the snubbers of the datasheet (fig. 8)."
 		(exclude_from_sim no)
 		(at 591 114.3 0)
 		(effects
@@ -15780,7 +15780,7 @@
 		)
 		(uuid "b1fdf878-8ad8-4d58-9057-d592639ce1a5")
 	)
-	(text "Ring RL, bottom side: 4 NeoPixels under the top ring LEDs, chained after D23; 100 nF on the diagonals"
+	(text "Ring RL, bottom side: 4 NeoPixels under the top ring LEDs, chained after D17; 100 nF on the diagonals"
 		(exclude_from_sim no)
 		(at 908.21 693.83 0)
 		(effects
@@ -15813,7 +15813,7 @@
 		)
 		(uuid "d5afb4ad-31b8-4588-a519-05e239788c7e")
 	)
-	(text "RL ring 30-39: bottom 30: D23 (centre), 31: D44, 32: D45, 33: D46, 34: D47; top 35: D24, 36: D25, 37: D29, 38: D30, 39: D31 (centre)"
+	(text "RL ring 30-39: bottom 30: D17 (centre), 31: D37, 32: D38, 33: D39, 34: D41; top 35: D18, 36: D19, 37: D23, 38: D24, 39: D25 (centre)"
 		(exclude_from_sim no)
 		(at 765.02 246 0)
 		(effects
@@ -15846,7 +15846,7 @@
 		)
 		(uuid "e14e2b90-3861-42eb-b8d6-23f972565e84")
 	)
-	(text "FL ring 0-9: top 0: D11 (centre), 1: D12, 2: D13, 3: D17, 4: D18; bottom 5: D19 (centre), 6: D36, 7: D37, 8: D38, 9: D39"
+	(text "FL ring 0-9: top 0: D5 (centre), 1: D6, 2: D7, 3: D11, 4: D12; bottom 5: D13 (centre), 6: D29, 7: D30, 8: D31, 9: D33"
 		(exclude_from_sim no)
 		(at 765.02 228 0)
 		(effects
@@ -15901,7 +15901,7 @@
 		)
 		(uuid "ec2cc7d6-ba01-4acd-8e04-88a784a22454")
 	)
-	(text "Q1 connects the cell (BAT+) to the 4 motor drivers (VMOT)\nwhen the micro:bit sets XL9535 P07 (MOT_EN) high. R17 keeps it off at power-up.\nR50 + C77 + C78 soft start: VMOT ramps in about 80 ms (under 0.6 A into C12/C13).\nFirmware: wait 1 s after MOT_EN before driving the motors; stop them before MOT_EN goes low."
+	(text "Q1 connects the cell (BAT+) to the 4 motor drivers (VMOT)\nwhen the micro:bit sets XL9535 P07 (MOT_EN) high. R21 keeps it off at power-up.\nR22 + C5 + C6 soft start: VMOT ramps in about 80 ms (under 0.6 A into C22/C23).\nFirmware: wait 1 s after MOT_EN before driving the motors; stop them before MOT_EN goes low."
 		(exclude_from_sim no)
 		(at 716.25 112.4 0)
 		(effects
@@ -23388,7 +23388,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "in parallel with Q5 (charge switch)"
+		(property "Description" "in parallel with Q8 (charge switch)"
 			(at 566.42 132.08 0)
 			(effects
 				(font
@@ -27751,7 +27751,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
+		(property "Description" "Q1 gate pull-up (470k so R22 leaves Vgs at -0.91 x BAT+)"
 			(at 878.84 88.9 0)
 			(effects
 				(font
@@ -48912,7 +48912,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "in parallel with Q4 (discharge switch)"
+		(property "Description" "in parallel with Q7 (discharge switch)"
 			(at 541.02 132.08 0)
 			(effects
 				(font
@@ -50314,7 +50314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
+		(property "Description" "Q1 gate pull-up (470k so R22 leaves Vgs at -0.91 x BAT+)"
 			(at 889 50.8 0)
 			(effects
 				(font
@@ -61327,7 +61327,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "turns Q9 on"
+		(property "Description" "turns Q4 on"
 			(at 916.94 88.9 0)
 			(effects
 				(font
@@ -63732,7 +63732,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
+		(property "Description" "Q1 gate pull-up (470k so R22 leaves Vgs at -0.91 x BAT+)"
 			(at 744.22 46.99 0)
 			(effects
 				(font

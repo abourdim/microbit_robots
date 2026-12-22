@@ -24,12 +24,12 @@ const meta = [
 const HEAD = raw`i2c.init(sda=pin1, scl=pin2)
 `;
 
-const EXPANDER = raw`# Puce U7 (adresse 0x20) : boutons, pare-chocs, buzzer, moteurs
+const EXPANDER = raw`# Puce U8 (adresse 0x20) : boutons, pare-chocs, buzzer, moteurs
 i2c.write(0x20, b'\x02\x00\x00')     # tout à 0 AVANT d'activer
 i2c.write(0x20, b'\x06\x5f\xff')     # sorties : buzzer et moteurs
 `;
 
-const PWM = hz => raw`# Puce U6 (adresse 0x40) : 16 sorties réglables
+const PWM = hz => raw`# Puce U7 (adresse 0x40) : 16 sorties réglables
 i2c.write(0x40, b'\x00\x10')         # pause
 i2c.write(0x40, b'\xfe${hz === 50 ? raw`\x79` : raw`\x1e`}')         # ${hz} fois par seconde
 i2c.write(0x40, b'\x00\x20')         # marche
@@ -81,7 +81,7 @@ const CODE = {
 i2c: raw`from microbit import *
 
 ${HEAD}
-PUCES = [0x20, 0x40, 0x48, 0x71]     # U7, U6, U5, U10
+PUCES = [0x20, 0x40, 0x48, 0x71]     # U8, U7, U6, U11
 
 while True:
     trouvees = i2c.scan()
@@ -134,7 +134,7 @@ while True:
 bump: raw`from microbit import *
 
 ${HEAD}
-def appuyes():                       # la puce U7 lit tous les boutons
+def appuyes():                       # la puce U8 lit tous les boutons
     i2c.write(0x20, b'\x00', repeat=True)
     a, b = i2c.read(0x20, 2)         # 0 = appuyé, 1 = relâché
     return {'FL': not b & 0x40, 'FR': not b & 0x80,
@@ -192,7 +192,7 @@ DEMARRAGE = (b'\xae\xd5\x80\xa8\x3f\xd3\x00\x40\x8d\x14\x20\x01'
              b'\xa1\xc8\xda\x12\x81\xcf\xd9\xf1\xdb\x40\xa4\xa6\xaf')
 
 def choisir(oeil):                   # 0 = gauche, 1 = droit
-    i2c.write(0x71, bytes([1 << oeil]))          # aiguillage U10
+    i2c.write(0x71, bytes([1 << oeil]))          # aiguillage U11
 
 def rond(d, rayon, cy):              # une colonne d'un disque
     if abs(d) >= rayon:
@@ -236,7 +236,7 @@ while True:
 light: raw`from microbit import *
 
 ${HEAD}
-def mesure(voie):                    # puce U5 : tension en volts (0 à 2,5)
+def mesure(voie):                    # puce U6 : tension en volts (0 à 2,5)
     cmd = 0x8c | (voie >> 1) << 4 | (voie & 1) << 6
     i2c.write(0x48, bytes([cmd]))
     sleep(2)                         # la référence 2,5 V se stabilise
@@ -375,7 +375,7 @@ const fr = [
     care: ['La première mise en marche se fait avec un adulte. Si ça chauffe ou sent le brûlé, retire la batterie.',
       'Une seule alimentation à la fois : l’USB ou la batterie, jamais les deux.'],
     todo: ['Affiche combien de puces ont répondu avec len(trouvees).', 'Remplace le cœur par une autre image.'],
-    fact: 'Ma puce de charge coupe le courant après une demi-minute si on consomme trop peu. Trois petites résistances, R54 à R56, la tiennent éveillée.'},
+    fact: 'Ma puce de charge coupe le courant après une demi-minute si on consomme trop peu. Trois petites résistances, R18 à R20, la tiennent éveillée.'},
   {t: 'Allume 40 lumières', s: 'NeoPixels', kw: '40 lumières', code: 'pix',
     say: 'Dix lumières par roue, cinq dessus et cinq dessous. Et un seul fil pour les commander toutes !',
     how: ['Essaie les couleurs sur le dessin.', SEND,

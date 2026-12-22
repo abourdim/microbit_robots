@@ -9,6 +9,21 @@ pad connected, no clearance or short errors; see [PCB changes](#pcb-changes)). N
 Figures marked *(estimate)* are hand calculations, not measurements. Thresholds come from the datasheets listed
 under Sources; DW01A values differ between makers, so the range is given.
 
+
+## Part numbers changed on 22 December 2026
+
+The board was annotated again in KiCad (commit 810baf0): same circuit, same positions, new numbers. The sections below use
+the old numbers. The schematic notes, the design rules and the workshop guide use the new ones.
+
+| Kind | Old→new (the others did not change) |
+|---|---|
+| U | U3→U4, U4→U5, U5→U6, U6→U7, U7→U8, U8→U9, U9→U10, U10→U11, U11→U12, U12→U13, U13→U3 |
+| Q | Q3→Q6, Q4→Q7, Q5→Q8, Q6→Q9, Q7→Q11, Q8→Q10, Q9→Q4, Q10→Q5, Q11→Q3 |
+| SW | SW3→SW2, SW4→SW3, SW5→SW4, SW6→SW5, SW7→SW6, SW8→SW7 |
+| R | R8→R6, R10→R7, R11→R8, R12→R9, R13→R10, R14→R11, R15→R13, R17→R21, R18→R26, R19→R27, R22→R28, R23→R29, R24→R30, R25→R31, R26→R32, R27→R33, R28→R34, R29→R35, R30→R36, R31→R37, R32→R38, R33→R39, R34→R40, R35→R41, R36→R42, R37→R43, R38→R44, R39→R45, R40→R46, R41→R47, R42→R48, R43→R49, R44→R50, R45→R14, R46→R15, R47→R23, R48→R24, R49→R25, R50→R22, R51→R16, R52→R17, R53→R12, R54→R18, R55→R19, R56→R20 |
+| C | C1→C4, C2→C9, C3→C11, C4→C8, C5→C14, C6→C16, C7→C17, C8→C18, C9→C19, C10→C20, C11→C21, C12→C22, C13→C23, C14→C24, C15→C25, C16→C26, C17→C27, C18→C28, C19→C29, C20→C30, C21→C31, C22→C32, C23→C33, C24→C34, C25→C35, C26→C36, C27→C37, C28→C38, C29→C39, C30→C40, C31→C41, C32→C42, C33→C43, C34→C44, C35→C45, C36→C46, C37→C47, C38→C48, C39→C49, C40→C50, C41→C51, C42→C52, C43→C53, C44→C54, C45→C55, C46→C56, C47→C57, C48→C58, C49→C59, C50→C60, C51→C61, C52→C62, C53→C63, C54→C64, C55→C65, C56→C66, C57→C67, C58→C68, C59→C69, C60→C70, C61→C71, C62→C72, C63→C73, C64→C74, C65→C75, C66→C76, C67→C77, C68→C78, C69→C79, C70→C80, C71→C10, C72→C1, C73→C2, C74→C3, C75→C12, C76→C15, C77→C5, C78→C6, C79→C13, C80→C7 |
+| D | D7→D1, D8→D2, D9→D3, D10→D4, D11→D5, D12→D6, D13→D7, D14→D8, D15→D9, D16→D10, D17→D11, D18→D12, D19→D13, D20→D14, D21→D15, D22→D16, D23→D17, D24→D18, D25→D19, D26→D20, D27→D21, D28→D22, D29→D23, D30→D24, D31→D25, D32→D26, D33→D27, D34→D28, D35→D32, D36→D29, D37→D30, D38→D31, D39→D33, D40→D34, D41→D35, D42→D36, D43→D40, D44→D37, D45→D38, D46→D39, D47→D41 |
+
 ## 1. Soft start for the motor switch Q1
 
 ### Problem
@@ -315,3 +330,9 @@ Not covered here: U4 (AP2112K) heat now that it drops 5 V to 3.3 V, the VSYS_SEN
   [done.land IP5306-I2C](https://done.land/components/power/powersupplies/battery/chargers/charge-discharge/ip5306/ip5306i2c/),
   [Linux ip5xxx_power IP5306 patch](https://lkml.iu.edu/hypermail/linux/kernel/2411.2/03243.html)
 - Low-resistance SOT-23 search: [DMN2300U-VB (C29778956)](https://www.lcsc.com/product-detail/C29778956.html)
+
+## Micro:bit rings (22 December 2026)
+
+Each of the five micro:bit holes (GND, 3V, P2, P1, P0) keeps its plated 3.2 mm hole and 6.0 mm copper ring on both sides,
+and now has 8 small plated vias in the ring (0.4 mm drill, 0.8 mm copper, 2.3 mm from the centre), on the net of the ring.
+Same footprint as on the 4WD 4xAA board. The holes, parts and tracks did not move.
