@@ -1013,7 +1013,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C344178"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1025,7 +1025,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1037,7 +1037,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "TCC0805X7R105K500DTS, in stock"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10664,7 +10664,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C488349.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10676,7 +10676,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power bank SoC: 2.1 A Li-ion charger, 5 V 2.4 A boost, key, I2C 0x75"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17778,7 +17778,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C17713"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17790,7 +17790,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "check"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17802,7 +17802,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0805W8F4702T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23003,7 +23003,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP2112.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/gpn/sn74ahct1g125"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -23016,7 +23016,7 @@
 				)
 			)
 		)
-		(property "Description" "600 mA low-dropout regulator, 3.3 V fixed, enable pin, SOT-23-5"
+		(property "Description" "Single buffer, TTL inputs (3.3 V in, 5 V out)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25364,7 +25364,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C347475"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25376,7 +25376,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25388,7 +25388,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AO3400A"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25658,7 +25658,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C347475"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25670,7 +25670,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -25682,7 +25682,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "AO3400A"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -40159,7 +40159,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C386085"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40171,7 +40171,7 @@
 				)
 			)
 		)
-		(property "LCSC_status" ""
+		(property "LCSC_status" "ok"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -40183,7 +40183,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "TMK212BBJ106KG-T 25 V, in stock"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
