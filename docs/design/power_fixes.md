@@ -234,6 +234,19 @@ facing backwards. This replaces the "J1 not fitted" part of fix 3.
   button's support pins.
 - DRC: 0 errors, 0 unconnected, schematic parity clean. Not built or tested yet.
 
+## Groups, outlines and alignment (22 December 2026)
+
+- Every functional block has its own outline (0.15 mm) and label on the front silkscreen, in the style shared by
+  all the robot boards. This replaces the thin outlines listed under PCB changes. MOTOR RL and MOTOR RR are
+  L-shaped, because a rectangle would run over the micro:bit rings.
+- R1/R2 joined the I2C MUX group; C37 joined MOTOR FL; the ADC parts, the charger resistors and capacitors, the
+  reverse-protection and battery-level rows, the PWM pull-downs and the I2C pull-ups were lined up.
+- The bottom NeoPixels and their capacitors did not move.
+- Moved parts re-routed; 175 GND stitching vias added in the rear half.
+- Tested after checking the annotation (218 symbols, none missing or duplicated) and comparing the PCB with the
+  schematic (679 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
+- The smallest designators are 0.5 mm tall where parts are tight and may print faintly.
+
 ## Still open from the review
 
 Not covered here: U4 (AP2112K) heat now that it drops 5 V to 3.3 V, the VSYS_SENSE divider reading full scale at
