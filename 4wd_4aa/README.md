@@ -1,7 +1,7 @@
 # 4wd_microbit_robot_4aa
 
 4WD micro:bit robot board, **4 × AA battery variant** of
-[4wd_microbit_robot](https://github.com/abourdim/4wd_microbit_robot).
+[4wd_microbit_robot](../4wd_1s).
 
 * Power: 4 × AA (alkaline or NiMH, 4.4–6.4 V) in a holder lying on top of the board, held by two zip ties.
   Fuse, reverse-polarity P-FET, slide switch, TPS565208 5 V buck, AP2112K 3.3 V. No charger on the board.

@@ -54,7 +54,7 @@
 >
 > الروبوت جديد تمامًا: ستكون من أوائل المختبِرين!
 >
-> 👈 كتاب المهام المجاني: https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html?lang=ar
+> 👈 كتاب المهام المجاني: https://abourdim.github.io/microbit_robots/4wd_1s/docs/assembly/atelier.html?lang=ar
 > 📩 معلومات وورشات: contact@workshop-diy.org
 >
 > powered by workshop-diy.org
@@ -102,7 +102,7 @@
 
 > مرحبًا! 🤖 نحضّر ورشة **روبوت NEO micro:bit**، من 14 سنة فما فوق، يوم [التاريخ] في [المكان].
 > تبرمج روبوتًا حقيقيًا ببطاقة micro:bit: أضواء وعينان ومسافة ومحركات… وستكون من أوائل المختبِرين!
-> ألقِ نظرة على كتاب المهام: https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html?lang=ar
+> ألقِ نظرة على كتاب المهام: https://abourdim.github.io/microbit_robots/4wd_1s/docs/assembly/atelier.html?lang=ar
 > السعر: [السعر] · التسجيل: contact@workshop-diy.org
 > powered by workshop-diy.org
 

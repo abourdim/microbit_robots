@@ -1,6 +1,6 @@
 # 4 × AA variant: power section and placement
 
-Variant of [`4wd_microbit_robot`](https://github.com/abourdim/4wd_microbit_robot) (commit 3a4a080) that runs on
+Variant of [`4wd_microbit_robot`](https://github.com/abourdim/microbit_robots/tree/main/4wd_1s) (commit 3a4a080) that runs on
 **4 AA cells (alkaline 1.5 V or NiMH 1.2 V)** instead of one 18650 cell. Same rules as the 2S variant: simple power
 chain, battery charged (or replaced) off the board, battery level read by the ADS7830, all parts on top, grouped by
 function inside silkscreen frames, hand-solderable parts, LCSC parts only, from the workshop stock where possible.

@@ -52,7 +52,7 @@ Les images du robot sont des dessins animés faits à partir de la vraie carte :
 >
 > Le robot est tout neuf : tu feras partie des premiers testeurs !
 >
-> 👉 Le carnet de missions gratuit : https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html
+> 👉 Le carnet de missions gratuit : https://abourdim.github.io/microbit_robots/4wd_1s/docs/assembly/atelier.html
 > 📩 Infos et ateliers : contact@workshop-diy.org
 >
 > powered by workshop-diy.org
@@ -100,7 +100,7 @@ Affiche : [atelier_neo_microbit_fr.jpg](atelier_neo_microbit_fr.jpg)
 
 > Salut ! 🤖 On prépare l'atelier **Robot NEO micro:bit**, dès 14 ans, le [date] à [lieu].
 > Tu programmes un vrai robot avec une micro:bit : lumières, yeux, distance, moteurs… Tu feras partie des premiers testeurs !
-> Jette un œil au carnet de missions : https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html
+> Jette un œil au carnet de missions : https://abourdim.github.io/microbit_robots/4wd_1s/docs/assembly/atelier.html
 > Prix : [prix] · Inscription : contact@workshop-diy.org
 > powered by workshop-diy.org
 
