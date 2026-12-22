@@ -249,20 +249,22 @@ facing backwards. This replaces the "J1 not fitted" part of fix 3.
 
 ## Compact layout (22 December 2026)
 
-The blocks are packed tightly so that the chassis can be redrawn smaller and lighter. The board outline is not
-changed yet. The full-size layout is commit 84bb629.
+The blocks are packed tightly, and the board is 148.8 mm long instead of 158.0 mm (140 cm² instead of 154 cm²).
+The full-size layout is commit 84bb629.
 
-- Everything between the front sensor strip and the rear edge fits in about 80 × 107 mm (it was about 128 mm long).
-  The 79 mm long 18650 holder sets the width; the strip, two rows of blocks, the battery, the micro:bit and the rear
-  connectors set the length.
-- The sensor strip and the ball caster moved 21.3 mm towards the rear. The motors, servos, NeoPixel rings, bumpers
-  and C12–C15 did not move; they now set the overall size (135 × 158 mm).
-- About 2 mm is kept between the two front rows: without it the tracks around the I/O expander do not fit.
+- **Fixed parts, do not move:** the OLED sockets J9, J10, J12 and J13, the VL53L0X socket J22, the sonar mounting
+  holes and the ball caster. They are exactly where they were in 84bb629.
+- Behind them: one row with the buzzer, I2C multiplexer, buttons, NeoPixel driver and light sensor, then one with the
+  ADC, IMU and PWM pull-downs, I/O expander and motor PWM. The outlines in a row share the same top and bottom.
+- The battery, the micro:bit and the blocks under it moved 17.7 mm forward. The USB-C, battery inputs and power button
+  are still on the rear edge, which is now straight between the two bumper arms.
+- The servos and the rear wheels, with their lights, bumpers and capacitors, moved 9.2 mm forward together, as on the
+  4WD 2S board. The outline is the one of that board, apart from the rear edge and the battery strap slots.
+- The two chassis holes near (88.8, 59.4) and (176, 59.4) are gone, as on the 2S. J5 and J7 moved next to J6 and J8.
 - All tracks are new, with 0.8 mm for battery, motor and charger nets, 0.6 mm for VSYS and 0.4 mm for +3V3, narrowed
-  to 0.25 mm only for the last millimetre at small pads. Ground is routed as well as poured; 307 stitching vias.
-- C28 pin 2 and D14 pin 3 connect to the ground pour without thermal spokes.
-- Connector names and pin names are on both sides, in the style shared by all the robot boards; the bottom ones read
-  correctly from below.
+  to 0.25 mm only close to small pads. Ground is routed as well as poured; 237 stitching vias.
+- C25 pin 2, U8 pin 5 and SW6 pin 3 connect to the ground pour without thermal spokes.
+- Connector names and pin names are on both sides. The battery holder covers the last pin names of J4 on the top.
 - Tested after checking the annotation (218 symbols, none missing or duplicated) and comparing the PCB with the
   schematic (679 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
 
