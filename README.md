@@ -51,6 +51,10 @@ Parts with the same function sit together in aligned rows, inside a labelled out
 
 ![groups](2wd_1s_groups.png)
 
+Each of the five micro:bit rings (GND, 3V, P2, P1, P0) has 8 plated vias, 0.4 mm drill, inside its copper and on the net of the ring. The holes themselves did not move.
+
+![micro:bit rings, top and bottom](2wd_1s_microbit_vias.png)
+
 ![rear view, parts fitted](2wd_1s_rear_view.png)
 
 Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.

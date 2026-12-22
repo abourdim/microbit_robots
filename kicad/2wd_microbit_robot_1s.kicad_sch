@@ -2355,7 +2355,9 @@
 						)
 					)
 				)
-			)
+			
+(pin passive line (at -7.62 2.54 0) (length 2.54) (name "M1" (effects (font (size 1.016 1.016)))) (number "M1" (effects (font (size 1.016 1.016)))))
+(pin passive line (at -7.62 0 0) (length 2.54) (name "M2" (effects (font (size 1.016 1.016)))) (number "M2" (effects (font (size 1.016 1.016))))))
 			(embedded_fonts no)
 		)
 		(symbol "4wd_camera_robot:TCRT5000"
@@ -51090,6 +51092,8 @@
 		(pin "COM"
 			(uuid "e8607fcf-7019-5123-8a71-b4e6abe753db")
 		)
+		(pin "M1" (uuid "d3ea1487-90df-4724-88cd-5ded615953d1"))
+		(pin "M2" (uuid "d7534628-8a7e-4c46-ae72-aa72ff04cdfc"))
 		(instances
 			(project "2wd_microbit_robot_1s"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -53218,6 +53222,73 @@
 			(justify left bottom)
 		)
 		(uuid "10ba4640-2c5b-5a30-91d7-0a35b94fe714")
+	)
+	(wire (pts (xy 853.44 48.26) (xy 853.44 50.8)) (stroke (width 0) (type default)) (uuid "9e69952f-1b50-4dc5-8f20-4a5d8cd0ee78"))
+	(wire (pts (xy 853.44 50.8) (xy 853.44 53.34)) (stroke (width 0) (type default)) (uuid "caa3a1e9-98ac-44ce-9ff8-38c9e3fe7db5"))
+	(junction (at 853.44 50.8) (diameter 0) (color 0 0 0 0) (uuid "eb34c725-4199-44c0-accf-1e159005c2e2"))
+	(symbol
+		(lib_id "power:GND")
+		(at 853.44 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b5bce584-3944-4203-ab1d-c21dd36fcc48")
+		(property "Reference" "#PWR0914"
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 853.44 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a38a80eb-2e47-4461-b740-c59268c00e7a")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0914")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(sheet_instances
 		(path "/"
