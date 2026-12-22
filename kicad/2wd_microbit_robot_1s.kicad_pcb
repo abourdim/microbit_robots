@@ -15665,6 +15665,7 @@
 			(net 5 "/NEO_IO")
 			(pinfunction "P0")
 			(pintype "bidirectional")
+			(zone_connect 2)
 			(uuid "bfc6610b-ab38-4754-9306-789dcd84d884")
 		)
 		(pad "1" thru_hole circle
@@ -15756,6 +15757,7 @@
 			(net 2 "/SDA")
 			(pinfunction "P1")
 			(pintype "bidirectional")
+			(zone_connect 2)
 			(uuid "65554943-69d1-4e08-86d5-203a8d64d1d1")
 		)
 		(pad "2" thru_hole circle
@@ -15847,6 +15849,7 @@
 			(net 3 "/SCL")
 			(pinfunction "P2")
 			(pintype "bidirectional")
+			(zone_connect 2)
 			(uuid "1053c66c-2a3c-4ced-a4e8-07028b84964d")
 		)
 		(pad "3" thru_hole circle
@@ -15938,6 +15941,7 @@
 			(net 7 "+3V3")
 			(pinfunction "3V")
 			(pintype "power_in")
+			(zone_connect 2)
 			(uuid "d5e75f30-69bf-436c-a17f-0f0bef2c180d")
 		)
 		(pad "4" thru_hole circle
