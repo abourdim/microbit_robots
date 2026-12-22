@@ -216,6 +216,8 @@ silk in tight spots (J3, U11/C44, Q4, the micro:bit "3V" pin label). Nothing has
 
 ## Rear power input (22 December 2026)
 
+The push button in this section was replaced the same day by a slide switch: see "On/off slide switch" below.
+
 Rule for all boards: the JST, the Phoenix terminal and the power switch sit at the rear edge, on the top side,
 facing backwards. This replaces the "J1 not fitted" part of fix 3.
 
@@ -256,17 +258,44 @@ The full-size layout is commit 84bb629.
   holes and the ball caster. They are exactly where they were in 84bb629.
 - Behind them: one row with the buzzer, I2C multiplexer, buttons, NeoPixel driver and light sensor, then one with the
   ADC, IMU and PWM pull-downs, I/O expander and motor PWM. The outlines in a row share the same top and bottom.
-- The battery, the micro:bit and the blocks under it moved 17.7 mm forward. The USB-C, battery inputs and power button
+- The battery, the micro:bit and the blocks under it moved 17.7 mm forward. The USB-C, battery inputs and on/off switch
   are still on the rear edge, which is now straight between the two bumper arms.
 - The servos and the rear wheels, with their lights, bumpers and capacitors, moved 9.2 mm forward together, as on the
   4WD 2S board. The outline is the one of that board, apart from the rear edge and the battery strap slots.
 - The two chassis holes near (88.8, 59.4) and (176, 59.4) are gone, as on the 2S. J5 and J7 moved next to J6 and J8.
 - All tracks are new, with 0.8 mm for battery, motor and charger nets, 0.6 mm for VSYS and 0.4 mm for +3V3, narrowed
   to 0.25 mm only close to small pads. Ground is routed as well as poured; 237 stitching vias.
-- C25 pin 2, U8 pin 5 and SW6 pin 3 connect to the ground pour without thermal spokes.
+- C25 pin 2, Q5 pin 2 and SW6 pin 3 connect to the ground pour without thermal spokes.
 - Connector names and pin names are on both sides. The battery holder covers the last pin names of J4 on the top.
-- Tested after checking the annotation (218 symbols, none missing or duplicated) and comparing the PCB with the
-  schematic (679 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
+
+## On/off slide switch (22 December 2026)
+
+No power button any more. SW1 is the slide switch used on the 2S and 4xAA boards, SK12D07VG4 (C393937), at the rear
+edge at (153.3, 133.14) with the lever facing backwards. Lever towards SW1 pin 1 is ON.
+
+| Part | Job |
+|---|---|
+| SW1 | puts SW_ON on BAT+ (on) or GND (off); microamps only, the switch is rated 0.3 A |
+| Q10 AO3400A, R52 47k | turn Q9 on when SW_ON is high |
+| Q9 AO3401A, R51 470k, C79 100nF | switch the 5 V: V5_RAW (U2 output, C72-C74) to VSYS, with a soft start |
+| C80 1µF, R53 470k, Q11 AO3400A | pull KEY low once, about 0.35 to 0.8 s, at each switch-on; R49 stays in series with KEY |
+| R54, R55, R56 330 Ω | about 46 mA minimum load on VSYS, only while the switch is on |
+
+- **On:** Q11 gives the IP5306 one short press and Q9 connects the 5 V rail. If the 5 V has stopped (empty cell, light
+  load), slide the switch off, wait 2 s, then on. Two off-on moves within 1 s count as a double press and may turn it off.
+- **Off:** VSYS and +3V3 are cut, MOT_EN falls, and Q1 cuts the motors. The IP5306 stays on the cell and goes to
+  standby after 32 s (50 µA in the datasheet).
+- **USB-C:** the IP5306 stays connected to the cell, so charging does not depend on the switch.
+- **Firmware:** do not set bit 1 of IP5306 register 0x00 (boost always on). It was needed with the button; now it would
+  stop the chip from reaching standby with the switch off. The function was removed from the workshop programs.
+- **Cost of the minimum load:** about 0.23 W, roughly 70 mA from the cell while on. Leave R54-R56 out if the measured
+  VSYS current is always well above 45 mA without them.
+- **From the datasheet:** short press 30 ms to 2 s starts the boost; light-load cut-off at 45 mA for 32 s; standby 50 µA.
+- **To test on the first board:** start from the battery alone, also when the cell is inserted with the switch on; no
+  cut-off after 32 s; current with the switch off; charging in both positions; unplugging USB-C while on; Q9's
+  temperature at full load (about 0.25 W at 2 A).
+- Tested after checking the annotation (229 symbols, none missing or duplicated) and comparing the PCB with the
+  schematic (705 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
 
 ## Still open from the review
 

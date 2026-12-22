@@ -22,18 +22,6 @@ const meta = [
 
 /* ---------- programs (MicroPython for the micro:bit V2), built from shared blocks ---------- */
 const HEAD = raw`i2c.init(sda=pin1, scl=pin2)
-
-def reste_allume():                  # la puce de charge garde le 5 V
-    try:
-        i2c.write(0x71, b'\x04')
-        i2c.write(0x75, b'\x00', repeat=True)
-        r = i2c.read(0x75, 1)[0]
-        i2c.write(0x75, bytes([0, r | 2]))
-        i2c.write(0x71, b'\x00')
-    except OSError:
-        pass                         # pas de batterie : on continue
-
-reste_allume()
 `;
 
 const EXPANDER = raw`# Puce U7 (adresse 0x20) : boutons, pare-chocs, buzzer, moteurs
@@ -381,13 +369,13 @@ const fr = [
     fact: 'La micro:bit n’utilise que 3 broches pour me piloter : P0 pour les lumières, P1 et P2 pour tout le reste.'},
   {t: 'Réveille NEO', s: 'Ton premier programme', kw: 'Réveille-le', code: 'i2c',
     say: 'Mes puces ont chacune une adresse, comme des maisons dans une rue. Ton premier programme fait l’appel : qui est là ?',
-    how: [SEND, 'Mets la batterie, + sur +, puis appuie brièvement sur POWER.',
+    how: [SEND, 'Mets la batterie, + sur +, puis fais glisser l’interrupteur sur ON.',
       'Un cœur s’affiche ? Toutes mes puces répondent. Un nombre ? C’est l’adresse de celle qui manque.',
-      'Pour m’éteindre : deux appuis rapides sur POWER.'],
+      'Pour m’éteindre : glisse l’interrupteur sur OFF. Attends 2 secondes avant de me rallumer.'],
     care: ['La première mise en marche se fait avec un adulte. Si ça chauffe ou sent le brûlé, retire la batterie.',
       'Une seule alimentation à la fois : l’USB ou la batterie, jamais les deux.'],
     todo: ['Affiche combien de puces ont répondu avec len(trouvees).', 'Remplace le cœur par une autre image.'],
-    fact: 'Sans la fonction reste_allume(), je m’endormirais tout seul après une demi-minute : ma puce de charge croit qu’elle ne sert à rien.'},
+    fact: 'Ma puce de charge coupe le courant après une demi-minute si on consomme trop peu. Trois petites résistances, R54 à R56, la tiennent éveillée.'},
   {t: 'Allume 40 lumières', s: 'NeoPixels', kw: '40 lumières', code: 'pix',
     say: 'Dix lumières par roue, cinq dessus et cinq dessous. Et un seul fil pour les commander toutes !',
     how: ['Essaie les couleurs sur le dessin.', SEND,
@@ -468,7 +456,7 @@ const tour = {fr: [
   [73.8, 78.1, 'Les bras', 'Deux servomoteurs, un de chaque côté.', 10],
   [212.5, 121.2, 'Les moteurs', 'Quatre moteurs, un par roue.', 11],
   [106, 81.8, 'La batterie', 'Une 18650, comme dans un vélo électrique. Elle se recharge par USB-C.', 8],
-  [153.1, 131.3, 'Le bouton POWER', 'Un appui : allumé. Deux appuis rapides : éteint.', 2],
+  [153.3, 130.5, 'L’interrupteur ON/OFF', 'Glisse-le : ON, je me réveille. OFF, tout s’éteint.', 2],
 ]};
 
 const ui = {fr: {
@@ -489,7 +477,7 @@ const ui = {fr: {
   sendT: 'Envoyer un programme en 4 gestes',
   send: [['Retire la batterie', 'Une seule alimentation à la fois.'], ['Branche la micro:bit', 'Câble USB sur la micro:bit, pas sur la prise USB-C du robot.'],
     ['Envoie le programme', 'Ouvre python.microbit.org dans Chrome ou Edge, colle le programme, puis « Send to micro:bit ».'],
-    ['Réveille le robot', 'Débranche l’USB, remets la batterie, appuie sur POWER.']],
+    ['Réveille le robot', 'Débranche l’USB, remets la batterie, glisse l’interrupteur sur ON.']],
   info: 'Infos et ateliers',
 }};
 

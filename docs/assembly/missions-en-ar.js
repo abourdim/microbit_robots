@@ -5,7 +5,7 @@
 const K = window.KIDS;
 
 /* ---------- names used in the programs (French -> English; Arabic uses the English names) ---------- */
-const NAMES = {reste_allume: 'stay_awake', PUCES: 'CHIPS', trouvees: 'found', manque: 'missing', COULEURS: 'COLORS', roue: 'wheel', arc: 'rainbow',
+const NAMES = {PUCES: 'CHIPS', trouvees: 'found', manque: 'missing', COULEURS: 'COLORS', roue: 'wheel', arc: 'rainbow',
   decalage: 'shift', appuyes: 'pressed', COINS: 'CORNERS', nom: 'name', POINT: 'DOT', bip: 'beep', duree: 'length', lettre: 'letter', signe: 'sign',
   DEMARRAGE: 'START_UP', choisir: 'choose', oeil: 'eye', rond: 'disc', rayon: 'radius', dessine: 'draw', bloc: 'block', blanc: 'white', noir: 'black',
   barres: 'bars', mesure: 'measure', voie: 'channel', lumiere: 'light', case: 'cell', bras: 'arm', canal: 'channel', CANAUX: 'CHANNELS', INVERSE: 'REVERSED',
@@ -14,7 +14,6 @@ const NAMES = {reste_allume: 'stay_awake', PUCES: 'CHIPS', trouvees: 'found', ma
 
 /* ---------- comments of the programs: French, English, Arabic ---------- */
 const NOTES = [
-  ['la puce de charge garde le 5 V', 'the charging chip keeps 5 V on', 'شريحة الشحن تُبقي 5 فولت'],
   ['pas de batterie : on continue', 'no battery: carry on', 'لا توجد بطارية: نُكمل'],
   ['U7, U6, U5, U10', 'U7, U6, U5, U10', 'U7, U6, U5, U10'],
   ['20, 40, 48 ou 71', '20, 40, 48 or 71', '20 أو 40 أو 48 أو 71'],
@@ -105,10 +104,10 @@ K.T.en = [
     fact: 'The micro:bit drives me with only 3 pins: P0 for the lights, P1 and P2 for everything else.'},
   {t: 'Wake NEO up', s: 'Your first program', kw: 'Wake it up', code: 'i2c',
     say: 'Each of my chips has an address, like houses in a street. Your first program takes the register: who is there?',
-    how: [SEND_EN, 'Put the battery in, + to +, then press POWER briefly.', 'A heart appears? All my chips answered. A number? It’s the address of the missing one.', 'To switch me off: two quick presses on POWER.'],
+    how: [SEND_EN, 'Put the battery in, + to +, then slide the switch to ON.', 'A heart appears? All my chips answered. A number? It’s the address of the missing one.', 'To switch me off: slide the switch to OFF. Wait 2 seconds before switching me on again.'],
     care: ['Do the first power-up with an adult. If something gets hot or smells burnt, take the battery out.', 'One power source at a time: USB or battery, never both.'],
     todo: ['Show how many chips answered with len(found).', 'Swap the heart for another picture.'],
-    fact: 'Without the function stay_awake(), I would fall asleep after half a minute: my charging chip thinks nobody needs it.'},
+    fact: 'My charging chip cuts the power after half a minute if we use too little. Three small resistors, R54 to R56, keep it awake.'},
   {t: 'Light 40 lights', s: 'NeoPixels', kw: '40 lights', code: 'pix',
     say: 'Ten lights per wheel, five on top and five underneath. And a single wire controls them all!',
     how: ['Try the colors on the drawing.', SEND_EN, 'Check: front left red, front right green, rear right blue, rear left yellow.', 'Then enjoy the rainbow.'],
@@ -182,7 +181,7 @@ K.tour.en = [
   ['The arms', 'Two servo motors, one on each side.'],
   ['The motors', 'Four motors, one per wheel.'],
   ['The battery', 'An 18650, like in an electric bike. It charges over USB-C.'],
-  ['The POWER button', 'One press: on. Two quick presses: off.'],
+  ['The ON/OFF switch', 'Slide it: ON wakes me up, OFF turns everything off.'],
 ].map((t, i) => [...K.tour.fr[i].slice(0, 2), ...t, K.tour.fr[i][4]]);
 K.ui.en = {
   title: 'Robot NEO micro:bit',
@@ -202,7 +201,7 @@ K.ui.en = {
   sendT: 'Send a program in 4 steps',
   send: [['Take the battery out', 'One power source at a time.'], ['Plug in the micro:bit', 'USB cable into the micro:bit, not into the robot’s USB-C socket.'],
     ['Send the program', 'Open python.microbit.org in Chrome or Edge, paste the program, then “Send to micro:bit”.'],
-    ['Wake the robot', 'Unplug the USB cable, put the battery back, press POWER.']],
+    ['Wake the robot', 'Unplug the USB cable, put the battery back, slide the switch to ON.']],
   info: 'Info and workshops',
 };
 
@@ -217,10 +216,10 @@ K.T.ar = [
     fact: 'تقودني micro:bit بثلاثة أطراف فقط: P0 للأضواء، وP1 وP2 لكل ما تبقّى.'},
   {t: 'أيقظ NEO', s: 'برنامجك الأول', kw: 'أيقظه', code: 'i2c',
     say: 'لكل شريحة من شرائحي عنوان، مثل البيوت في الشارع. برنامجك الأول ينادي الأسماء: من هنا؟',
-    how: [SEND_AR, 'ضع البطارية، + مع +، ثم اضغط على POWER ضغطة قصيرة.', 'ظهر قلب؟ كل شرائحي أجابت. ظهر رقم؟ إنه عنوان الشريحة الناقصة.', 'لإطفائي: ضغطتان سريعتان على POWER.'],
+    how: [SEND_AR, 'ضع البطارية، + مع +، ثم حرّك المفتاح إلى ON.', 'ظهر قلب؟ كل شرائحي أجابت. ظهر رقم؟ إنه عنوان الشريحة الناقصة.', 'لإطفائي: حرّك المفتاح إلى OFF. انتظر ثانيتين قبل تشغيلي من جديد.'],
     care: ['أول تشغيل يكون مع شخص بالغ. إذا سخن شيء أو شممت رائحة احتراق، فانزع البطارية.', 'مصدر طاقة واحد في كل مرة: USB أو البطارية، وليس الاثنين معًا أبدًا.'],
     todo: ['اعرض عدد الشرائح التي أجابت باستعمال len(found)\u200e.', 'استبدل القلب بصورة أخرى.'],
-    fact: 'من دون الدالة stay_awake()\u200e أنام وحدي بعد نصف دقيقة: تظن شريحة الشحن أن لا أحد يحتاج إليها.'},
+    fact: 'تقطع شريحة الشحن الكهرباء بعد نصف دقيقة إذا استهلكنا القليل جدًا. ثلاث مقاومات صغيرة، من R54 إلى R56، تبقيها مستيقظة.'},
   {t: 'أشعِل 40 ضوءًا', s: 'أضواء NeoPixel', kw: '40 ضوءًا', code: 'pix',
     say: 'عشرة أضواء لكل عجلة: خمسة في الأعلى وخمسة في الأسفل. وسلك واحد يتحكم فيها كلها!',
     how: ['جرّب الألوان على الرسم.', SEND_AR, 'تحقّق: أمام يسار أحمر، أمام يمين أخضر، خلف يمين أزرق، خلف يسار أصفر.', 'ثم استمتع بقوس قزح.'],
@@ -294,7 +293,7 @@ K.tour.ar = [
   ['الذراعان', 'محركان مؤازران، واحد في كل جانب.'],
   ['المحركات', 'أربعة محركات، واحد لكل عجلة.'],
   ['البطارية', 'من نوع 18650، كما في الدراجات الكهربائية. تُشحن عبر USB-C.'],
-  ['زر POWER', 'ضغطة واحدة: تشغيل. ضغطتان سريعتان: إطفاء.'],
+  ['مفتاح ON/OFF', 'حرّكه: ON أستيقظ، OFF ينطفئ كل شيء.'],
 ].map((t, i) => [...K.tour.fr[i].slice(0, 2), ...t, K.tour.fr[i][4]]);
 K.ui.ar = {
   title: 'روبوت NEO micro:bit',
@@ -314,7 +313,7 @@ K.ui.ar = {
   sendT: 'أرسِل برنامجًا في 4 خطوات',
   send: [['انزع البطارية', 'مصدر طاقة واحد في كل مرة.'], ['صِل micro:bit', 'كابل USB في بطاقة micro:bit، وليس في منفذ USB-C الخاص بالروبوت.'],
     ['أرسِل البرنامج', 'افتح python.microbit.org في Chrome أو Edge، والصق البرنامج، ثم اضغط «Send to micro:bit».'],
-    ['أيقظ الروبوت', 'افصل كابل USB، أعد البطارية، واضغط على POWER.']],
+    ['أيقظ الروبوت', 'افصل كابل USB، أعد البطارية، وحرّك المفتاح إلى ON.']],
   info: 'معلومات وورشات',
 };
 })();

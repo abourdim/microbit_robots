@@ -140,6 +140,9 @@ Firmware:
    0x71 bit 3 = full.
 5. Off: two presses on the POWER button within 1 s.
 
+Points 1 and 5 no longer apply: since 22 December 2026 a slide switch replaces the button, see "On/off slide switch" in
+[power_fixes.md](power_fixes.md).
+
 Still to check on the first board: whether VSYS drops when USB is plugged in or out, the low-battery
 cut-off voltage, and the IP5306's temperature with the LEDs and servos at full load.
 
