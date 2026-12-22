@@ -1,5 +1,5 @@
 # run.sh grouped.kicad_pcb out.kicad_pcb workdir : pack, route, ground and label the 2WD 1S board (KPY = python with KiCad 9's pcbnew)
-# grouped.kicad_pcb is the full-size board of the main branch, commit 7dda3ab
+# grouped.kicad_pcb is the full-size board , commit 7dda3ab
 S=$(cd "$(dirname "$0")"; pwd); KPY=${KPY:-/opt/kpy}; T=$3; mkdir -p $T; q(){ "$@" 2>&1 | grep -vE 'memory leak|assert|image handler'; }
 g++ -O3 -march=native -o $T/router $S/router.cpp
 q $KPY $S/compact_place.py $1 $S/power.json $T/p.kicad_pcb
