@@ -52,7 +52,7 @@ The robot pictures are animated drawings made from the real board: the word "Sim
 >
 > The robot is brand new: you'll be one of the first testers!
 >
-> 👉 The free mission book: https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html?lang=en
+> 👉 The free mission book: https://abourdim.github.io/4wd_microbit_robot_1s/assembly/atelier.html?lang=en
 > 📩 Info and workshops: contact@workshop-diy.org
 >
 > powered by workshop-diy.org
@@ -100,7 +100,7 @@ Poster: [atelier_neo_microbit_en.jpg](atelier_neo_microbit_en.jpg)
 
 > Hi! 🤖 We're preparing the **Robot NEO micro:bit** workshop, ages 14+, on [date] at [place].
 > You program a real robot with a micro:bit: lights, eyes, distance, motors… You'll be one of the first testers!
-> Have a look at the mission book: https://abourdim.github.io/4wd_microbit_robot/assembly/atelier.html?lang=en
+> Have a look at the mission book: https://abourdim.github.io/4wd_microbit_robot_1s/assembly/atelier.html?lang=en
 > Price: [price] · Sign up: contact@workshop-diy.org
 > powered by workshop-diy.org
 
