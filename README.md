@@ -8,6 +8,23 @@
 - PCA9685: channels 0-3 are free; 4-7 still drive the rear motors as on the 4WD.
 - Use plain 43 mm wheels, not mecanum.
 
+## Compact board (22 Dec 2026, branch `compact`)
+
+The blocks are packed in tight rows and the front end moves back 20 mm. The schematic is the same as on `main`, which keeps the full-size board.
+
+| | full size (`main`) | compact |
+|---|---|---|
+| board length | 158 mm | 138 mm |
+| board width | 135 mm | 135 mm |
+| board area | 149 cm2 | 132 cm2 |
+| bare board, 1.6 mm (calculated) | 44 g | 39 g |
+
+What limits it now: the 79.6 mm battery holder sets the body width, the servo mounts set the overall board width, and the two block rows fill the space between the front sensors and the battery. The ball caster is 20 mm closer to the wheels.
+
+Every connector has its name and pin names on top and, mirrored, on the bottom. `kicad/scripts/2wd/compact/run.sh` rebuilds this board from the one on `main`.
+
+![full size and compact](2wd_1s_compact_vs_full.png)
+
 ## Rear edge (22 Dec 2026)
 
 All power connectors are on top at the rear edge, facing backwards. Seen from above, left to right: USB-C charge port J2, JST-PH J1, Phoenix screw terminal J3, POWER push button SW1.
@@ -22,7 +39,7 @@ All power connectors are on top at the rear edge, facing backwards. Seen from ab
 
 ## Groups
 
-Parts with the same function sit together in aligned rows, inside a labelled outline on the top silkscreen. The layout is the same as on the 4WD 1S board. Every check starts with `kicad/scripts/2wd/annotate_check.py` (references, then board against schematic).
+Parts with the same function sit together in aligned rows, inside a labelled outline on the top silkscreen. Every check starts with `kicad/scripts/2wd/annotate_check.py` (references, then board against schematic).
 
 ![groups](2wd_1s_groups.png)
 
