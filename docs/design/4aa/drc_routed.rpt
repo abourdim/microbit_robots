@@ -1,8 +1,8 @@
 ** Drc report for 4wd_microbit_robot_4aa.kicad_pcb **
-** Created on 2026-12-22T03:52:23+0000 **
+** Created on 2026-12-22T07:00:33+0000 **
 ** Report includes: Errors, Warnings **
 
-** Found 591 DRC violations **
+** Found 455 DRC violations **
 [track_dangling]: Track has unconnected end
     Local override; warning
     @(130.5125 mm, 147.6500 mm): Track [/BTN_U2] on F.Cu, length 0.7500 mm
@@ -786,438 +786,21 @@
     Local override; warning
     @(77.3072 mm, 156.3100 mm): PTH pad 2 [GND] of C12
     @(77.3072 mm, 156.3100 mm): PTH pad 2 [GND] of C15
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(133.0000 mm, 137.3000 mm): Footprint R15
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(156.4000 mm, 140.0000 mm): Footprint C3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(140.6500 mm, 48.6000 mm): Footprint C24
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0300 mm, 50.1750 mm): Footprint C34
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(92.0680 mm, 59.7400 mm): Footprint J7
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(76.4600 mm, 43.1750 mm): Footprint J8
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'.
-    Local override; warning
-    @(122.0400 mm, 34.9100 mm): Footprint J9
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(127.4000 mm, 48.6000 mm): Footprint R38
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(122.0000 mm, 44.8000 mm): Footprint R4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(143.3000 mm, 48.6000 mm): Footprint R1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3500 mm, 50.1750 mm): Footprint C33
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(153.9000 mm, 140.0000 mm): Footprint R17
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Fuse'.
-    Local override; warning
-    @(101.2000 mm, 139.5000 mm): Footprint F1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0300 mm, 38.8550 mm): Footprint C46
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(122.0000 mm, 47.8000 mm): Footprint Q7
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(135.9000 mm, 147.4000 mm): Footprint R26
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.3308 mm, 38.8550 mm): Footprint C36
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(155.4000 mm, 134.8000 mm): Footprint Q3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(99.4000 mm, 55.1000 mm): Footprint C37
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 85.8650 mm): Footprint R35
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(172.3100 mm, 59.7500 mm): Footprint J5
-[lib_footprint_issues]: The current configuration does not include the footprint library 'TerminalBlock_Phoenix'.
-    Local override; warning
-    @(103.4600 mm, 149.0000 mm): Footprint J3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(186.7700 mm, 43.2750 mm): Footprint J6
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(165.3000 mm, 53.6000 mm): Footprint C25
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0800 mm, 136.1750 mm): Footprint C53
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3600 mm, 136.1292 mm): Footprint C48
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_THT'.
-    Local override; warning
-    @(187.6300 mm, 156.2000 mm): Footprint C14
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(132.7000 mm, 48.6000 mm): Footprint R40
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(165.3000 mm, 56.3000 mm): Footprint C26
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_THT'.
-    Local override; warning
-    @(187.6300 mm, 156.2000 mm): Footprint C13
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(76.5500 mm, 129.0900 mm): Footprint J17
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0400 mm, 136.1292 mm): Footprint C49
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(110.0000 mm, 139.0000 mm): Footprint R18
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(99.2000 mm, 61.0000 mm): Footprint C30
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(130.1000 mm, 132.0000 mm): Footprint C17
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(93.1650 mm, 69.3600 mm): Footprint J4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.0000 mm, 55.1000 mm): Footprint C28
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0108 mm, 38.8550 mm): Footprint C35
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(118.0000 mm, 138.0000 mm): Footprint C71
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(112.2000 mm, 132.0000 mm): Footprint C73
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(159.8000 mm, 120.0000 mm): Footprint C44
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(114.0000 mm, 139.0000 mm): Footprint R19
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0800 mm, 124.8550 mm): Footprint C47
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(141.0000 mm, 145.0000 mm): Footprint R3
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Buzzer_Beeper'.
-    Local override; warning
-    @(108.4000 mm, 44.6000 mm): Footprint BZ1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(124.3000 mm, 137.3000 mm): Footprint R22
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(150.5000 mm, 45.5000 mm): Footprint R44
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'.
-    Local override; warning
-    @(142.7900 mm, 31.7500 mm): Footprint J13
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.3308 mm, 50.1750 mm): Footprint C38
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(165.6500 mm, 101.0000 mm): Footprint U13
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(110.0000 mm, 148.0000 mm): Footprint Q2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(130.0500 mm, 48.6000 mm): Footprint R39
-[lib_footprint_issues]: The current configuration does not include the footprint library 'OptoDevice'.
-    Local override; warning
-    @(150.5000 mm, 40.9000 mm): Footprint R43
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(118.0000 mm, 140.5000 mm): Footprint C72
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0400 mm, 124.8092 mm): Footprint C31
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_THT'.
-    Local override; warning
-    @(69.8072 mm, 156.3100 mm): Footprint C15
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(159.8000 mm, 128.0000 mm): Footprint C41
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(186.8200 mm, 129.0800 mm): Footprint J15
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(120.5000 mm, 148.0000 mm): Footprint R10
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(135.9000 mm, 142.6000 mm): Footprint R24
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 73.7700 mm): Footprint R30
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(135.9000 mm, 145.0000 mm): Footprint R25
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.4000 mm, 124.8550 mm): Footprint C32
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 81.8150 mm): Footprint R36
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(138.0000 mm, 48.6000 mm): Footprint R42
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'.
-    Local override; warning
-    @(114.4100 mm, 32.2500 mm): Footprint J12
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(117.2000 mm, 123.6000 mm): Footprint C43
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(135.9000 mm, 149.8000 mm): Footprint R27
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(146.6000 mm, 145.2000 mm): Footprint U4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_THT'.
-    Local override; warning
-    @(69.8072 mm, 156.3100 mm): Footprint C12
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Inductor_SMD'.
-    Local override; warning
-    @(117.8000 mm, 132.0000 mm): Footprint L1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(150.1500 mm, 145.4000 mm): Footprint C7
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0108 mm, 50.1750 mm): Footprint C39
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(138.7500 mm, 138.0000 mm): Footprint C16
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3600 mm, 124.8092 mm): Footprint C50
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(176.1300 mm, 85.0700 mm): Footprint J20
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(180.3000 mm, 85.0900 mm): Footprint J21
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(97.2000 mm, 55.1000 mm): Footprint C27
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(165.9500 mm, 109.3000 mm): Footprint R12
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3500 mm, 38.8550 mm): Footprint C51
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(141.0000 mm, 147.4000 mm): Footprint R34
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(127.2000 mm, 132.0000 mm): Footprint C5
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(161.7100 mm, 142.5500 mm): Footprint C22
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(135.9000 mm, 132.0000 mm): Footprint C54
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.4000 mm, 136.1750 mm): Footprint C52
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(162.9000 mm, 118.6300 mm): Footprint J14
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 75.8200 mm): Footprint R29
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(104.9000 mm, 124.0000 mm): Footprint C42
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(133.0000 mm, 132.0000 mm): Footprint C23
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(135.3500 mm, 48.6000 mm): Footprint R41
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(130.1000 mm, 137.3000 mm): Footprint R5
-[lib_footprint_issues]: The current configuration does not include the footprint library 'MountingHole'.
+[lib_footprint_mismatch]: Footprint 'MountingHole_3.2mm_M3' does not match copy in library 'MountingHole'.
     Local override; warning
     @(132.3250 mm, 105.0400 mm): Footprint H1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 79.7650 mm): Footprint R31
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 87.8450 mm): Footprint R33
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(113.5000 mm, 148.0000 mm): Footprint R14
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(135.7800 mm, 137.3000 mm): Footprint C4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(124.3000 mm, 132.0000 mm): Footprint C1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(97.0000 mm, 83.8350 mm): Footprint R37
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(165.9500 mm, 106.8000 mm): Footprint R11
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_JST'.
-    Local override; warning
-    @(157.0000 mm, 145.9500 mm): Footprint J1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(144.0000 mm, 136.0000 mm): Footprint C18
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(96.9900 mm, 77.7650 mm): Footprint R32
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(88.7700 mm, 84.8300 mm): Footprint J18
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(105.5000 mm, 136.5000 mm): Footprint C2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(145.9500 mm, 48.6000 mm): Footprint R2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(141.0000 mm, 142.6000 mm): Footprint R28
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(127.2000 mm, 137.3000 mm): Footprint R23
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(164.8000 mm, 61.0000 mm): Footprint C29
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(105.5000 mm, 139.0000 mm): Footprint C6
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(147.0000 mm, 140.0000 mm): Footprint C9
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(96.4136 mm, 17.8736 mm): Footprint C19
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'.
-    Local override; warning
-    @(138.7525 mm, 34.8500 mm): Footprint J22
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.2864 mm, 17.9536 mm): Footprint C20
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(104.9000 mm, 120.0000 mm): Footprint C45
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(110.0000 mm, 136.5000 mm): Footprint R13
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinSocket_2.54mm'.
-    Local override; warning
-    @(150.4400 mm, 34.9100 mm): Footprint J10
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(84.2500 mm, 84.9200 mm): Footprint J19
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(151.6000 mm, 134.8000 mm): Footprint Q1
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Resistor_SMD'.
-    Local override; warning
-    @(151.4000 mm, 140.0000 mm): Footprint R8
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(159.8000 mm, 124.0000 mm): Footprint C40
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'.
-    Local override; warning
-    @(101.8100 mm, 119.1200 mm): Footprint J16
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(108.6000 mm, 132.0000 mm): Footprint U2
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(98.7267 mm, 139.9650 mm): Footprint C21
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'.
-    Local override; warning
-    @(117.0000 mm, 148.0000 mm): Footprint Q4
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(165.9500 mm, 104.3000 mm): Footprint C76
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0800 mm, 136.1750 mm): Footprint C70
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3600 mm, 136.1292 mm): Footprint C65
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0400 mm, 124.8092 mm): Footprint C55
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.3308 mm, 50.1750 mm): Footprint C61
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0400 mm, 136.1292 mm): Footprint C66
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.3308 mm, 38.8550 mm): Footprint C60
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0300 mm, 38.8550 mm): Footprint C63
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0800 mm, 124.8550 mm): Footprint C64
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.4000 mm, 124.8550 mm): Footprint C56
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3500 mm, 50.1750 mm): Footprint C57
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3500 mm, 38.8550 mm): Footprint C68
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0108 mm, 50.1750 mm): Footprint C62
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(95.4000 mm, 136.1750 mm): Footprint C69
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(84.0108 mm, 38.8550 mm): Footprint C59
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(168.0300 mm, 50.1750 mm): Footprint C58
-[lib_footprint_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'.
-    Local override; warning
-    @(179.3600 mm, 124.8092 mm): Footprint C67
 [text_height]: Text height out of range (board setup constraints silk text height min height 0.6000 mm; actual 0.5000 mm)
     Rule: board setup constraints silk text height; warning
     @(105.3085 mm, 115.4261 mm): PCB text 'MOTOR RL' on F.Silkscreen
 [text_height]: Text height out of range (board setup constraints silk text height min height 0.6000 mm; actual 0.5000 mm)
     Rule: board setup constraints silk text height; warning
-    @(101.5098 mm, 80.8075 mm): PCB text 'PWM PULL-DOWNS' on F.Silkscreen
+    @(104.6583 mm, 144.8250 mm): PCB text 'SCREW IN + FUSE' on F.Silkscreen
 [text_height]: Text height out of range (board setup constraints silk text height min height 0.6000 mm; actual 0.5000 mm)
     Rule: board setup constraints silk text height; warning
-    @(138.2036 mm, 130.3082 mm): PCB text 'ADC + BATTERY LEVEL' on F.Silkscreen
+    @(121.3202 mm, 147.3175 mm): PCB text 'REVERSE + ON/OFF' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.6000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.2036 mm, 129.5525 mm): PCB text 'ADC + BATTERY LEVEL' on F.Silkscreen
 [text_height]: Text height out of range (board setup constraints silk text height min height 0.6000 mm; actual 0.5000 mm)
     Rule: board setup constraints silk text height; warning
     @(163.1571 mm, 123.4789 mm): PCB text 'MOTOR RR' on F.Silkscreen
@@ -1229,28 +812,43 @@
     @(93.4381 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
+    @(100.8000 mm, 136.7050 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
     @(103.3381 mm, 116.1678 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(122.8665 mm, 121.2050 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(122.9050 mm, 139.8114 mm): Rectangle on F.Silkscreen
+    @(122.9050 mm, 138.3000 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(138.9050 mm, 121.6550 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(143.8750 mm, 142.8400 mm): Rectangle on F.Silkscreen
+    @(142.2975 mm, 148.9843 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(143.8750 mm, 138.6750 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(149.6700 mm, 116.1678 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.6900 mm, 131.1900 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(155.4335 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(168.3150 mm, 96.7478 mm): Rectangle on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.6583 mm, 144.8250 mm): PCB text 'SCREW IN + FUSE' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.3202 mm, 147.3175 mm): PCB text 'REVERSE + ON/OFF' on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(163.1571 mm, 123.4789 mm): PCB text 'MOTOR RR' on F.Silkscreen
@@ -1262,13 +860,7 @@
     @(91.7625 mm, 54.0786 mm): PCB text 'MOT FL' on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
-    @(148.6000 mm, 151.6000 mm): PCB text '3V3 LDO' on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
     @(143.5838 mm, 138.5084 mm): PCB text 'MOTOR PWM' on F.Silkscreen
-[silk_over_copper]: Silkscreen clipped by solder mask
-    Local override; warning
-    @(102.0917 mm, 135.2775 mm): PCB text '5V BUCK' on F.Silkscreen
 [silk_over_copper]: Silkscreen clipped by solder mask
     Local override; warning
     @(149.7400 mm, 40.4493 mm): PCB text 'SDA' on B.Silkscreen
@@ -1373,32 +965,104 @@
     @(151.2957 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
-    @(88.7700 mm, 82.3885 mm): Reference field of J18
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(126.0595 mm, 37.4686 mm): PCB text 'XSHUT' on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+    @(114.4200 mm, 37.0143 mm): PCB text 'GND' on F.Silkscreen
+    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+    @(116.9600 mm, 36.9286 mm): PCB text '3V3' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+    @(122.0400 mm, 37.0929 mm): PCB text 'SDA' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+    @(119.5000 mm, 36.9286 mm): PCB text 'SCL' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(119.6400 mm, 42.8000 mm): Segment of D7 on F.Silkscreen
+    @(122.0000 mm, 42.8764 mm): Reference field of R4
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
     @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
-    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+    @(132.4095 mm, 38.5765 mm): PCB text 'VL53L0X' on F.Silkscreen
+    @(132.0400 mm, 39.1200 mm): Polygon of U10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
-    @(91.7850 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+    @(131.1395 mm, 36.8829 mm): PCB text 'SDA' on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+    @(133.6795 mm, 36.8686 mm): PCB text 'SCL' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(136.2195 mm, 36.9543 mm): PCB text 'GND' on F.Silkscreen
+    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+    @(126.0595 mm, 37.4686 mm): PCB text 'XSHUT' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(128.5995 mm, 37.3829 mm): PCB text 'GPIO1' on F.Silkscreen
+    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(129.1598 mm, 52.0083 mm): PCB text 'I2C MUX' on F.Silkscreen
     @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
-    @(93.4381 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(100.9900 mm, 75.3600 mm): Reference field of R32
-    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(128.5995 mm, 37.3829 mm): PCB text 'GPIO1' on F.Silkscreen
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(100.5236 mm, 106.0000 mm): Reference field of C11
-    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(131.1395 mm, 36.8829 mm): PCB text 'SDA' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(133.6795 mm, 36.8686 mm): PCB text 'SCL' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(136.2195 mm, 36.9543 mm): PCB text 'GND' on F.Silkscreen
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(138.7595 mm, 36.9043 mm): PCB text 'VIN' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(141.4600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(141.4900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(141.4900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(141.4600 mm, 31.7500 mm): Segment of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(100.6708 mm, 44.5150 mm): Reference field of D17
+    @(100.2370 mm, 43.0545 mm): Segment of U9 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(78.9015 mm, 44.4500 mm): Reference field of J8
+    @(78.6708 mm, 44.5150 mm): Reference field of D12
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(84.8208 mm, 46.0050 mm): Segment of D12 on F.Silkscreen
+    @(85.1144 mm, 44.5150 mm): Reference field of D11
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(93.4381 mm, 40.3760 mm): Rectangle on F.Silkscreen
@@ -1413,496 +1077,252 @@
     @(93.4480 mm, 61.0100 mm): Segment of J7 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
-    @(87.3900 mm, 86.1000 mm): Segment of J18 on F.Silkscreen
+    @(102.6000 mm, 116.4000 mm): PCB text 'MOT RL' on F.Silkscreen
+    @(103.3381 mm, 116.1678 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
-    @(90.1500 mm, 86.1000 mm): Segment of J18 on F.Silkscreen
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(155.4335 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(94.7700 mm, 79.8600 mm): Reference field of R31
-    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(93.4381 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(94.8400 mm, 81.6600 mm): Reference field of R37
-    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+    @(164.1886 mm, 97.6716 mm): PCB text 'NEOPIXEL' on F.Silkscreen
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(136.2195 mm, 36.9543 mm): PCB text 'GND' on F.Silkscreen
-    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(160.9812 mm, 98.8550 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(114.4200 mm, 37.0143 mm): PCB text 'GND' on F.Silkscreen
-    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
-    @(116.9600 mm, 36.9286 mm): PCB text '3V3' on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(116.6000 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(117.3200 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(119.1400 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(119.8600 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(121.6800 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(122.4000 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(122.0400 mm, 37.0929 mm): PCB text 'SDA' on F.Silkscreen
-    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
-    @(126.0595 mm, 37.4686 mm): PCB text 'XSHUT' on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
-    @(131.1395 mm, 36.8829 mm): PCB text 'SDA' on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
-    @(133.6795 mm, 36.8686 mm): PCB text 'SCL' on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(128.5995 mm, 37.3829 mm): PCB text 'GPIO1' on F.Silkscreen
-    @(137.4825 mm, 36.1800 mm): Segment of J22 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(132.4095 mm, 38.5765 mm): PCB text 'VL53L0X' on F.Silkscreen
-    @(132.0400 mm, 39.1200 mm): Polygon of U10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(100.6708 mm, 44.5150 mm): Reference field of D17
-    @(100.2370 mm, 43.0545 mm): Segment of U9 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(109.1388 mm, 50.3188 mm): PCB text 'BUZZER' on F.Silkscreen
-    @(112.2000 mm, 44.6000 mm): Circle of BZ1 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(78.9015 mm, 44.4500 mm): Reference field of J8
-    @(78.6708 mm, 44.5150 mm): Reference field of D12
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(84.8208 mm, 46.0050 mm): Segment of D12 on F.Silkscreen
-    @(85.1144 mm, 44.5150 mm): Reference field of D11
+    @(92.1050 mm, 99.9550 mm): Rectangle on F.Silkscreen
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(93.5151 mm, 59.7400 mm): PCB text 'A' on F.Silkscreen
     @(93.4381 mm, 40.3760 mm): Rectangle on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
-    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+    @(150.7052 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(133.6795 mm, 36.8686 mm): PCB text 'SCL' on F.Silkscreen
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(150.8233 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
-    @(131.1395 mm, 36.8829 mm): PCB text 'SDA' on F.Silkscreen
+    @(150.9414 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
-    @(126.0595 mm, 37.4686 mm): PCB text 'XSHUT' on F.Silkscreen
+    @(151.0595 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(128.5995 mm, 37.3829 mm): PCB text 'GPIO1' on F.Silkscreen
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(151.1776 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(118.2300 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(151.2957 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(120.7700 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(151.4138 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.4233 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(151.5319 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(120.8881 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.0062 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(146.6300 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.1243 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
-    @(121.2424 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.3605 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.1700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.4786 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.2881 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.5967 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(149.4062 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.7148 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.5243 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.8329 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.6424 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(121.9510 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.7605 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.0691 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.8786 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.1871 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(149.9967 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.3052 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(150.1148 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.5414 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(150.2329 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.6595 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(150.3510 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.7776 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
+    @(150.4691 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(122.8957 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(150.5871 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.0138 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(150.7052 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.1319 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(150.8233 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.2500 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(150.9414 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.2500 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(123.3600 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(151.0595 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(113.0800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
-    @(113.0900 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(151.1776 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(113.0800 mm, 32.2500 mm): Segment of J12 on F.Silkscreen
-    @(113.0900 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(151.2957 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
-    @(123.3700 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(151.4138 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.3600 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(123.3700 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(151.5319 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.3700 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
+    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(123.3600 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(123.3700 mm, 33.4500 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(146.6300 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(115.6900 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
-    @(115.6800 mm, 30.9200 mm): Segment of J12 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(115.6800 mm, 33.5800 mm): Segment of J12 on F.Silkscreen
-    @(115.6900 mm, 24.8200 mm): Segment of J9 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(136.2195 mm, 36.9543 mm): PCB text 'GND' on F.Silkscreen
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.1700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(125.8381 mm, 37.4050 mm): Rectangle on F.Silkscreen
-    @(138.7595 mm, 36.9043 mm): PCB text 'VIN' on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.2881 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(119.5000 mm, 36.9286 mm): PCB text 'SCL' on F.Silkscreen
-    @(105.7553 mm, 36.6510 mm): Rectangle on F.Silkscreen
+    @(149.4062 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(119.6400 mm, 42.8000 mm): Segment of D7 on F.Silkscreen
-    @(122.0000 mm, 42.8764 mm): Reference field of R4
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.5243 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.6424 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.7605 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.8786 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(149.9967 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.1148 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(150.2329 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(150.3510 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+    @(150.4691 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.5871 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(151.7400 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
+    @(151.7400 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(156.3760 mm, 48.1285 mm): PCB text 'USER2' on F.Silkscreen
     @(155.4335 mm, 40.3760 mm): Rectangle on F.Silkscreen
-    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(141.4600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(141.4900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(141.4900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(141.4600 mm, 31.7500 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(146.6300 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.1700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.2881 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(149.4062 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.5243 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.6424 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.7605 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.8786 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(149.9967 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.1148 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(150.2329 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(150.3510 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(150.4691 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.5871 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.7052 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(150.8233 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.9414 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.0595 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.1776 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(151.2957 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(151.4138 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(151.5319 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 30.4200 mm): Segment of J13 on F.Silkscreen
-    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(144.0900 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(146.6300 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.1700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.2881 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(149.4062 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.5243 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.6424 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.7605 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.8786 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(149.9967 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.1148 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(150.2329 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(150.3510 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(150.4691 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.5871 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(150.7052 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(150.8233 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(150.9414 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(151.0595 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.1776 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(151.2957 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(151.4138 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(151.5319 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(144.0600 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.6500 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(151.7400 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(151.7700 mm, 24.8200 mm): Segment of J10 on F.Silkscreen
-    @(151.7400 mm, 33.0800 mm): Segment of J13 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(148.3050 mm, 38.2050 mm): Rectangle on F.Silkscreen
     @(156.3760 mm, 48.1285 mm): PCB text 'USER2' on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(155.5370 mm, 43.0545 mm): Segment of U8 on F.Silkscreen
     @(155.4335 mm, 40.3760 mm): Rectangle on F.Silkscreen
-    @(156.3760 mm, 48.1285 mm): PCB text 'USER2' on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(172.2000 mm, 54.8650 mm): Segment of D10 on F.Silkscreen
@@ -1913,18 +1333,66 @@
     @(173.3100 mm, 55.2235 mm): PCB text 'MOT FR' on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(184.6900 mm, 44.5150 mm): Reference field of D9
-    @(184.3285 mm, 44.5500 mm): Reference field of J6
+    @(169.1336 mm, 44.5150 mm): Reference field of D16
+    @(155.4335 mm, 40.3760 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(169.1336 mm, 44.5150 mm): Reference field of D16
+    @(168.8400 mm, 46.0050 mm): Segment of D14 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(184.3285 mm, 44.5500 mm): Reference field of J6
     @(184.0400 mm, 46.0050 mm): Segment of D9 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(184.6900 mm, 44.5150 mm): Reference field of D9
+    @(184.3285 mm, 44.5500 mm): Reference field of J6
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.8400 mm, 81.6600 mm): Reference field of R37
+    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+    @(87.3900 mm, 86.1000 mm): Segment of J18 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(90.1500 mm, 86.1000 mm): Segment of J18 on F.Silkscreen
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+    @(88.7700 mm, 82.3885 mm): Reference field of J18
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(91.7850 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+    @(88.9886 mm, 71.3220 mm): Rectangle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(94.7700 mm, 79.8600 mm): Reference field of R31
+    @(94.5450 mm, 70.6300 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
     @(85.1836 mm, 130.5150 mm): Reference field of D31
     @(84.8900 mm, 132.0050 mm): Segment of D29 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
+    @(100.9900 mm, 75.3600 mm): Reference field of R32
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(100.5236 mm, 106.0000 mm): Reference field of C11
+    @(101.0000 mm, 51.5000 mm): Rectangle of BT1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
     @(64.8677 mm, 151.7550 mm): Segment of C15 on F.Silkscreen
     @(64.8677 mm, 151.7550 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
@@ -1941,232 +1409,356 @@
     @(65.6677 mm, 150.9550 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.6372 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
+    @(76.2772 mm, 148.6990 mm): Segment of C12 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C12 on F.Silkscreen
+    @(76.3172 mm, 148.7130 mm): Segment of C12 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7172 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C12 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C12 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5972 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(73.7572 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C15 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(73.6372 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C12 on F.Silkscreen
-[silk_overlap]: Silkscreen overlap
-    Rule: board setup constraints silk; warning
-    @(73.7172 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7572 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
+    @(76.3172 mm, 148.7130 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7972 mm, 148.2340 mm): Segment of C12 on F.Silkscreen
-    @(73.7172 mm, 148.2320 mm): Segment of C15 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C12 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.6372 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(73.6772 mm, 148.2310 mm): Segment of C12 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7172 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C12 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
     @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(73.5572 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
+    @(76.3572 mm, 148.7280 mm): Segment of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5972 mm, 148.2300 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.2372 mm, 148.2590 mm): Segment of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.2772 mm, 148.2620 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.3172 mm, 148.2660 mm): Segment of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.4372 mm, 148.2780 mm): Segment of C12 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.4772 mm, 148.2820 mm): Segment of C12 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(76.3972 mm, 148.7430 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.5172 mm, 148.2870 mm): Segment of C12 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.6372 mm, 148.3020 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.6772 mm, 148.3080 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.7172 mm, 148.3130 mm): Segment of C12 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.3572 mm, 148.2700 mm): Segment of C12 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C15 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.3972 mm, 148.2740 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
+    @(76.4372 mm, 148.7580 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.5572 mm, 148.2920 mm): Segment of C12 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.5972 mm, 148.2970 mm): Segment of C12 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(75.2372 mm, 148.4060 mm): Segment of C12 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.2772 mm, 148.4140 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.3172 mm, 148.4230 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.4372 mm, 148.4510 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
+    @(76.4772 mm, 148.7730 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(75.4772 mm, 148.4600 mm): Segment of C12 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.5172 mm, 148.4700 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.3572 mm, 148.4320 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.3972 mm, 148.4410 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C12 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(73.8372 mm, 148.2350 mm): Segment of C12 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.8772 mm, 148.2360 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(76.5172 mm, 148.7890 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(73.9172 mm, 148.2380 mm): Segment of C12 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.0372 mm, 148.2440 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.0772 mm, 148.2470 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.1172 mm, 148.2490 mm): Segment of C12 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7572 mm, 148.2320 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C15 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.7972 mm, 148.2340 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
+    @(76.5572 mm, 148.8050 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.9572 mm, 148.2400 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.9972 mm, 148.2420 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C12 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(74.1572 mm, 148.2520 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C12 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.1972 mm, 148.2550 mm): Segment of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C12 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.8372 mm, 148.3320 mm): Segment of C12 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.8772 mm, 148.3380 mm): Segment of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
+    @(76.5972 mm, 148.8210 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(74.9172 mm, 148.3450 mm): Segment of C12 on F.Silkscreen
+    @(76.6372 mm, 148.8370 mm): Segment of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(75.0372 mm, 148.3660 mm): Segment of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C12 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
-    @(75.0772 mm, 148.3740 mm): Segment of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
 [silk_overlap]: Silkscreen overlap
     Rule: board setup constraints silk; warning
-    @(75.1172 mm, 148.3810 mm): Segment of C12 on F.Silkscreen
-    @(73.5572 mm, 156.3100 mm): Circle of C15 on F.Silkscreen
+    @(76.7572 mm, 148.8870 mm): Segment of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.6372 mm, 148.8370 mm): Segment of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7172 mm, 148.8700 mm): Segment of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.7172 mm, 148.8700 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+    @(76.6772 mm, 148.8530 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7172 mm, 148.8700 mm): Segment of C12 on F.Silkscreen
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C12 on F.Silkscreen
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+    @(76.8372 mm, 148.9220 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.7572 mm, 148.8870 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7172 mm, 148.8700 mm): Segment of C12 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7572 mm, 148.8870 mm): Segment of C12 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7972 mm, 148.9040 mm): Segment of C12 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+    @(76.8372 mm, 148.9220 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8772 mm, 148.9400 mm): Segment of C12 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(76.7572 mm, 148.8870 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(76.7972 mm, 148.9040 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(76.8372 mm, 148.9220 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(76.9172 mm, 148.9580 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C15 on F.Silkscreen
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.7972 mm, 148.9040 mm): Segment of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8372 mm, 148.9220 mm): Segment of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.8772 mm, 148.9400 mm): Segment of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9172 mm, 148.9580 mm): Segment of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9572 mm, 148.9760 mm): Segment of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(73.5572 mm, 156.3100 mm): Circle of C12 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C15 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9172 mm, 148.9580 mm): Segment of C15 on F.Silkscreen
+    @(76.8372 mm, 148.9220 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9172 mm, 148.9580 mm): Segment of C15 on F.Silkscreen
+    @(76.8772 mm, 148.9400 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9172 mm, 148.9580 mm): Segment of C15 on F.Silkscreen
+    @(76.9172 mm, 148.9580 mm): Segment of C12 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(76.9572 mm, 148.9760 mm): Segment of C12 on F.Silkscreen
+    @(76.9172 mm, 148.9580 mm): Segment of C15 on F.Silkscreen
 
 ** Found 0 unconnected pads **
 

@@ -130,3 +130,12 @@ Before ordering: measure the holder (62 x 58 x 15 mm assumed) and check the plug
 
 Scripts: `kicad/scripts/4aa/` (`place.py` applies `layout.json` to the 1-cell board, `fit.py` places reference
 designators and draws the group frames; run with KiCad 9's Python).
+
+## Silkscreen groups (22 Dec 2026)
+
+Every function has its own outline and label on the top silkscreen (0.15 mm line, label 1.0 mm where it fits,
+smaller only in the crowded rear strip). The battery input is split into three outlines because the parts sit at
+both ends of the rear edge: SCREW IN + FUSE (J3, F1), MAIN SWITCH (SW1) and JST IN (J1). 3V3 LDO is U4, C7 and
+C9; the 470 uF bulk capacitor C11 has its own VSYS BULK outline. Group lists: `kicad/scripts/4aa/layout.json`.
+Before each check the schematic is annotated (no missing or duplicate references, existing ones kept) and the PCB
+fields are synced from the schematic netlist (`routing/sync.py`), then ERC, DRC and parity are run.
