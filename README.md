@@ -1,0 +1,14 @@
+# 2wd_microbit_robot_2s
+
+2WD version of 4wd_microbit_robot_2s (b588fb5), same parts. Power: two 18650 cells in series, TPS565208 5 V buck, POWER button + Phoenix + JST in front of the cells. Charge the cells off the board.
+
+- Rear motors M5 (RL) and M6 (RR) stay; ball caster CST1 at the front.
+- Removed: M3, M4, drivers U8 and U9, J5-J8, R29-R32, the 20 front NeoPixels with their capacitors, C25-C30, C37, and the front side arms of the board.
+- NeoPixel chain: 20 LEDs. 0-9 rear right, 10-19 rear left.
+- PCA9685: channels 0-3 are free; 4-7 still drive the rear motors as on the 4WD.
+- Use plain 43 mm wheels, not mecanum.
+- Rerouted compared with b588fb5: BUZZ and PWM9 no longer pass under the back logo, and the open GND pins of U5, U7, U10 and C16 now reach the ground plane.
+
+Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
+
+![top and bottom](2wd_2s_top_bottom.png)

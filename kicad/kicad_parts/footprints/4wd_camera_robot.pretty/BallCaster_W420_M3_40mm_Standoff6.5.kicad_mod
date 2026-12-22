@@ -1,0 +1,203 @@
+(footprint "BallCaster_W420_M3_40mm_Standoff6.5"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "W420 ball caster, rhomboid body (AliExpress 1005007349337769): 50 x 25 mm diamond base, D15 steel ball, 20 mm tall, M3 holes 40 mm apart. Hung on 2x M3 x 6.5mm standoffs (holes 40mm apart on X) so the ball meets the floor level with 43mm wheels on under-hung N20s. Origin = caster centre. Mechanical, board only | from esp32_cam_plugin v5; 2 x M3 holes at (+-20, 0) added")
+	(property "Reference" "CST1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "01e83dba-0440-4486-86be-998e4fc3786b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BallCaster_W420_M3_40mm_Standoff6.5"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04fa5867-4c09-47a4-b848-d4e1b57e6961")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f931cfd1-c27a-4acb-8a3b-2addd59e1b02")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea979577-7fb8-4397-8af2-657bfa6d2763")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole board_only exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at -20 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "04a792e0-5e81-4e9d-810f-5144e78a2245"))
+	(fp_circle
+		(center -20 0)
+		(end -17 0)
+		(stroke
+			(width 0.05)
+			(type solid))
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c66c3eae-eeb6-4375-a295-48ecadd8b6fd"))
+	(pad "" np_thru_hole circle
+		(at 20 0)
+		(size 3.2 3.2)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "96fcf2d6-30d8-4372-baa0-4c6fd3605a5d"))
+	(fp_circle
+		(center 20 0)
+		(end 23 0)
+		(stroke
+			(width 0.05)
+			(type solid))
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ca20507a-a9f8-4615-b461-e50762dea6cc"))
+	(fp_line
+		(start -21.875 -4.635)
+		(end -4.6875 -11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "69c2193d-ae1f-41ab-8477-3f2aeff100df")
+	)
+	(fp_arc
+		(start -4.6875 -11.588)
+		(mid 0 -12.5)
+		(end 4.6875 -11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "415e1fa9-c7d2-4872-b564-fc0d1e9050f1")
+	)
+	(fp_line
+		(start 4.6875 -11.588)
+		(end 21.875 -4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "9b71eb7c-9e72-4889-b663-015749578839")
+	)
+	(fp_arc
+		(start 21.875 -4.635)
+		(mid 25 0)
+		(end 21.875 4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "e106f01d-5eea-4688-9fd2-b3e118dc0560")
+	)
+	(fp_line
+		(start 21.875 4.635)
+		(end 4.6875 11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "f7542301-3909-4e2c-ab46-51cd29e5b4c8")
+	)
+	(fp_arc
+		(start 4.6875 11.588)
+		(mid 0 12.5)
+		(end -4.6875 11.588)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "45918b13-64ee-481e-ba37-1bcd915d2d89")
+	)
+	(fp_line
+		(start -4.6875 11.588)
+		(end -21.875 4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "81ca4d45-de5e-4d90-b4f9-d515656afcda")
+	)
+	(fp_arc
+		(start -21.875 4.635)
+		(mid -25 0)
+		(end -21.875 -4.635)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "B.Fab")
+		(uuid "d5700599-0390-4323-a4cc-73d5943396b0")
+	)
+	(fp_rect
+		(start -25.25 -12.75)
+		(end 25.25 12.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "a1bcdc74-1667-4347-adff-2b979ac7803b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/CASTER.3dshapes/BallCaster_W420_Rhomboid_M3_40mm.step"
+		(offset
+			(xyz 0 0 -8.1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/CASTER.3dshapes/Standoff_M3_6.5mm_pair_40mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

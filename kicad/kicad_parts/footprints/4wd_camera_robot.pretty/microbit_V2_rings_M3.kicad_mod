@@ -1,0 +1,528 @@
+(footprint "microbit_V2_rings_M3"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "BBC micro:bit V2 lying flat, face up, held by 5 x M3 bolts and 10 mm brass standoffs through its 5 big rings (P0, P1, P2, 3V, GND). Ring holes Ø4 at x = -21.5, -11.5, 0, 11.5, 21.5 mm from the micro:bit centre, 7 mm above its edge-connector edge (Kitronik mechanical drawing 5613/5614, V1.5; same rings on V2). Outline 51.6 x 42 mm (tech.microbit.org). Origin = micro:bit centre, logo/USB edge toward -Y, rings toward +Y. Courtyard = the 5 standoffs only: SMD parts may sit under the raised micro:bit (keep them under 4 mm; V2 back side: speaker 3 mm, JST 5.5 mm near the USB edge).")
+	(tags "microbit micro:bit BBC standoff M3 rings")
+	(property "Reference" "U1"
+		(at -23.3 18.6 0)
+		(layer "F.SilkS")
+		(uuid "c7dad26b-f32e-4eee-bc5c-3e8b8ce4fa04")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "micro:bit V2"
+		(at 0 -17 0)
+		(layer "F.Fab")
+		(uuid "531e6bdc-4e43-469a-b174-78107ea33285")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://tech.microbit.org/hardware/edgeconnector/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1851f60b-1ba9-47af-93c2-3c6207e5e0e8")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "BBC micro:bit V2 on 5 M3 standoffs through its rings"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2bbdee46-c910-463e-83fa-c61e0dc9d7af")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -22.8 -21.0)
+		(end 22.8 -21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "136ea823-c82c-4496-b390-e63368b72599")
+	)
+	(fp_line
+		(start 25.8 -18.0)
+		(end 25.8 18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "524253a8-c1b8-4f60-92af-ac03cf63caf6")
+	)
+	(fp_line
+		(start 22.8 21.0)
+		(end -22.8 21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "26a97c4a-7fca-4de1-a86a-12e038642e37")
+	)
+	(fp_line
+		(start -25.8 18.0)
+		(end -25.8 -18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d96aa51-1aa4-4e9c-80f8-a172da6e263c")
+	)
+	(fp_arc
+		(start -25.8 -18.0)
+		(mid -24.921320343559643 -20.121320343559642)
+		(end -22.8 -21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e26b7d19-4936-4b7c-99b7-a9f4424cb15b")
+	)
+	(fp_arc
+		(start 22.8 -21.0)
+		(mid 24.921320343559643 -20.121320343559642)
+		(end 25.8 -18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed35141b-c2a3-4c93-95a9-137217492884")
+	)
+	(fp_arc
+		(start 25.8 18.0)
+		(mid 24.921320343559643 20.121320343559642)
+		(end 22.8 21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "daa1e429-14a8-46a2-98b9-1e46a278afaf")
+	)
+	(fp_arc
+		(start -22.8 21.0)
+		(mid -24.921320343559643 20.121320343559642)
+		(end -25.8 18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d224be71-642a-4d75-8b8f-99742fe95151")
+	)
+	(fp_line
+		(start -22.8 -21.0)
+		(end 22.8 -21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "b52644be-9f8f-4a04-a6f9-ff72d31d21ce")
+	)
+	(fp_line
+		(start 25.8 -18.0)
+		(end 25.8 18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0600075a-b8ea-40e2-99c2-d42a5b1c3160")
+	)
+	(fp_line
+		(start 22.8 21.0)
+		(end -22.8 21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "77beaee1-cabb-456a-b0cd-4caa47cb1261")
+	)
+	(fp_line
+		(start -25.8 18.0)
+		(end -25.8 -18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "9520b997-e2c9-48e0-b728-c68e6291131a")
+	)
+	(fp_arc
+		(start -25.8 -18.0)
+		(mid -24.921320343559643 -20.121320343559642)
+		(end -22.8 -21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "255166df-c68b-40aa-a358-7985654e50a5")
+	)
+	(fp_arc
+		(start 22.8 -21.0)
+		(mid 24.921320343559643 -20.121320343559642)
+		(end 25.8 -18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "6cc95758-ca48-46a6-8c82-c7e3d0550a4d")
+	)
+	(fp_arc
+		(start 25.8 18.0)
+		(mid 24.921320343559643 20.121320343559642)
+		(end 22.8 21.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "9271e398-fab9-4eeb-8656-20655faf071c")
+	)
+	(fp_arc
+		(start -22.8 21.0)
+		(mid -24.921320343559643 20.121320343559642)
+		(end -25.8 18.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "99bb4133-0dde-408e-a964-203ea5304544")
+	)
+	(fp_text user "micro:bit V2 (10 mm up)  ^ logo and USB ^"
+		(at 0 -19.3 0)
+		(layer "F.Fab")
+		(uuid "41fdb0fb-1b29-41c2-8072-65a8bab614fc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -15 0)
+		(layer "F.Fab")
+		(uuid "32e15894-0ee6-4a38-be37-0c14cab50868")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center -21.5 14.0)
+		(end -18.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cf4aae53-d8da-4392-bb65-a7bbd2df5a2f")
+	)
+	(fp_circle
+		(center -21.5 14.0)
+		(end -18.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "b242b51c-8edf-4e7b-8cd6-bb7bfd8b7988")
+	)
+	(fp_circle
+		(center -21.5 14.0)
+		(end -19.5 14.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cccd27b7-454c-4626-9f60-dc9a0a9614e1")
+	)
+	(fp_text user "P0"
+		(at -21.5 9.6 0)
+		(layer "F.SilkS")
+		(uuid "bba2f14b-db6c-46dc-93df-71b2dc504f24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center -11.5 14.0)
+		(end -8.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1d3c0883-c8c8-4eb4-834a-e420b72645a2")
+	)
+	(fp_circle
+		(center -11.5 14.0)
+		(end -8.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "9cb562a8-d1c9-47ac-b311-383fd270fe6d")
+	)
+	(fp_circle
+		(center -11.5 14.0)
+		(end -9.5 14.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "0a8d7aa7-c328-4fea-a871-63ffee46e850")
+	)
+	(fp_text user "P1"
+		(at -11.5 9.6 0)
+		(layer "F.SilkS")
+		(uuid "997cfc92-d66d-4d1c-8d12-6edf44ea0c31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 0 14.0)
+		(end 3.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7da1c145-f1ee-4e1a-bc57-d775f3b85ccd")
+	)
+	(fp_circle
+		(center 0 14.0)
+		(end 3.25 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "33d6fdb3-1f52-40ff-ab5e-3a9b7c6e38ae")
+	)
+	(fp_circle
+		(center 0 14.0)
+		(end 2.0 14.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "410bab9d-587b-4f0a-b9c0-c32d758c1d32")
+	)
+	(fp_text user "P2"
+		(at 0 9.6 0)
+		(layer "F.SilkS")
+		(uuid "dc1a0d11-6b27-4da4-9626-ef20c63d7c98")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 11.5 14.0)
+		(end 14.75 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1758ddae-17f5-4795-9d90-8efe8120a376")
+	)
+	(fp_circle
+		(center 11.5 14.0)
+		(end 14.75 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "c1082f81-9760-4020-90c0-910f5ac81669")
+	)
+	(fp_circle
+		(center 11.5 14.0)
+		(end 13.5 14.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "238d6b7e-bc06-41a6-8f36-1c3f04c4cb27")
+	)
+	(fp_text user "3V"
+		(at 11.5 9.6 0)
+		(layer "F.SilkS")
+		(uuid "164ba5c5-ff30-47ae-888d-88224f534e5f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_circle
+		(center 21.5 14.0)
+		(end 24.75 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "49aee44f-27d7-4842-a3d5-3f2f4502ca96")
+	)
+	(fp_circle
+		(center 21.5 14.0)
+		(end 24.75 14.0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "175f57e0-6cb5-4cfd-9a3e-58a07db7c3f0")
+	)
+	(fp_circle
+		(center 21.5 14.0)
+		(end 23.5 14.0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ebb58e45-69d4-4779-8d9f-6a03dfc73a45")
+	)
+	(fp_text user "GND"
+		(at 21.5 9.6 0)
+		(layer "F.SilkS")
+		(uuid "de4eb43a-af8d-434d-ae01-61e647b97283")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -21.5 14.0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9b23cc3d-9527-495a-9407-1cf2b4d2c05f")
+	)
+	(pad "2" thru_hole circle
+		(at -11.5 14.0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6ed4d5d4-9c15-4a8a-aa55-8e971628264c")
+	)
+	(pad "3" thru_hole circle
+		(at 0 14.0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cc8f68aa-9b02-4816-8e5c-ce9fccf08e96")
+	)
+	(pad "4" thru_hole circle
+		(at 11.5 14.0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bb51f728-7641-43e2-b841-56e2b0a5297c")
+	)
+	(pad "5" thru_hole circle
+		(at 21.5 14.0)
+		(size 6 6)
+		(drill 3.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0af51083-9316-4918-b0d5-222021c523c8")
+	)
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/MICROBIT.3dshapes/microbit_V2_community.step"
+		(offset
+			(xyz 0.39 0.39 11.5)
+		)
+		(scale
+			(xyz 1.0265 1.05 1)
+		)
+		(rotate
+			(xyz 0 180 0)
+		)
+	)
+	(model "${KIPRJMOD}/kicad_parts/3dmodels/MICROBIT.3dshapes/Standoff_M3_10mm_x5_microbit.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
