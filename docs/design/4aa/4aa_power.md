@@ -105,21 +105,24 @@ Things to check:
   schematic in parity.
 * DRC (`drc_routed.rpt`): 0 errors, 0 unconnected. Remaining warnings: the alternate electrolytic footprints
   (C12/C15, C13/C14) share holes on purpose, SW1's two metal tabs are tied to GND on the board but have no pin in
-  the symbol, silkscreen cosmetics inherited from the original board, and 4 tiny dead-end track stubs left by
+  the symbol, silkscreen cosmetics inherited from the original board, and 5 tiny dead-end track stubs left by
   the rear-edge reroute (harmless, can be deleted in KiCad).
 
 ## Battery input (rule: always keep the switch, the Phoenix terminal and the JST)
 
-All three sit on the underside of the rear edge and face backwards (user choice, 21 Dec 2026). The board ends at
-the micro:bit's rear edge (y 152.4), so the micro:bit and the board are flush at the back; on top there is no room
-under the micro:bit and it would cover the Phoenix screws. Seen from below, left to right:
-* J1 JST-PH 2-pin side-entry socket (S2B-PH-K-S, LCSC C173752, the original board's part), plug from the rear.
-* SW1 slide switch SK12D07VG4 (main power cut-off), lever sticking out about 2 mm at the rear.
-* J3 Phoenix MPT 2-pin screw terminal (2.54 mm, LCSC C5188442), wire entry to the rear, screws reached from below.
+All three sit on the top side at the rear edge, under the raised micro:bit, and face backwards (user choice,
+22 Dec 2026: "all components on top"). The board ends at the micro:bit's rear edge (y 152.4), so the micro:bit and
+the board are flush at the back. Seen from the top, left to right:
+* J3 Phoenix MPT 2-pin screw terminal (2.54 mm, LCSC C5188442) at (103.5, 149.0), wire entry to the rear.
+  The screws are partly under the micro:bit: tighten the wires before plugging the micro:bit in.
+* SW1 slide switch SK12D07VG4 (main power cut-off) at (146.5, 150.9), lever sticking out about 2 mm at the rear.
+* J1 JST-PH 2-pin side-entry socket (S2B-PH-K-S, LCSC C173752, the original board's part) at (157.0, 146.0),
+  plug from the rear.
 
-Seen from the top, the Phoenix terminal is on the left and the JST on the right. + and - are printed on the bottom
-silkscreen next to each connector. To make room for the pins, the fuse F1 moved up to (104.5, 142.4) on the bottom
-side and C16 (U7 decoupling) was turned vertical at (139.2, 150.3).
++ and - are printed on the top silkscreen next to each connector. Every part of the power input is now on the top
+side. To make room: the fuse F1 moved to the top at (101.2, 139.5), C9 to (147.0, 140.0), C11 (470 uF) to
+(96.0, 106.0), C22 to (161.7, 142.6), C16 to (138.75, 138.0) and C4 0.12 mm left. The battery feed (BAT_RAW) runs
+on the bottom layer along the rear edge, from J3 to the switch, so the I/O expander lines can still leave upwards.
 
 J3 and J1 are in parallel on BAT_RAW / GND, both go through the fuse F1, so the AA pack can be screwed or plugged.
 
