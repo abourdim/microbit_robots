@@ -8,6 +8,18 @@
 - PCA9685: channels 0-3 are free; 4-7 still drive the rear motors as on the 4WD.
 - Use plain 43 mm wheels, not mecanum.
 
-Checks (21 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
+## Rear edge (22 Dec 2026)
+
+All power connectors are on top at the rear edge, facing backwards. Seen from above, left to right: USB-C charge port J2, JST-PH J1, Phoenix screw terminal J3, POWER push button SW1.
+
+- SW1 is now a side-press button, C&K PTS645VK39-2 LFS (LCSC C285519). It replaces the 12x12 button at the front. Same circuit: it drives the IP5306 KEY pin (short press on, two presses within 1 s off).
+- Use only one battery at a time: BT1, J1 or J3. They are wired in parallel.
+- J1 is now fitted. JST-PH is rated 2 A and the IP5306 charges at about 2.1 A, so use BT1 or J3 for charging and full load.
+- Tighten the J3 screws before plugging in the micro:bit, which covers them.
+- The only parts soldered on the bottom side are the bottom NeoPixels and their capacitors.
+
+![rear edge, micro:bit hidden](2wd_1s_rear_edge.png)
+
+Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
 
 ![top and bottom](2wd_1s_top_bottom.png)
