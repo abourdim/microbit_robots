@@ -70,7 +70,7 @@ for a, b in body:
             new = new.replace('(25 % = 0.6 A)', '(25 % = 0.3 A)')
     elif k == 'title_block':
         new = re.sub(r'\(title "[^"]*"', f'(title "{title}"', new)
-        new = re.sub(r'\(date "[^"]*"', '(date "2026-12-21"', new); new = re.sub(r'\(rev "[^"]*"', '(rev "v1"', new)
+        new = re.sub(r'\(date "[^"]*"', '(date "2026-12-22"', new); new = re.sub(r'\(rev "[^"]*"', '(rev "v1"', new)
     if drop:
         out.append(s[last:a].rstrip(' \t\n')); last = b
     else:

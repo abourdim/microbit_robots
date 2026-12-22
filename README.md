@@ -1,6 +1,6 @@
 # 2wd_microbit_robot_1s
 
-2WD version of 4wd_microbit_robot (cb9a746), same parts. Power: one 18650 cell, IP5306-I2C charger and 5 V boost, DW01A protection.
+2WD version of 4wd_microbit_robot (84bb629), same parts. Power: one 18650 cell, IP5306-I2C charger and 5 V boost, DW01A protection.
 
 - Rear motors M5 (RL) and M6 (RR) stay; ball caster CST1 at the front.
 - Removed: M3, M4, drivers U8 and U9, J5-J8, R29-R32, the 20 front NeoPixels with their capacitors, C25-C30, C37, and the front side arms of the board.
@@ -19,6 +19,12 @@ All power connectors are on top at the rear edge, facing backwards. Seen from ab
 - The only parts soldered on the bottom side are the bottom NeoPixels and their capacitors.
 
 ![rear edge, micro:bit hidden](2wd_1s_rear_edge.png)
+
+## Groups
+
+Parts with the same function sit together in aligned rows, inside a labelled outline on the top silkscreen. The layout is the same as on the 4WD 1S board. Every check starts with `kicad/scripts/2wd/annotate_check.py` (references, then board against schematic).
+
+![groups](2wd_1s_groups.png)
 
 Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
 

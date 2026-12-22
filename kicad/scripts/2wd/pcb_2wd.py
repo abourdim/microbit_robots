@@ -110,7 +110,7 @@ for d in list(b.GetDrawings()):
         t = d.GetText(); p = d.GetPosition(); x, y = M(p.x), M(p.y)
         if info_txt.match(t):
             if t.startswith('4wd'): d.SetText(title if y > 60 else title + ' v1')
-            if t.startswith('20'): d.SetText('2026-12-21')
+            if t.startswith('20'): d.SetText('2026-12-22')
             if x < 80: d.SetPosition(V(x + SHIFT, y))
         elif kill.match(t) or (t in ('A', 'B') and any(math.hypot(M(p.x - q.x), M(p.y - q.y)) < 6.5 for q in hdr)): b.Delete(d)
         elif pod(x, y): b.Delete(d)
@@ -224,7 +224,7 @@ while True:
     dead = [t for t in dangling() if t.GetNetname() in ('VSYS', 'VMOT', '/NEO_DIN') or t.m_Uuid.AsString() not in old]
     if not dead: break
     for t in dead: b.Delete(t)
-tb = b.GetTitleBlock(); tb.SetTitle(title); tb.SetDate('2026-12-21'); tb.SetRevision('v1'); b.SetTitleBlock(tb)
+tb = b.GetTitleBlock(); tb.SetTitle(title); tb.SetDate('2026-12-22'); tb.SetRevision('v1'); b.SetTitleBlock(tb)
 pcbnew.ZONE_FILLER(b).Fill(b.Zones())
 b.BuildConnectivity(); print('unconnected', b.GetConnectivity().GetUnconnectedCount(False))
 pcbnew.SaveBoard(dst, b)
