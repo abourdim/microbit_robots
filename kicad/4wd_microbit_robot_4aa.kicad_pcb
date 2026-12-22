@@ -5048,13 +5048,13 @@
 		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "fuse handsolder")
 		(property "Reference" "F1"
-			(at 0 -1.83 90)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(uuid "9383280a-d5df-4b04-991e-3a91f8af6fcc")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.136)
 				)
 			)
 		)
@@ -65712,6 +65712,30 @@
 		(layer "B.Mask")
 		(uuid "f416fc02-ad29-4c10-af97-3a060c8152a8")
 	)
+	(gr_poly
+		(pts
+			(xy 99.95 136.63) (xy 103.55 136.63) (xy 103.55 143.5) (xy 107.85 143.5) (xy 107.85 152.07) (xy 99.95 152.07)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "a3eed65b-baf0-4657-a9e3-077000736737")
+	)
+	(gr_poly
+		(pts
+			(xy 122.83 139.35) (xy 136.95 139.35) (xy 136.95 137.54) (xy 141.97 137.54) (xy 141.97 152.07) (xy 122.83 152.07)
+		)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2418494b-fb86-4c6c-97c8-d07d34475f63")
+	)
 	(gr_rect
 		(start 92.105 99.955)
 		(end 101.5022 112.045)
@@ -65746,8 +65770,8 @@
 		(uuid "f3d3d850-d8c8-4ae7-a57d-ca653650f343")
 	)
 	(gr_rect
-		(start 96.2487 137.739999)
-		(end 98.936725 142.19)
+		(start 96.17 137.66)
+		(end 99.7 142.26)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -65768,15 +65792,15 @@
 		(uuid "65c7e3fc-12b0-4820-b2c7-8f2a46ed6693")
 	)
 	(gr_rect
-		(start 99.336725 136.704999)
-		(end 105.399999 152)
+		(start 103.8 127.29)
+		(end 122.54 143.26)
 		(stroke
 			(width 0.15)
 			(type default)
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "c583a0a5-b0fc-44a9-a2b5-56f9409fdd76")
+		(uuid "5c40c9a4-d52b-4e55-a3c9-0feea6aba810")
 	)
 	(gr_rect
 		(start 105.755265 36.65104)
@@ -65790,17 +65814,6 @@
 		(uuid "e277b0b0-50fb-4df3-aad4-3c6345942e52")
 	)
 	(gr_rect
-		(start 105.8 127.365)
-		(end 122.466547 143.19)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "5c40c9a4-d52b-4e55-a3c9-0feea6aba810")
-	)
-	(gr_rect
 		(start 108.325 143.589999)
 		(end 122.061905 151.045)
 		(stroke
@@ -65812,8 +65825,8 @@
 		(uuid "f809b1da-e75a-4599-b5b8-c387df3868d2")
 	)
 	(gr_rect
-		(start 122.866547 121.205)
-		(end 137.461905 137.0964)
+		(start 122.79 121.13)
+		(end 136.7 139.1)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -65821,17 +65834,6 @@
 		(fill no)
 		(layer "F.SilkS")
 		(uuid "97dd5aee-fbff-4fda-b4f4-b04c97a6e955")
-	)
-	(gr_rect
-		(start 122.905 137.6107)
-		(end 141.8975 152)
-		(stroke
-			(width 0.15)
-			(type default)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "b0d1bbda-37a2-48ee-9493-b90745aaa71a")
 	)
 	(gr_rect
 		(start 125.838095 37.405)
@@ -68372,17 +68374,6 @@
 		(layer "Edge.Cuts")
 		(uuid "8e572a8a-802a-4a8b-a4ce-70873acf4c05")
 	)
-	(gr_text "REV + ON/OFF"
-		(at 121.32023 147.3175 90)
-		(layer "F.SilkS")
-		(uuid "dd212996-aa3a-44e5-a926-eaafcd8eda82")
-		(effects
-			(font
-				(size 0.5 0.5)
-				(thickness 0.085)
-			)
-		)
-	)
 	(gr_text "GND"
 		(at 142.82 36.5365 0)
 		(layer "F.SilkS")
@@ -68701,17 +68692,6 @@
 			)
 		)
 	)
-	(gr_text "USER2"
-		(at 156.376 48.1285 0)
-		(layer "F.SilkS")
-		(uuid "a4dd0c35-7096-4e4d-9083-2a73fdf74b24")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
 	(gr_text "A"
 		(at 164.347143 118.63 0)
 		(layer "F.SilkS")
@@ -68757,9 +68737,20 @@
 		)
 	)
 	(gr_text "USER1"
-		(at 170.17 75.526501 0)
+		(at 170.2 71.07 0)
 		(layer "F.SilkS")
 		(uuid "707296bf-c345-40c3-9b1e-58a64ede5879")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "USER2"
+		(at 170.2 83.2 0)
+		(layer "F.SilkS")
+		(uuid "a4dd0c35-7096-4e4d-9083-2a73fdf74b24")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -69039,6 +69030,17 @@
 			(font
 				(size 0.6 0.6)
 				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "REV + ON/OFF"
+		(at 115.2 151.68 0)
+		(layer "F.SilkS")
+		(uuid "dd212996-aa3a-44e5-a926-eaafcd8eda82")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1105)
 			)
 		)
 	)
@@ -69370,7 +69372,7 @@
 		)
 	)
 	(gr_text "I2C MUX"
-		(at 129.159761 52.008349 0)
+		(at 129.6 53.085549 0)
 		(layer "F.SilkS")
 		(uuid "0c65ddce-82c5-40e1-8f1e-593f4c84bd28")
 		(effects
