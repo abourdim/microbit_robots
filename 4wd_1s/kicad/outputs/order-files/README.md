@@ -1,6 +1,8 @@
 # Order files: 4WD 1S board
 
-Made from commit 7acfd67 (22 December 2026). Nothing has been ordered.
+Made from commit 6a9e630 of `microbit_robots` (22 December 2026). Nothing has been ordered.
+
+The QR codes on both sides open https://abourdim.github.io/microbit_robots/4wd_1s/. Order files made earlier have old QR codes: do not use them.
 
 ## Before ordering: measure one 18650 holder
 
@@ -33,7 +35,7 @@ If it doesn't match, the board can be changed before ordering, or powered from J
 
 The smallest track is 0.25 mm. These limits were compared with JLCPCB's published 2-layer limits.
 
-Small printed text: many part numbers are 0.5 to 0.8 mm high, below JLCPCB's 1.0 mm minimum, so some may print faint. This doesn't affect how the board works. The assembly guide in the repository (`docs/assembly`) shows where each part goes.
+Small printed text: many part numbers are 0.5 to 0.8 mm high, below JLCPCB's 1.0 mm minimum, so some may print faint. This doesn't affect how the board works. The assembly guide (`4wd_1s/docs/assembly`) shows where each part goes.
 
 ## Files
 
