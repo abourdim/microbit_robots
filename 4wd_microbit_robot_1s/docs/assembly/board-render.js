@@ -85,7 +85,7 @@ function bodySvg(p, mode) {
         return `<rect x="${x0}" y="${y0}" width="${x1 - x0}" height="${y1 - y0}" fill="#1b1b1d"/>` + g.map(d => `<rect x="${d.x - .45}" y="${d.y - .45}" width=".9" height=".9" fill="#3a3a3e"/>` + circ(d.x, d.y, .3, '#050505')).join('') }).join(''); break }
     case 'microbit': { /* rings towards the front of the robot (up), display read from the front */
       s = `<rect x="${x - 25.8}" y="${y - 21}" width="51.6" height="42" rx="3.5" fill="#17181c" stroke="#33363d" stroke-width=".4"/><path d="M${x - 25.6} ${y - 20.6}h51.2v5.6h-51.2z" fill="#d9b45a"/>` +
-        p.pads.map(d => circ(d.x, d.y, 4, '#d9b45a') + circ(d.x, d.y, 2.6, '#cdd1d6', 'stroke="#8c9198" stroke-width=".3"') + `<path d="M${d.x - 1.4} ${d.y}h2.8M${d.x} ${d.y - 1.4}v2.8" stroke="#6b7078" stroke-width=".7"/>`).join('') +
+        p.pads.filter(d => d.w > 3).map(d => circ(d.x, d.y, 4, '#d9b45a') + circ(d.x, d.y, 2.6, '#cdd1d6', 'stroke="#8c9198" stroke-width=".3"') + `<path d="M${d.x - 1.4} ${d.y}h2.8M${d.x} ${d.y - 1.4}v2.8" stroke="#6b7078" stroke-width=".7"/>`).join('') +
         [19, -19].map((dx, k) => circ(x + dx, y + 1, 3.6, '#c9ced5') + circ(x + dx, y + 1, 2.5, '#111', `class="mbtn" data-b="${k ? 'B' : 'A'}"`)).join('') +
         `<ellipse cx="${x}" cy="${y + 16.5}" rx="5" ry="2.6" fill="none" stroke="#d9b45a" stroke-width=".9"/>`;
       for (let v = 0; v < 5; v++) for (let u = 0; u < 5; u++)

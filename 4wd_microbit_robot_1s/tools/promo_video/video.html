@@ -64,8 +64,8 @@ window.renderFrame = t => {
   else if (k < 4) { $('cap').innerHTML = X.shots[k].map(hl).join('<br>'); const a = k ? ease(u / .3) : 1; $('cap').style.opacity = a }
   else $('cap').innerHTML = '';
   if (k === 0) { /* the micro:bit alone, then the whole robot around it */
-    view(mix([98, 97, 69, 69], FULL, ease((u - 1.1) / 1.7))); show(u % .8 < .5 ? 'heart' : 'small');
-    if (T) { const go = W[4][0] - .3; view(mix([98, 97, 69, 69], FULL, pop((v - go) / .6))); const a = v > go + .4 ? Math.sin((v - go - .4) * 11) * 30 : 0; arms(90 + a, 90 - a) }
+    view(mix([98, 79.3, 69, 69], FULL, ease((u - 1.1) / 1.7))); show(u % .8 < .5 ? 'heart' : 'small');
+    if (T) { const go = W[4][0] - .3; view(mix([98, 79.3, 69, 69], FULL, pop((v - go) / .6))); const a = v > go + .4 ? Math.sin((v - go - .4) * 11) * 30 : 0; arms(90 + a, 90 - a) }
     leds(i => (T ? v > W[4][0] + (i / 10 | 0) * .12 : u > 2.7 + (i / 10 | 0) * .18) ? ['#ff3b30', '#21d366', '#3f7cff', '#ffd400'][i / 10 | 0] : null);
   } else if (k === 1) { /* lights and eyes */
     view(mix(FULL, [46, 0, 173, 173], ease(u / 4))); leds(i => `hsl(${(i * 9 + t * 170) % 360} 95% 55%)`); show('happy');
