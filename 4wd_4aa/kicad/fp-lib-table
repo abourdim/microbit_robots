@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "4wd_camera_robot")(type "KiCad")(uri "${KIPRJMOD}/kicad_parts/footprints/4wd_camera_robot.pretty")(options "")(descr "Copies from earlier boards + hand-solder variants"))
+)
