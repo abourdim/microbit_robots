@@ -14,4 +14,6 @@
 
 Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
 
+Parts are grouped by function; each group has a silkscreen outline and a name. The bottom NeoPixels and their capacitors have not moved. Steps, in `kicad/scripts/2wd/groups`: `run_groups.sh` (annotation check, update from the schematic, place, route), `run_gnd.sh` (ground connections, run twice), `tidy.py` (labels, leftover tracks).
+
 ![top and bottom](2wd_2s_top_bottom.png)
