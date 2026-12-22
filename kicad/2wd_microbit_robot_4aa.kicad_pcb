@@ -1559,13 +1559,13 @@
 		(descr "Through hole angled socket strip, 1x04, 2.54mm pitch, 8.51mm socket length, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole angled socket strip THT 1x04 2.54mm single row")
 		(property "Reference" "J9"
-			(at -11.2215 3.85 0)
+			(at -11.51 8.34 0)
 			(layer "F.SilkS")
 			(uuid "98d7d39f-7e2c-4b38-9064-c0a3b3e7a988")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -5782,39 +5782,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "d310167d-9249-4333-974a-32ea103b84da")
-		)
-		(fp_text user "NO"
-			(at 0 1.9 180)
-			(layer "F.SilkS")
-			(uuid "349cd3cc-8dd5-48db-8d6d-349bfcbe55d4")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "NC"
-			(at -2.5 1.6 180)
-			(layer "F.SilkS")
-			(uuid "3a8b4e41-41ba-4df3-9218-8afd724ea39d")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "COM"
-			(at 2.6 1.8 180)
-			(layer "F.SilkS")
-			(uuid "6fed8c10-d8f7-4200-98b9-93a26d3c3685")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 5.2 180)
@@ -13135,13 +13102,13 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J17"
-			(at -2.4415 1.275 90)
+			(at -0.05 -2.29 0)
 			(layer "F.SilkS")
 			(uuid "dd11be81-0335-4f7d-93ca-65c757e88196")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -14506,13 +14473,13 @@
 		(descr "Through hole straight pin header, 1x10, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x10 2.54mm single row")
 		(property "Reference" "J4"
-			(at -0.000001 -2.519286 90)
+			(at 2.835 0.04 0)
 			(layer "F.SilkS")
 			(uuid "d3b14590-6e36-4443-9b64-ce7699dfddf3")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -23337,13 +23304,13 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J15"
-			(at -2.4415 1.274999 90)
+			(at -0.02 -2.28 0)
 			(layer "F.SilkS")
 			(uuid "06081d46-1ac5-4d86-83e8-c27741fd3a33")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -23987,39 +23954,6 @@
 			(layer "F.Fab")
 			(uuid "9736d6fc-75d1-4fb0-917b-c2d2b9681b7a")
 		)
-		(fp_text user "NO"
-			(at 0 1.9 180)
-			(layer "F.SilkS")
-			(uuid "523a889b-8d89-4f9d-9f04-fb3300d71d53")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "COM"
-			(at 2.700001 1.8 180)
-			(layer "F.SilkS")
-			(uuid "d6f92249-bb18-42f6-b07f-8e5d05889bca")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "NC"
-			(at -2.5 1.9 180)
-			(layer "F.SilkS")
-			(uuid "d89d31a7-edfc-4590-8b94-c8f9819d4326")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
 		(fp_text user "lever (free)"
 			(at -1 10.6 208)
 			(layer "F.Fab")
@@ -24575,39 +24509,6 @@
 			(fill no)
 			(layer "F.Fab")
 			(uuid "a8bdcf6c-1c51-4532-8b36-5d232df53604")
-		)
-		(fp_text user "NC"
-			(at -2.5 1.9 0)
-			(layer "F.SilkS")
-			(uuid "0673a71d-8832-446c-8ea2-44accdd42cde")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "COM"
-			(at 2.7 1.8 0)
-			(layer "F.SilkS")
-			(uuid "5976abf3-91b9-4484-8b76-d853918841d7")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "NO"
-			(at 0 1.9 0)
-			(layer "F.SilkS")
-			(uuid "5eb60098-7908-4c86-9744-65723fc8f088")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 5.2 0)
@@ -31587,13 +31488,13 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J21"
-			(at 2.4415 2.54 90)
+			(at 0 -2.49 0)
 			(layer "F.SilkS")
 			(uuid "a9378373-82f9-4887-94b2-31c0c5ec20fc")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -36500,54 +36401,6 @@
 			(layer "F.Fab")
 			(uuid "253b8e97-25a3-4ae2-b222-8f2a6f54f426")
 		)
-		(fp_text user "-"
-			(at -2.2 5.08 0)
-			(layer "B.SilkS")
-			(uuid "4b55ee70-5606-44a7-b829-5978b0506b21")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "+"
-			(at -2.2 2.54 0)
-			(layer "B.SilkS")
-			(uuid "50163b8a-dc39-4abc-8395-4086e1eb2419")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "S"
-			(at -2.2 0 0)
-			(layer "B.SilkS")
-			(uuid "77ba933d-e57b-4510-b9c8-7dfd8b93078a")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "J19 M2"
-			(at 0 -1.83 0)
-			(layer "B.SilkS")
-			(uuid "803080cf-842f-4ef4-9985-f5e97f042f5a")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(fp_text user "${REFERENCE}"
 			(at 0 2.54 90)
 			(layer "F.Fab")
@@ -36882,7 +36735,7 @@
 			(uuid "13cafe0c-9170-4891-8880-cfd207c5c7e0")
 		)
 		(fp_text user "SG90"
-			(at 0 -7.7 270)
+			(at 0 7.59 270)
 			(layer "F.SilkS")
 			(uuid "c8fb0d18-5f92-487f-be80-3a4205ad269d")
 			(effects
@@ -36893,7 +36746,7 @@
 			)
 		)
 		(fp_text user "SG90 SERVO"
-			(at 0 -7.7 270)
+			(at 0 7.59 270)
 			(layer "B.SilkS")
 			(uuid "0f41ffff-09a1-4752-b86d-36c98a75efc0")
 			(effects
@@ -41021,13 +40874,13 @@
 		(descr "Through hole angled socket strip, 1x04, 2.54mm pitch, 8.51mm socket length, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole angled socket strip THT 1x04 2.54mm single row")
 		(property "Reference" "J10"
-			(at -11.2215 3.85 0)
+			(at -11.51 8.34 0)
 			(layer "F.SilkS")
 			(uuid "7ca4081f-5c2e-44aa-91d1-af2c1b43a4e0")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -41993,54 +41846,6 @@
 			(layer "F.Fab")
 			(uuid "e99fec00-bb34-4e90-bf78-6fb0da378ce8")
 		)
-		(fp_text user "-"
-			(at -2.2 5.08 0)
-			(layer "B.SilkS")
-			(uuid "447a50de-eb33-4620-814d-6c81bff60d12")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "S"
-			(at -2.2 -0.07 0)
-			(layer "B.SilkS")
-			(uuid "8cff8319-b441-4ce0-a2f2-eb68b6fb5362")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "+"
-			(at -2.2 2.54 0)
-			(layer "B.SilkS")
-			(uuid "96dc6fe2-26b4-41c6-97f8-b92769daf163")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "J20 M1"
-			(at 0.25 6.58 0)
-			(layer "B.SilkS")
-			(uuid "dccbb865-b454-401a-8b8f-4033811d215f")
-			(effects
-				(font
-					(size 1 0.9)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(fp_text user "${REFERENCE}"
 			(at 0 2.54 90)
 			(layer "F.Fab")
@@ -42678,7 +42483,7 @@
 			(uuid "0c2ff0fa-d127-47c8-9f28-2c21b3d8c345")
 		)
 		(fp_text user "SG90"
-			(at 0 -7.7 270)
+			(at 0 -7.62 270)
 			(layer "F.SilkS")
 			(uuid "2367c2e0-d20d-4948-b9c6-d6c40ab1c866")
 			(effects
@@ -42689,7 +42494,7 @@
 			)
 		)
 		(fp_text user "SG90 SERVO"
-			(at 0 -7.7 270)
+			(at 0 -7.62 270)
 			(layer "B.SilkS")
 			(uuid "81e5d9b4-a43c-4e31-8b83-69113f4b06eb")
 			(effects
@@ -43330,39 +43135,6 @@
 			(layer "F.Fab")
 			(uuid "9c298c62-f17d-4318-9d7c-e639fdf89564")
 		)
-		(fp_text user "COM"
-			(at 2.7 1.8 0)
-			(layer "F.SilkS")
-			(uuid "1c178c30-9e6a-459b-9025-354262da4dc7")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "NO"
-			(at 0 1.9 0)
-			(layer "F.SilkS")
-			(uuid "1e44a73c-7279-4826-9bed-9056f95250c3")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
-		(fp_text user "NC"
-			(at -2.5 1.9 0)
-			(layer "F.SilkS")
-			(uuid "be789c0c-6548-48c3-ab14-0875ddcca7ad")
-			(effects
-				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
-				)
-			)
-		)
 		(fp_text user "${REFERENCE}"
 			(at 0 5.2 0)
 			(layer "F.Fab")
@@ -43439,13 +43211,13 @@
 		(descr "Through hole straight pin header, 1x02, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x02 2.54mm single row")
 		(property "Reference" "J16"
-			(at -2.4415 1.275 90)
+			(at -0.01 -1.92 0)
 			(layer "F.SilkS")
 			(uuid "877943ba-bf9d-4258-a78b-74b94855de72")
 			(effects
 				(font
-					(size 0.6 0.6)
-					(thickness 0.1)
+					(size 0.65 0.65)
+					(thickness 0.1105)
 				)
 			)
 		)
@@ -55582,126 +55354,102 @@
 		(layer "Edge.Cuts")
 		(uuid "fa09763d-086c-4761-a04d-29fa9b099588")
 	)
-	(gr_text "A"
-		(at 164.347143 104.63 0)
+	(gr_text "NO"
+		(at 90.21 14.2 0)
 		(layer "F.SilkS")
-		(uuid "0352dd31-76e4-4fb5-a86d-97b5d2fa238e")
+		(uuid "00dfe0a2-aed4-4b5f-b127-a3b1ddf2fd9f")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "-"
-		(at 159 129.45 0)
+	(gr_text "GND"
+		(at 142.82 37.873048 90)
 		(layer "F.SilkS")
-		(uuid "04f00fe4-e167-4146-a0dd-8b23a15861df")
+		(uuid "010d0bfc-d5ef-4e36-9f7d-c53d4a52fa3d")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.105)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "-"
-		(at 178.288571 76.17 0)
+	(gr_text "B"
+		(at 160.486 107.17 0)
 		(layer "F.SilkS")
-		(uuid "06469fdc-91d0-41a4-95ae-45521571b329")
+		(uuid "047ea993-891b-43ae-9ae8-83faf218fb0a")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "AD0"
-		(at 171.3 101.74 0)
-		(layer "F.SilkS")
-		(uuid "0b77d74e-0528-406e-a9da-bc15186dbbef")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "-"
-		(at 174.118571 76.15 0)
-		(layer "F.SilkS")
-		(uuid "0ba02095-3c30-44e1-a228-2bb7043bd6b5")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "SDA"
-		(at 171.3 94.12 0)
-		(layer "F.SilkS")
-		(uuid "0d783b88-a0e0-4001-b12f-2985b26cb81e")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "A"
-		(at 103.257143 105.12 0)
-		(layer "F.SilkS")
-		(uuid "1063619c-717e-4a9f-bb75-e12d78cd64c1")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
 	(gr_text "S"
-		(at 86.844285 70.83 0)
+		(at 178.524952 71.07 0)
 		(layer "F.SilkS")
-		(uuid "11f21b96-3086-4dda-a11c-23e4f7305928")
+		(uuid "04e1e8b2-f27c-4a1d-8cfb-04b5b935c603")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "CH15"
-		(at 88.77 78.0365 0)
+	(gr_text "XCL"
+		(at 172.37001 99.2 90)
 		(layer "F.SilkS")
-		(uuid "12b784bc-e146-444d-9fc1-42852a58c077")
+		(uuid "07b66696-1bba-45e9-a5fd-9a1a8be2507e")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "MOT RL"
-		(at 102.6 102.4 0)
+	(gr_text "COM"
+		(at 171.96 14.07 0)
 		(layer "F.SilkS")
-		(uuid "1615fa98-9ce9-4b13-9e90-18a3fc2ffa37")
+		(uuid "1040b333-ef4a-433e-afa2-437f30d62610")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "-"
-		(at 82.238571 76 0)
+	(gr_text "+"
+		(at 81.740762 73.46 0)
 		(layer "F.SilkS")
-		(uuid "16207d64-63a4-46d6-b749-824c2cbe78dc")
+		(uuid "12337f42-16d5-42ba-ba4b-10fd4a06c90b")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "SCL"
+		(at 116.95 29.181238 90)
+		(layer "F.SilkS")
+		(uuid "127936a7-ed10-461c-b35c-8a7f56609879")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "SCL"
+		(at 119.5 37.758762 90)
+		(layer "F.SilkS")
+		(uuid "165a6124-3c98-4196-84fe-4b5408e3fbd7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -55716,14 +55464,14 @@
 			)
 		)
 	)
-	(gr_text "GND"
-		(at 114.42 37.014285 90)
+	(gr_text "OLED L"
+		(at 119.2 23.3 0)
 		(layer "F.SilkS")
-		(uuid "18a6fd5a-35c5-4fa7-957d-75c7dbb76bf3")
+		(uuid "1b334e9f-cbb8-4cac-88c2-c05c5a9d4c18")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.17)
 			)
 		)
 	)
@@ -55738,14 +55486,14 @@
 			)
 		)
 	)
-	(gr_text "GPIO1"
-		(at 128.5995 37.382857 90)
+	(gr_text "B"
+		(at 99.396 107.66 0)
 		(layer "F.SilkS")
-		(uuid "1f4ea88f-5869-4ec4-8129-604d57ab3517")
+		(uuid "1fedd629-2ea5-4fc1-99e4-85ed20248c04")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -55760,82 +55508,58 @@
 			)
 		)
 	)
-	(gr_text "+"
-		(at 174.118571 73.61 0)
+	(gr_text "NC"
+		(at 176.96 14.07 0)
 		(layer "F.SilkS")
-		(uuid "22a632ef-7c0c-4f1c-a930-d3d6a6a5c7e7")
+		(uuid "268b62af-ff7f-47b5-adc2-c698afd662ee")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "GND"
-		(at 136.2195 36.954285 90)
-		(layer "F.SilkS")
-		(uuid "25070820-3d7e-49c4-a7ee-f5d30710cb39")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
 	(gr_text "SDA"
-		(at 150.44 36.686499 0)
+		(at 122.04 37.77781 90)
 		(layer "F.SilkS")
-		(uuid "2b19006f-8d63-433e-a9e1-a8f0f1f20334")
+		(uuid "2761c4f2-1e33-426e-8311-65382b2f508e")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "XCL"
-		(at 171.3 99.2 0)
+	(gr_text "INT"
+		(at 172.37001 104.28 90)
 		(layer "F.SilkS")
-		(uuid "2deb8905-3c20-4725-bd93-85afbc59281d")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "15"
-		(at 91.6 73.14 0)
-		(layer "F.SilkS")
-		(uuid "381a3803-3bc3-43c6-8f4a-802207c721b5")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "B"
-		(at 164.84 107.17 0)
-		(layer "F.SilkS")
-		(uuid "38b93e60-ae10-4aeb-9228-c164c452bf82")
+		(uuid "2823acc4-760a-4f4a-8567-4b8c3198cff1")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "OLED R"
-		(at 152.5665 34.91 90)
+	(gr_text "GND"
+		(at 122.03 29.066952 90)
 		(layer "F.SilkS")
-		(uuid "39710579-c8b7-4aa5-9b58-0ae9161978ad")
+		(uuid "2ba0fc1f-de0e-4184-8ff6-cbb45cbfb7e3")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 147.87 28.681238 90)
+		(layer "F.SilkS")
+		(uuid "2d3ee97a-b372-4b36-abee-08ba6d5a9692")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -55850,6 +55574,50 @@
 			)
 		)
 	)
+	(gr_text "SCL"
+		(at 172.37001 91.58 90)
+		(layer "F.SilkS")
+		(uuid "3d938eb7-dc52-494b-acc7-9d7e015d1098")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "SDA"
+		(at 150.44 37.77781 90)
+		(layer "F.SilkS")
+		(uuid "401062b5-37c2-4a58-a377-12dffa4b0656")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "NC"
+		(at 88.68 143.66 0)
+		(layer "F.SilkS")
+		(uuid "440d6e07-7531-4040-984d-0b86a13f5ee1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 103.46 130.56332 0)
+		(layer "F.SilkS")
+		(uuid "44d7ff8d-7b01-4814-8b1c-c6525982bb7d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
 	(gr_text "5V BUCK"
 		(at 120.699999 125.159999 90)
 		(layer "F.SilkS")
@@ -55861,61 +55629,59 @@
 			)
 		)
 	)
-	(gr_text "VL53L0X"
-		(at 132.4095 38.5765 0)
+	(gr_text "SDA"
+		(at 172.37001 94.12 90)
 		(layer "F.SilkS")
-		(uuid "4883e05f-44c6-4717-9680-688cd7a9ccd7")
+		(uuid "45cca032-aa10-4162-9ad2-c43ed5119877")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 189.176857 115.08 0)
+		(layer "F.SilkS")
+		(uuid "45fecb92-65c6-40a0-81c8-be295c0d6152")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
 	(gr_text "SCL"
-		(at 133.679499 36.868571 90)
+		(at 147.9 37.758762 90)
 		(layer "F.SilkS")
-		(uuid "4cdd54ec-e005-4ce5-8e42-a98ce446bfc1")
+		(uuid "4fe07050-c266-4295-a653-81f0ad290f70")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "13"
-		(at 91.6 68.06 0)
+	(gr_text "B"
+		(at 189.234 117.62 0)
 		(layer "F.SilkS")
-		(uuid "4d9d256f-997a-40c8-9330-4fa116e517f2")
+		(uuid "5447d04c-963c-420f-a5e6-cef0cc332af6")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "S"
-		(at 85.725714 70.92 0)
-		(layer "F.SilkS")
-		(uuid "4e20e878-c566-418a-a2b8-6c35c1d89ef3")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "11"
-		(at 91.6 62.98 0)
+	(gr_text "SDA"
+		(at 131.1325 31.76219 90)
 		(layer "F.SilkS")
-		(uuid "5490fcb4-e4a6-4315-b085-381c169ec376")
+		(uuid "548981b2-48f8-4461-a5dd-f80ba2105f38")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
-			(justify right)
 		)
 	)
 	(gr_text "MOTOR ON/OFF"
@@ -55929,14 +55695,113 @@
 			)
 		)
 	)
-	(gr_text "MOT RR"
-		(at 165.9 102.8035 0)
+	(gr_text "BUMP RR"
+		(at 173.76 149.2 0)
 		(layer "F.SilkS")
-		(uuid "5decbd79-31b3-423b-9bb8-8f6ab49e3688")
+		(uuid "59c84acc-b802-4094-a812-1aafe32a043f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "S"
+		(at 182.694952 71.09 0)
+		(layer "F.SilkS")
+		(uuid "59debb33-96cd-4bc7-acec-b7d15d3cb25e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 81.740762 76 0)
+		(layer "F.SilkS")
+		(uuid "5ae1fb34-2f7d-457b-877f-dabcf9a99b12")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "SCL"
+		(at 145.33 28.681238 90)
+		(layer "F.SilkS")
+		(uuid "5bf08098-297f-44b5-ab26-38438c35d896")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "B"
+		(at 74.136 117.63 0)
+		(layer "F.SilkS")
+		(uuid "5e7b6791-2684-4549-a117-590b1bd89ffa")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "SERVO\n15"
+		(at 88.8 78.35 0)
+		(layer "F.SilkS")
+		(uuid "5f867c8b-916a-4d79-91db-4a9365bffaf1")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "SERVO\n13"
+		(at 180.3 78.35 0)
+		(layer "F.SilkS")
+		(uuid "656e29d8-6235-42c6-84c0-fa4f120d3fe6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 159 133.88168 0)
+		(layer "F.SilkS")
+		(uuid "65801c27-ce5a-4e20-a21c-af6316a581b8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 99.453143 105.12 0)
+		(layer "F.SilkS")
+		(uuid "65b9a2c2-d519-414b-80cf-1147e7737307")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "GPIO1"
+		(at 128.5925 31.095524 90)
+		(layer "F.SilkS")
+		(uuid "678aa15b-2c2d-4842-8ace-466d446b3bc1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -55948,6 +55813,17 @@
 			(font
 				(size 0.65 0.65)
 				(thickness 0.1105)
+			)
+		)
+	)
+	(gr_text "AD0"
+		(at 172.37001 101.74 90)
+		(layer "F.SilkS")
+		(uuid "6c985b8c-3646-4255-9535-57693b968556")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -55973,48 +55849,47 @@
 			)
 		)
 	)
-	(gr_text "CH14"
-		(at 84.25 78.1265 0)
+	(gr_text "BUMP RL"
+		(at 91.18 149.2 0)
 		(layer "F.SilkS")
-		(uuid "714a9125-281b-4f12-bf64-0b4af351d97a")
+		(uuid "72be5390-6f72-4f46-99b6-dc4a0ac8dde9")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.17)
 			)
 		)
 	)
-	(gr_text "+"
-		(at 178.288571 73.63 0)
+	(gr_text "GND"
+		(at 150.41 28.566952 90)
 		(layer "F.SilkS")
-		(uuid "71e6cd8b-3ef6-4fc1-9b83-71d3df028c68")
+		(uuid "772a73f1-2c60-4dd9-b038-6f440f91357f")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
-	(gr_text "SCL"
-		(at 171.3 91.58 0)
+	(gr_text "NO"
+		(at 91.18 143.66 0)
 		(layer "F.SilkS")
-		(uuid "74395f3e-166a-4a11-af0a-76cf8566c627")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "CH13"
-		(at 180.3 78.2965 0)
-		(layer "F.SilkS")
-		(uuid "7451244c-5edd-4187-bcaf-4a33df8127b3")
+		(uuid "791feb55-204d-41ee-8982-c8886197141e")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "XDA"
+		(at 172.37001 96.66 90)
+		(layer "F.SilkS")
+		(uuid "7966a06d-8b1f-4ea4-9882-6a015659312b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -56029,48 +55904,80 @@
 			)
 		)
 	)
-	(gr_text "8"
-		(at 91.6 55.36 0)
+	(gr_text "14"
+		(at 91.24499 70.6 90)
 		(layer "F.SilkS")
-		(uuid "7cbb3ea1-13fa-4f51-8e2e-0b4a0fd3ac85")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "SDA"
-		(at 131.1395 36.882857 90)
-		(layer "F.SilkS")
-		(uuid "7e461d7b-ea3c-4a26-b3c3-1623a1b708f2")
+		(uuid "7f8a6a0d-df0b-459d-b635-6b7c09487c39")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "SCL"
-		(at 119.5 36.928571 90)
+	(gr_text "9"
+		(at 91.24499 57.9 90)
 		(layer "F.SilkS")
-		(uuid "857a9d7a-06c8-4397-b022-36d8905a1882")
+		(uuid "80595eeb-33be-4b68-ad2f-3b63467c11ba")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "S"
+		(at 81.855048 70.92 0)
+		(layer "F.SilkS")
+		(uuid "82e71482-bf7b-4ce7-b67b-23a26a333dee")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 145.36 37.758762 90)
+		(layer "F.SilkS")
+		(uuid "855affd3-511d-4afb-b677-957118c8f3c5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "XSHUT"
+		(at 126.0525 30.981238 90)
+		(layer "F.SilkS")
+		(uuid "858b878e-e331-403f-89fe-e0b753fbc840")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
 	(gr_text "+"
-		(at 86.261428 73.46 0)
+		(at 91.310572 75.68 0)
 		(layer "F.SilkS")
-		(uuid "88c7b8a6-14f1-46f1-8329-819d70c1f338")
+		(uuid "87f2c40a-e139-4a2c-9912-b4c514845443")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "SERVO\n14"
+		(at 84.2 78.35 0)
+		(layer "F.SilkS")
+		(uuid "8b3a4273-ec0e-4b51-b597-e04276da7268")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -56085,72 +55992,135 @@
 			)
 		)
 	)
-	(gr_text "GND"
-		(at 142.82 36.5365 0)
+	(gr_text "MOT RL"
+		(at 72.37865 116.36 90)
 		(layer "F.SilkS")
-		(uuid "92e53ce8-7892-4bbd-a716-6797e44dc841")
+		(uuid "8cdd8ad9-0b6c-4797-a237-52ee7fe66a37")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 106 130.56332 0)
+		(layer "F.SilkS")
+		(uuid "8d96050f-8878-4cc6-95fa-852da93d5a75")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "BUMP FL"
+		(at 90.21 8.5 0)
+		(layer "F.SilkS")
+		(uuid "8dd26891-34b2-4eb2-96b5-46142349035b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 182.809238 76.17 0)
+		(layer "F.SilkS")
+		(uuid "9149abf6-922a-4a5c-9f97-24d5b6b13011")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "COM"
+		(at 176.26 143.65 0)
+		(layer "F.SilkS")
+		(uuid "9332392d-c14e-4d80-85a2-ec33f9401aa3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 74.193143 115.09 0)
+		(layer "F.SilkS")
+		(uuid "9352da43-75f5-4ade-a2d0-7371c192b19f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "TOF VL53L0X"
+		(at 132.4025 27.719126 0)
+		(layer "F.SilkS")
+		(uuid "95ea5aa3-02b8-4bc4-8259-3382d1fb7ef9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "COM"
+		(at 87.71 14.2 0)
+		(layer "F.SilkS")
+		(uuid "9e92f01c-bc48-4de1-b07b-0fe33eb25da1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
 	(gr_text "12"
-		(at 91.6 65.52 0)
+		(at 91.24499 65.52 90)
 		(layer "F.SilkS")
-		(uuid "93339ee3-bfd6-4a10-8f86-2721d7b18caf")
+		(uuid "9f87b364-f4b5-4ba6-9293-c3be957b5097")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "+"
-		(at 91.6 75.68 0)
-		(layer "F.SilkS")
-		(uuid "9510a77b-5534-4e69-9204-805fc10058af")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "14"
-		(at 91.6 70.6 0)
-		(layer "F.SilkS")
-		(uuid "954a776a-15b1-492d-a417-294fd8c71cbe")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "3V3"
-		(at 145.36 36.5365 0)
-		(layer "F.SilkS")
-		(uuid "98b91726-3e0e-478d-892e-b4b3b1b02a7c")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "IMU"
-		(at 169.803333 81.56445 0)
+	(gr_text "11"
+		(at 91.24499 62.98 90)
+		(layer "F.SilkS")
+		(uuid "9fb3b51b-bce1-4e5d-8c4a-8bec5f3dcbc3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "IMU GY-521"
+		(at 169.3 81.56445 0)
 		(layer "F.SilkS")
 		(uuid "9fd31783-ecff-4125-97b7-51384701fcbc")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "NO"
+		(at 173.76 143.65 0)
+		(layer "F.SilkS")
+		(uuid "a0145ab2-d829-46aa-a7cc-2804a0226915")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -56165,29 +56135,6 @@
 			)
 		)
 	)
-	(gr_text "INT"
-		(at 171.3 104.28 0)
-		(layer "F.SilkS")
-		(uuid "a28ff013-3fff-4887-85e9-8c83ebb8664c")
-		(effects
-			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "GY-521"
-		(at 175 91.5 90)
-		(layer "F.SilkS")
-		(uuid "a48b9fad-02d2-48c3-a9f8-2f50a0dd6e2b")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.14)
-			)
-		)
-	)
 	(gr_text "USER2"
 		(at 170.2 69.2 0)
 		(layer "F.SilkS")
@@ -56199,14 +56146,14 @@
 			)
 		)
 	)
-	(gr_text "-"
-		(at 106 130.75 0)
+	(gr_text "SDA"
+		(at 114.41 29.16219 90)
 		(layer "F.SilkS")
-		(uuid "a68cdfc7-dae6-4c57-9d5c-8ea9533fa414")
+		(uuid "a76dccd5-cb7a-473b-8edb-ed603fcdc43d")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.105)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -56221,16 +56168,26 @@
 			)
 		)
 	)
-	(gr_text "XDA"
-		(at 171.3 96.66 0)
+	(gr_text "+"
+		(at 178.639238 73.61 0)
 		(layer "F.SilkS")
-		(uuid "adbea072-7fdd-478e-a927-63e5aa870143")
+		(uuid "ab08fd22-1333-4980-a7d8-abb8c94ac8b2")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
-			(justify left)
+		)
+	)
+	(gr_text "S"
+		(at 86.34999 70.83 90)
+		(layer "F.SilkS")
+		(uuid "ad252aea-5663-414e-b71f-5c15dd8ae432")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
 		)
 	)
 	(gr_text "MOTOR RL"
@@ -56244,49 +56201,36 @@
 			)
 		)
 	)
-	(gr_text "SDA"
-		(at 122.04 37.092857 90)
+	(gr_text "13"
+		(at 91.24499 68.06 90)
 		(layer "F.SilkS")
-		(uuid "b04447cc-24a9-449c-bef3-706c6d36f5ce")
+		(uuid "b352e3fb-07c1-49e7-b7a5-ed3f02f690a6")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "10"
-		(at 91.6 60.44 0)
+	(gr_text "PWM 8-15"
+		(at 93.165 49.933572 90)
 		(layer "F.SilkS")
-		(uuid "b0957307-7181-4eaf-a329-8539d0a97837")
+		(uuid "b4617cdf-1d31-446d-b1c9-a29ea19d116c")
 		(effects
 			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 1 1)
+				(thickness 0.17)
 			)
-			(justify right)
 		)
 	)
-	(gr_text "GND"
-		(at 171.3 89.04 0)
+	(gr_text "SDA"
+		(at 142.79 28.66219 90)
 		(layer "F.SilkS")
-		(uuid "b586da9c-a5d9-4d6e-9025-51d290a32e87")
+		(uuid "b703ceef-8ae6-4a47-82a2-ce955df11522")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
-			)
-			(justify left)
-		)
-	)
-	(gr_text "SCL"
-		(at 147.9 36.5365 0)
-		(layer "F.SilkS")
-		(uuid "b68535da-6900-4c65-81e2-577573f6ab82")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -56312,14 +56256,47 @@
 			)
 		)
 	)
-	(gr_text "B"
-		(at 101.81 109.736499 0)
+	(gr_text "OLED R"
+		(at 147.6 23.3 0)
 		(layer "F.SilkS")
-		(uuid "ba6a5498-cd50-4f7a-8d2f-67ee9566d215")
+		(uuid "ba02f578-de98-42c1-9e30-60d7bbb6683d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 160.543143 104.63 0)
+		(layer "F.SilkS")
+		(uuid "bbd0b0b9-ddb3-46bb-9331-4d3d5cb20ecf")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "8"
+		(at 91.24499 55.36 90)
+		(layer "F.SilkS")
+		(uuid "bc077e24-1390-434b-99ca-f9c962a996cb")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "VIN"
+		(at 138.7525 31.93362 90)
+		(layer "F.SilkS")
+		(uuid "c454a9eb-ca10-466f-b519-deae6d6c3638")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -56334,37 +56311,25 @@
 			)
 		)
 	)
-	(gr_text "9"
-		(at 91.6 57.9 0)
+	(gr_text "VCC"
+		(at 172.37001 86.5 90)
 		(layer "F.SilkS")
-		(uuid "c9411a5d-4995-457d-aa05-64035aaab3c4")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
-		)
-	)
-	(gr_text "S"
-		(at 174.204285 71.07 0)
-		(layer "F.SilkS")
-		(uuid "ca932a90-1c62-4745-93fc-1b4aea1f9a77")
+		(uuid "d01a3220-5026-4b98-b2c7-c002cd03f18d")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
-	(gr_text "3V3"
-		(at 116.96 36.928571 90)
+	(gr_text "10"
+		(at 91.24499 60.44 90)
 		(layer "F.SilkS")
-		(uuid "d0f272ff-19b9-4a6a-8331-efb4c4c4cc81")
+		(uuid "d16f8f94-c7ee-4f0a-940f-d040ea12d01a")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -56372,17 +56337,6 @@
 		(at 105.699999 54.74 90)
 		(layer "F.SilkS")
 		(uuid "d3223406-bfe2-4857-a457-9dba4da2b389")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "CH12"
-		(at 176.13 78.2765 0)
-		(layer "F.SilkS")
-		(uuid "d33f8990-688f-494b-9405-13793cb457d3")
 		(effects
 			(font
 				(size 0.6 0.6)
@@ -56412,14 +56366,36 @@
 			)
 		)
 	)
-	(gr_text "XSHUT"
-		(at 126.0595 37.468571 90)
+	(gr_text "COM"
+		(at 93.68 143.66 0)
 		(layer "F.SilkS")
-		(uuid "db914d2e-d938-48d9-870e-7c8d042757d0")
+		(uuid "d93a2a84-e51f-4251-8372-1226463f91a2")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 91.310572 78.22 0)
+		(layer "F.SilkS")
+		(uuid "d9d99e1c-f2aa-40c2-9eea-45b6e5f9582b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "15"
+		(at 91.24499 73.14 90)
+		(layer "F.SilkS")
+		(uuid "da246d82-74e3-46fd-9c27-3edd1c4bb05c")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
@@ -56445,25 +56421,102 @@
 			)
 		)
 	)
-	(gr_text "+"
-		(at 157 129.45 0)
+	(gr_text "NC"
+		(at 92.71 14.2 0)
 		(layer "F.SilkS")
-		(uuid "de419ffd-b841-40da-96bb-c36a6f2023bc")
+		(uuid "de766e8f-effe-4d2b-88b2-1f4af3e8dc3c")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.105)
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 136.2125 31.666952 90)
+		(layer "F.SilkS")
+		(uuid "dfbe24ce-8b6e-4d80-8799-99eb90d9cbb2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "SERVO\n12"
+		(at 176.1 78.35 0)
+		(layer "F.SilkS")
+		(uuid "e01c2c4c-6424-4f9d-a3da-645f35ef8680")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 		)
 	)
 	(gr_text "+"
-		(at 103.46 130.75 0)
+		(at 182.809238 73.63 0)
 		(layer "F.SilkS")
-		(uuid "e6bb7ecd-7d7b-4d1b-b89c-1cdf70ea12ad")
+		(uuid "e13b29ac-342c-4705-8b11-b3c798ae284c")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.105)
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "BUMP FR"
+		(at 174.46 8.5 0)
+		(layer "F.SilkS")
+		(uuid "e49736ec-571f-4ae4-b3ae-ecdc9ad37654")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 178.639238 76.15 0)
+		(layer "F.SilkS")
+		(uuid "e4ddc4fe-6508-49ea-b685-c26b8b60f4be")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 86.415572 73.37 0)
+		(layer "F.SilkS")
+		(uuid "e67a5790-007b-467c-9334-9ce8cdaa47c8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 172.37001 89.04 90)
+		(layer "F.SilkS")
+		(uuid "e74ec55c-d06f-4490-ae0a-dad3562e49a5")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "+"
+		(at 157 133.88168 0)
+		(layer "F.SilkS")
+		(uuid "e96d1f6d-5a1a-423c-9c65-57247a64d976")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -56478,50 +56531,37 @@
 			)
 		)
 	)
-	(gr_text "VCC"
-		(at 171.3 86.5 0)
+	(gr_text "MOT RR"
+		(at 190.99135 116.35 90)
 		(layer "F.SilkS")
-		(uuid "f197fbca-d9df-40dc-bab0-9e538f4f7dcf")
+		(uuid "ef4ed8b6-6911-4a01-a674-ec5af55c6784")
 		(effects
 			(font
-				(size 0.7 0.7)
-				(thickness 0.12)
+				(size 1 1)
+				(thickness 0.17)
 			)
-			(justify left)
 		)
 	)
-	(gr_text "VIN"
-		(at 138.7595 36.904285 90)
+	(gr_text "SCL"
+		(at 133.6725 31.781238 90)
 		(layer "F.SilkS")
-		(uuid "f2847d57-af9e-4923-b387-7ad495fa4aef")
+		(uuid "efc77a3a-d6a1-4409-9dfa-31640169f8c6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "NO"
+		(at 174.46 14.07 0)
+		(layer "F.SilkS")
+		(uuid "f09e5d57-40d7-4954-bffd-175f9b2dad9a")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
-		)
-	)
-	(gr_text "OLED L"
-		(at 112.29 34.91 90)
-		(layer "F.SilkS")
-		(uuid "f2c7481a-d0d1-49e7-8c20-61c362c3ce6b")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "-"
-		(at 91.6 78.22 0)
-		(layer "F.SilkS")
-		(uuid "f33ac82e-b869-4211-9f76-b3179e36b50a")
-		(effects
-			(font
-				(size 0.6 0.5)
-				(thickness 0.1)
-			)
-			(justify right)
 		)
 	)
 	(gr_text "SCREW IN"
@@ -56546,14 +56586,14 @@
 			)
 		)
 	)
-	(gr_text "S"
-		(at 178.374285 71.09 0)
+	(gr_text "GND"
+		(at 114.42 37.873048 90)
 		(layer "F.SilkS")
-		(uuid "f5c495df-2409-45d1-a46b-4bc7a5d1ce95")
+		(uuid "f5407e2d-7aca-438e-be12-7ddeb5d3412c")
 		(effects
 			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 		)
 	)
@@ -56568,564 +56608,1186 @@
 			)
 		)
 	)
-	(gr_text "-"
-		(at 86.758571 75.91 0)
+	(gr_text "NC"
+		(at 171.26 143.65 0)
 		(layer "F.SilkS")
-		(uuid "f60d7b90-9c89-46ee-8c3d-04f08dc0b0b6")
+		(uuid "f7a8bb5b-020c-4362-8bc9-a7ca02e3fe4b")
 		(effects
 			(font
 				(size 0.6 0.6)
-				(thickness 0.1)
+				(thickness 0.102)
 			)
-		)
-	)
-	(gr_text "PWM"
-		(at 95.165 53.533499 0)
-		(layer "F.SilkS")
-		(uuid "fac61970-c48b-42f2-8947-0dcb6885bdaf")
-		(effects
-			(font
-				(size 0.6 0.6)
-				(thickness 0.1)
-			)
-		)
-	)
-	(gr_text "GPIO1"
-		(at 127.75 31.400715 90)
-		(layer "B.SilkS")
-		(uuid "028456ba-e1b2-47ce-9972-cc1f50c2af93")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 165.521751 47.0725 0)
-		(layer "B.SilkS")
-		(uuid "108110bc-1b81-4f2b-a32f-de7c41b6f5e7")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SDA"
-		(at 123.839999 40.449286 90)
-		(layer "B.SilkS")
-		(uuid "12a05a5b-d473-4098-91d5-6b9be6d89cb3")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SCL"
-		(at 164.92 83.822143 90)
-		(layer "B.SilkS")
-		(uuid "151a7811-450f-4b33-a143-2f7006dc06d7")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SCL"
-		(at 132.83 32.172143 90)
-		(layer "B.SilkS")
-		(uuid "1bead8b5-9647-431f-82d9-162c43fa011c")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
 		)
 	)
 	(gr_text "3V3"
-		(at 145.36 37.327857 90)
-		(layer "B.SilkS")
-		(uuid "1e52bfeb-bece-4be9-947d-8e545437f0a6")
+		(at 119.49 29.181238 90)
+		(layer "F.SilkS")
+		(uuid "fb69e374-72aa-46ac-91f2-494c5e69ed0d")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 116.96 37.758762 90)
+		(layer "F.SilkS")
+		(uuid "fb7f4c40-49df-45f7-a8f3-1a53883df984")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+		)
+	)
+	(gr_text "-"
+		(at 86.415572 75.91 0)
+		(layer "F.SilkS")
+		(uuid "fc4c2e3e-5f3b-4066-a58d-c2907eb85375")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+		)
+	)
+	(gr_text "SERVO\n12"
+		(at 176.1 78.35 0)
+		(layer "B.SilkS")
+		(uuid "023ce653-5445-492d-b665-42b35d455fbe")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "SDA"
-		(at 167.300714 94.12 180)
+	(gr_text "MOT RR"
+		(at 190.99135 116.35 90)
 		(layer "B.SilkS")
-		(uuid "24e4fe92-c585-4353-80c9-91a9992bf60b")
+		(uuid "03618be1-7d9c-4ed7-9831-ddf37bbc4d75")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NO"
+		(at 174.46 14.07 0)
+		(layer "B.SilkS")
+		(uuid "037d47d2-330e-4a97-a384-866e78d3fe8f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "-"
-		(at 168.325 94.08825 90)
+		(at 106 130.56332 0)
 		(layer "B.SilkS")
-		(uuid "334758f6-39c4-41e8-9be2-9efc5d11897d")
+		(uuid "047f2da9-223d-463f-9e57-32409ec14849")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "3V3"
-		(at 118.759999 37.327857 90)
+		(at 116.96 37.758762 90)
 		(layer "B.SilkS")
-		(uuid "3acff398-8f73-4ab3-8283-7fcba54b03c5")
+		(uuid "079ff3ea-d9d9-4b59-ac2c-03a1bc174c9e")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "XCL"
-		(at 167.322143 99.2 180)
-		(layer "B.SilkS")
-		(uuid "3efe24d0-193e-466f-9928-32f43c027981")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P13"
-		(at 95.907143 68.06 0)
-		(layer "B.SilkS")
-		(uuid "4e5aadaf-bb6b-4b11-8d84-d33375373acc")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "GND"
-		(at 167.46 83.693572 90)
-		(layer "B.SilkS")
-		(uuid "57bf735f-a68e-4b13-bda5-c376f09a3456")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "A"
-		(at 160.75175 104.63 0)
+		(at 189.176857 115.08 0)
 		(layer "B.SilkS")
-		(uuid "5a84fa0a-738a-4209-8080-f7c46efc0bd9")
+		(uuid "08b22c40-7b9c-4a5a-bb86-7e5d4e7896d6")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J22 TOF"
-		(at 131.56 37.05 0)
+	(gr_text "NC"
+		(at 176.96 14.07 0)
 		(layer "B.SilkS")
-		(uuid "5af286d8-a27e-402a-91b4-6f86815ef643")
+		(uuid "0cd7be6a-0ef2-4247-903b-3f28507704b7")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P15"
-		(at 95.907143 73.14 0)
-		(layer "B.SilkS")
-		(uuid "5bd6d5a8-0c3e-48f7-bddf-3c70d6b4f508")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J9 OLED"
-		(at 109.92 34.91 0)
-		(layer "B.SilkS")
-		(uuid "5befab1c-4dad-44c6-b6ff-7280503fb5b0")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J16 MOT"
-		(at 105.21 106.39 90)
-		(layer "B.SilkS")
-		(uuid "5e2fde46-ab18-4b8d-adb7-f07dd688f123")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P8"
-		(at 95.478571 55.36 0)
-		(layer "B.SilkS")
-		(uuid "5f54753d-d6c4-4a86-b67d-c0c2947ff5d0")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P12"
-		(at 95.907143 65.52 0)
-		(layer "B.SilkS")
-		(uuid "7edfe918-5403-48e2-8d69-91a79ba89b9a")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "GND"
-		(at 142.82 37.456429 90)
+		(at 114.42 37.873048 90)
 		(layer "B.SilkS")
-		(uuid "87418441-ce83-4826-a748-c1a32f473402")
+		(uuid "0f050c4c-be18-4ff6-a2ce-56dfb53b5925")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "GND"
-		(at 114.42 37.956429 90)
+	(gr_text "COM"
+		(at 176.26 143.65 0)
 		(layer "B.SilkS")
-		(uuid "89502f3e-a115-455d-8648-741173241afd")
+		(uuid "1048440e-1280-4a2d-9709-6a430bb32232")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "A"
-		(at 99.66175 105.12 0)
+	(gr_text "SERVO\n15"
+		(at 88.8 78.35 0)
 		(layer "B.SilkS")
-		(uuid "8cc4e82d-c605-4366-b506-81cf069a2d06")
+		(uuid "105851ea-5fcb-435f-acff-1ba87ac92cc4")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.6 0.6)
+				(thickness 0.102)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "XDA"
-		(at 167.300714 96.66 180)
+		(at 166.91219 96.66 0)
 		(layer "B.SilkS")
-		(uuid "96127834-9576-46a2-a4f5-ac50627fec48")
+		(uuid "133ead6b-7e83-4123-ad40-ac8b0a921a21")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J14 MOT"
-		(at 166.3 105.15 90)
+	(gr_text "JST IN"
+		(at 158 134.05835 0)
 		(layer "B.SilkS")
-		(uuid "963f1d8f-026c-4b0f-807c-605eaa8bc938")
+		(uuid "1562b33b-4234-462c-a236-f0b5e9e7996b")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "INT"
-		(at 167.536429 104.28 180)
-		(layer "B.SilkS")
-		(uuid "9a26fbbd-994f-4579-8fff-bbda0df4bcda")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "XSHUT"
-		(at 125.21 31.272143 90)
-		(layer "B.SilkS")
-		(uuid "a0ea55f4-cdc8-4ae7-886c-77bf8f61f23b")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 1 1)
+				(thickness 0.17)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "SDA"
-		(at 149.74 40.449286 90)
+		(at 150.44 37.77781 90)
 		(layer "B.SilkS")
-		(uuid "aaaf59e3-23c7-4e4e-8270-4995cc0a08c9")
+		(uuid "167e69b7-a3ba-48fe-8126-ece92926c5a4")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P10"
-		(at 95.907143 60.44 0)
-		(layer "B.SilkS")
-		(uuid "ad867675-f5cc-46e6-84e2-f069542459dd")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P9"
-		(at 95.478571 57.9 0)
-		(layer "B.SilkS")
-		(uuid "bb2a8391-36c6-4b8b-be7e-38eee3a70132")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P14"
-		(at 95.907143 70.6 0)
-		(layer "B.SilkS")
-		(uuid "c2260eb3-dad5-43ad-99be-bc70bc5a4b61")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "GND"
-		(at 135.37 32.043572 90)
+		(at 136.2125 31.666952 90)
 		(layer "B.SilkS")
-		(uuid "c2ba8a45-70e6-4184-8505-f29dbf12dbe3")
+		(uuid "1a3bbf0e-54b8-4cd9-9b3c-607a8bf88fc3")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J11 IMU"
-		(at 174.65 95.39 90)
+	(gr_text "14"
+		(at 95.940905 70.6 0)
 		(layer "B.SilkS")
-		(uuid "c8742359-e761-49f5-b7ae-22ae64e5c667")
+		(uuid "1c7e5de2-820a-491c-8254-f5220e3350ef")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "VIN"
-		(at 137.91 32.343572 90)
+	(gr_text "9"
+		(at 95.559952 57.9 0)
 		(layer "B.SilkS")
-		(uuid "c996edf6-6fce-4936-b8aa-942dbb9e3510")
+		(uuid "1fe7708d-cdc8-4cbf-970f-a354390dec92")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "B"
-		(at 160.75175 107.17 0)
-		(layer "B.SilkS")
-		(uuid "caea85da-e262-4241-9e1f-e77a438d3397")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "VSYS"
-		(at 96.228571 75.68 0)
-		(layer "B.SilkS")
-		(uuid "cf53532a-ef47-4f55-bec3-f80d352ca574")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J10 OLED"
-		(at 154.94 34.91 0)
-		(layer "B.SilkS")
-		(uuid "d58f9a83-1209-42a7-bf88-2b52fd1e2af9")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "VCC"
-		(at 170 83.779286 90)
+		(at 166.893143 86.5 0)
 		(layer "B.SilkS")
-		(uuid "d9906307-75c1-40d1-9755-c2a22479cbbb")
+		(uuid "20ebe88f-542f-4970-8b57-10b203456130")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SCL"
-		(at 121.299999 39.927856 90)
-		(layer "B.SilkS")
-		(uuid "dd7efa15-af49-49bf-830d-533481be367e")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P11"
-		(at 95.907143 62.98 0)
-		(layer "B.SilkS")
-		(uuid "df945ca5-061c-4c9f-bfec-9481bb283f1e")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "AD0"
-		(at 167.300714 101.74 180)
-		(layer "B.SilkS")
-		(uuid "e26d5df6-7a21-4917-bd24-085c7cd45c0d")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SDA"
-		(at 130.29 32.150714 90)
-		(layer "B.SilkS")
-		(uuid "ea2bfcf0-e2d6-4794-8d78-749b87d7cd46")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SCL"
-		(at 147.2 38.727856 90)
-		(layer "B.SilkS")
-		(uuid "f26a1008-04e8-4bea-8766-f6b96b36102e")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "GND"
-		(at 95.971428 78.22 0)
-		(layer "B.SilkS")
-		(uuid "f278e70b-bba4-4c7d-b51f-0a6cb54b801e")
-		(effects
-			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
 	(gr_text "B"
-		(at 99.66175 107.66 0)
+		(at 189.234 117.62 0)
 		(layer "B.SilkS")
-		(uuid "f5c277b5-4ec5-4b8c-b2cb-35526ea1b857")
+		(uuid "22191285-cbe9-4589-8353-69c309e2b620")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
 	)
-	(gr_text "J4 PWM"
-		(at 93.165 82.72 90)
+	(gr_text "TOF VL53L0X"
+		(at 132.4025 37.57335 0)
 		(layer "B.SilkS")
-		(uuid "f72c711b-7edf-41a3-ac6f-43ccc2c76d52")
+		(uuid "255142c7-7d1c-491f-b197-ede8143cb8f3")
 		(effects
 			(font
-				(size 1 0.9)
-				(thickness 0.15)
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "VIN"
+		(at 138.7525 31.93362 90)
+		(layer "B.SilkS")
+		(uuid "266f27d9-ee21-4e76-8114-3f6d08fef2ab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 160.543143 104.63 0)
+		(layer "B.SilkS")
+		(uuid "2736aac1-9f9e-475e-a401-4448fbd01c91")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 166.91219 94.12 0)
+		(layer "B.SilkS")
+		(uuid "27ea1ae0-360b-4d60-ae79-62927c075a64")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 173.620762 73.61 0)
+		(layer "B.SilkS")
+		(uuid "28656324-b6ee-463c-94f2-b3bcb198c344")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "MOT RL"
+		(at 72.37865 116.36 90)
+		(layer "B.SilkS")
+		(uuid "2882c244-ba44-4eff-a97e-874ec16eda0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3V3"
+		(at 119.49 29.181238 90)
+		(layer "B.SilkS")
+		(uuid "28fd9bde-b27a-4148-9b07-0fc9af88f7be")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "COM"
+		(at 87.71 14.2 0)
+		(layer "B.SilkS")
+		(uuid "2eb79111-b6a3-4f45-a969-73e59f31ea8b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "MOT RR"
+		(at 165.67335 105.9 90)
+		(layer "B.SilkS")
+		(uuid "3181585e-f300-4887-9f67-a4810f6eafd0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SERVO\n14"
+		(at 84.2 78.35 0)
+		(layer "B.SilkS")
+		(uuid "32d1ee46-6542-4d0f-b919-a1f41817cd56")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 150.41 28.566952 90)
+		(layer "B.SilkS")
+		(uuid "37e18e6d-a64a-4d1f-b47e-7b8b74f84166")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "OLED R"
+		(at 146.63 40.449445 0)
+		(layer "B.SilkS")
+		(uuid "3c007f48-bbff-474f-a8bf-4838bc97501b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3V3"
+		(at 145.36 37.758762 90)
+		(layer "B.SilkS")
+		(uuid "41079b20-af6a-435c-b356-b01e5e2a435f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 95.674238 75.68 0)
+		(layer "B.SilkS")
+		(uuid "43652312-f3d4-4511-b38a-338c2a1c3d3a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "12"
+		(at 95.940905 65.52 0)
+		(layer "B.SilkS")
+		(uuid "436f7821-315b-4c77-a2cd-f16684918677")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NO"
+		(at 90.21 14.2 0)
+		(layer "B.SilkS")
+		(uuid "47fbf2cd-13f9-4d01-ae77-bc52b4b41863")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "OLED L"
+		(at 118.23 40.449445 0)
+		(layer "B.SilkS")
+		(uuid "4ac015e5-babf-4d6c-9c8b-76b445c60053")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BUMP RR"
+		(at 173.76 149.2 0)
+		(layer "B.SilkS")
+		(uuid "4bbb65f7-2aed-4048-be67-4a90bec851f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 131.1325 31.76219 90)
+		(layer "B.SilkS")
+		(uuid "4ef35bc8-3cff-494f-9f4e-e5401688b73b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 114.41 29.16219 90)
+		(layer "B.SilkS")
+		(uuid "50825ed6-ca2e-4fed-a1df-e88b04988cc0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCREW IN"
+		(at 104.73 128.623291 0)
+		(layer "B.SilkS")
+		(uuid "5677dc83-bdc9-4280-ab26-301177116ee1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "COM"
+		(at 93.68 143.66 0)
+		(layer "B.SilkS")
+		(uuid "599bd174-f45e-43e7-91dd-2b1a33ffdca0")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 166.816952 89.04 0)
+		(layer "B.SilkS")
+		(uuid "5d9e6502-74e6-4b30-a4a7-cbee9340cb8a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "IMU GY-521"
+		(at 172.72335 95.39 90)
+		(layer "B.SilkS")
+		(uuid "6213197d-621c-41f6-930a-d523d5cd883b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 122.03 29.066952 90)
+		(layer "B.SilkS")
+		(uuid "65be5122-42d4-44a6-9a19-f57de3db1b2d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 99.396 107.66 0)
+		(layer "B.SilkS")
+		(uuid "669dfcb5-a2f2-4a21-9021-bdc2360f31c2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 177.790762 76.17 0)
+		(layer "B.SilkS")
+		(uuid "73e7dcaf-e6d8-47c2-b2c5-6476c135f261")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 81.740762 73.46 0)
+		(layer "B.SilkS")
+		(uuid "74f5008f-e34a-4f5c-ac09-363fe61a3cf1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 119.5 37.758762 90)
+		(layer "B.SilkS")
+		(uuid "77693bb1-863d-4c32-a3cd-ee0d6f890f8b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NC"
+		(at 88.68 143.66 0)
+		(layer "B.SilkS")
+		(uuid "8066de78-ed2b-4121-a7ea-d36c396ede9f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GND"
+		(at 142.82 37.873048 90)
+		(layer "B.SilkS")
+		(uuid "86848d38-cfd3-4571-8034-93beff79ad12")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "COM"
+		(at 171.96 14.07 0)
+		(layer "B.SilkS")
+		(uuid "8aca7ca0-cc42-45bf-816a-2eec7e706eef")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "15"
+		(at 95.940905 73.14 0)
+		(layer "B.SilkS")
+		(uuid "90209df7-3e93-4eff-b982-94efd7da9acc")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "13"
+		(at 95.940905 68.06 0)
+		(layer "B.SilkS")
+		(uuid "908d046e-2c4a-4499-a10d-e566aff0568c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 86.375048 70.83 0)
+		(layer "B.SilkS")
+		(uuid "91e15d87-81e1-43b2-a445-5d98f57ac458")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 159 129.27332 0)
+		(layer "B.SilkS")
+		(uuid "934a51cf-fe29-4694-8073-9f16ac80aa68")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 81.855048 70.92 0)
+		(layer "B.SilkS")
+		(uuid "967c9b1f-4c5b-432a-abbc-7c750daa1c8d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 116.95 29.181238 90)
+		(layer "B.SilkS")
+		(uuid "9b8e8db3-05b4-4b93-b34a-ea78554f8326")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NC"
+		(at 171.26 143.65 0)
+		(layer "B.SilkS")
+		(uuid "9cbe96a0-b58a-4eb9-a8ec-6d0ed6a93756")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SERVO\n13"
+		(at 180.3 78.35 0)
+		(layer "B.SilkS")
+		(uuid "a210de25-9472-4af9-89fd-f470a4651cd8")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 74.193143 115.09 0)
+		(layer "B.SilkS")
+		(uuid "a58f7993-41e0-4e41-9209-4239a51e343c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 157 129.27332 0)
+		(layer "B.SilkS")
+		(uuid "a9bbde96-c63f-42cc-82d4-cbc70d3542d7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 166.931238 91.58 0)
+		(layer "B.SilkS")
+		(uuid "ace3e181-8449-41a0-8bc4-7db8afdb0dbd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 86.260762 75.91 0)
+		(layer "B.SilkS")
+		(uuid "b0ac8543-c593-45bb-ae48-6b502e36a5a6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "XCL"
+		(at 166.931238 99.2 0)
+		(layer "B.SilkS")
+		(uuid "b259ba26-34b2-4310-821a-13f88d8835fb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 74.136 117.63 0)
+		(layer "B.SilkS")
+		(uuid "b2abaa9d-9c5f-43ee-a44b-b9fc59697231")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 173.620762 76.15 0)
+		(layer "B.SilkS")
+		(uuid "b2c3dced-7923-4fc4-bb88-9bb2bd4edda6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "MOT RL"
+		(at 104.58335 106.39 90)
+		(layer "B.SilkS")
+		(uuid "b3aef87a-717b-475b-bb17-edd7532e6459")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "8"
+		(at 95.559952 55.36 0)
+		(layer "B.SilkS")
+		(uuid "b7b50262-f6b7-4cef-b45e-05d94bd8a2b8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NC"
+		(at 92.71 14.2 0)
+		(layer "B.SilkS")
+		(uuid "bc2e413d-677c-4e5e-ae06-c67599011bb9")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 86.260762 73.37 0)
+		(layer "B.SilkS")
+		(uuid "bc82bfe3-6091-460d-95de-48e0c3621be0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "10"
+		(at 95.940905 60.44 0)
+		(layer "B.SilkS")
+		(uuid "c1e12fbd-a88c-4c29-8775-f70f5325927e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BUMP FR"
+		(at 174.46 8.5 0)
+		(layer "B.SilkS")
+		(uuid "c22705bc-4ef1-4ad0-b2a9-e81b844ea75d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BUMP RL"
+		(at 91.18 149.2 0)
+		(layer "B.SilkS")
+		(uuid "c28c5e67-fb69-4555-999c-41e43a7e188f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "A"
+		(at 99.453143 105.12 0)
+		(layer "B.SilkS")
+		(uuid "c2bed0fa-0ad0-484b-bd57-52cfab444f73")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "GPIO1"
+		(at 128.5925 31.095524 90)
+		(layer "B.SilkS")
+		(uuid "c4cf5833-bc76-4f5e-aa7c-c705cb97ff43")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 142.79 28.66219 90)
+		(layer "B.SilkS")
+		(uuid "c5bb90b4-3735-4535-9ad5-56e89386f10f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 95.674238 78.22 0)
+		(layer "B.SilkS")
+		(uuid "cc50256f-1805-41c7-83f1-527ffa77a201")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 81.740762 76 0)
+		(layer "B.SilkS")
+		(uuid "ceec3274-13be-40be-b302-770aa62664c8")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 177.790762 73.63 0)
+		(layer "B.SilkS")
+		(uuid "d07ea662-e948-477b-b652-8228aac42ed4")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 147.9 37.758762 90)
+		(layer "B.SilkS")
+		(uuid "d1ee3cf1-02f5-40df-8463-36b597a3e806")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "3V3"
+		(at 147.87 28.681238 90)
+		(layer "B.SilkS")
+		(uuid "d34f7e3d-4812-4db3-a539-1737aaa228d6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "INT"
+		(at 167.121714 104.28 0)
+		(layer "B.SilkS")
+		(uuid "d3594a09-6ee3-43e8-a0a0-b7b9d6fd41d7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "11"
+		(at 95.940905 62.98 0)
+		(layer "B.SilkS")
+		(uuid "d36100dc-e004-4fe5-9642-5bfa9324a607")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PWM 8-15"
+		(at 98.06016 66.79 90)
+		(layer "B.SilkS")
+		(uuid "d4828bd7-92f9-485a-9110-cd89c677cb89")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 177.905048 71.09 0)
+		(layer "B.SilkS")
+		(uuid "d8a3e052-ccf4-476d-a2d0-6f3c1bc5dc68")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "S"
+		(at 173.735048 71.07 0)
+		(layer "B.SilkS")
+		(uuid "d8fa7a97-0e78-448b-86cc-66c14ca72656")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NO"
+		(at 91.18 143.66 0)
+		(layer "B.SilkS")
+		(uuid "e0ba8d0b-d93f-4a69-a51d-01cada298310")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "AD0"
+		(at 166.91219 101.74 0)
+		(layer "B.SilkS")
+		(uuid "e1d85bb5-bb6a-434a-88b7-ed6d392d01cd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "NO"
+		(at 173.76 143.65 0)
+		(layer "B.SilkS")
+		(uuid "e609ae7f-e50f-417a-a515-ddf7f926f6dc")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.102)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 103.46 130.56332 0)
+		(layer "B.SilkS")
+		(uuid "e62c5a9d-5ddd-43f9-b469-71a2f731d883")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SDA"
+		(at 122.04 37.77781 90)
+		(layer "B.SilkS")
+		(uuid "ed772cb1-e49b-495e-b4e8-37cf2aa6a5a2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BUMP FL"
+		(at 90.21 8.5 0)
+		(layer "B.SilkS")
+		(uuid "f58bcb5f-5f8e-44f0-9b8a-10682984fcb8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 145.33 28.681238 90)
+		(layer "B.SilkS")
+		(uuid "f645e890-c0de-47d4-b366-fcfffcf90055")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "B"
+		(at 160.486 107.17 0)
+		(layer "B.SilkS")
+		(uuid "f725011f-514c-4b9f-9b3c-8763a724a8d7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "XSHUT"
+		(at 126.0525 30.981238 90)
+		(layer "B.SilkS")
+		(uuid "f85f9fef-bdf8-48ee-bceb-c1b680167589")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SCL"
+		(at 133.6725 31.781238 90)
+		(layer "B.SilkS")
+		(uuid "fd24378e-1cc8-4c62-97ff-770e5df646fb")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.136)
 			)
 			(justify mirror)
 		)
@@ -111943,33 +112605,7 @@
 	)
 	(group "top_silk_labels"
 		(uuid "0d37c308-0f49-4125-b19d-7eee3959ba34")
-		(members "0352dd31-76e4-4fb5-a86d-97b5d2fa238e" "06469fdc-91d0-41a4-95ae-45521571b329"
-			"0ba02095-3c30-44e1-a228-2bb7043bd6b5" "1063619c-717e-4a9f-bb75-e12d78cd64c1"
-			"11f21b96-3086-4dda-a11c-23e4f7305928" "12b784bc-e146-444d-9fc1-42852a58c077"
-			"1615fa98-9ce9-4b13-9e90-18a3fc2ffa37" "16207d64-63a4-46d6-b749-824c2cbe78dc"
-			"18a6fd5a-35c5-4fa7-957d-75c7dbb76bf3" "1f4ea88f-5869-4ec4-8129-604d57ab3517"
-			"22a632ef-7c0c-4f1c-a930-d3d6a6a5c7e7" "25070820-3d7e-49c4-a7ee-f5d30710cb39"
-			"2b19006f-8d63-433e-a9e1-a8f0f1f20334" "381a3803-3bc3-43c6-8f4a-802207c721b5"
-			"38b93e60-ae10-4aeb-9228-c164c452bf82" "39710579-c8b7-4aa5-9b58-0ae9161978ad"
-			"4883e05f-44c6-4717-9680-688cd7a9ccd7" "4cdd54ec-e005-4ce5-8e42-a98ce446bfc1"
-			"4d9d256f-997a-40c8-9330-4fa116e517f2" "4e20e878-c566-418a-a2b8-6c35c1d89ef3"
-			"5490fcb4-e4a6-4315-b085-381c169ec376" "5decbd79-31b3-423b-9bb8-8f6ab49e3688"
-			"707296bf-c345-40c3-9b1e-58a64ede5879" "714a9125-281b-4f12-bf64-0b4af351d97a"
-			"71e6cd8b-3ef6-4fc1-9b83-71d3df028c68" "7451244c-5edd-4187-bcaf-4a33df8127b3"
-			"7cbb3ea1-13fa-4f51-8e2e-0b4a0fd3ac85" "7e461d7b-ea3c-4a26-b3c3-1623a1b708f2"
-			"857a9d7a-06c8-4397-b022-36d8905a1882" "88c7b8a6-14f1-46f1-8329-819d70c1f338"
-			"92e53ce8-7892-4bbd-a716-6797e44dc841" "93339ee3-bfd6-4a10-8f86-2721d7b18caf"
-			"9510a77b-5534-4e69-9204-805fc10058af" "954a776a-15b1-492d-a417-294fd8c71cbe"
-			"98b91726-3e0e-478d-892e-b4b3b1b02a7c" "a4dd0c35-7096-4e4d-9083-2a73fdf74b24"
-			"b04447cc-24a9-449c-bef3-706c6d36f5ce" "b0957307-7181-4eaf-a329-8539d0a97837"
-			"b68535da-6900-4c65-81e2-577573f6ab82" "ba6a5498-cd50-4f7a-8d2f-67ee9566d215"
-			"c9411a5d-4995-457d-aa05-64035aaab3c4" "ca932a90-1c62-4745-93fc-1b4aea1f9a77"
-			"d0f272ff-19b9-4a6a-8331-efb4c4c4cc81" "d33f8990-688f-494b-9405-13793cb457d3"
-			"db914d2e-d938-48d9-870e-7c8d042757d0" "f2847d57-af9e-4923-b387-7ad495fa4aef"
-			"f2c7481a-d0d1-49e7-8c20-61c362c3ce6b" "f33ac82e-b869-4211-9f76-b3179e36b50a"
-			"f5c495df-2409-45d1-a46b-4bc7a5d1ce95" "f60d7b90-9c89-46ee-8c3d-04f08dc0b0b6"
-			"fac61970-c48b-42f2-8947-0dcb6885bdaf"
-		)
+		(members "707296bf-c345-40c3-9b1e-58a64ede5879" "a4dd0c35-7096-4e4d-9083-2a73fdf74b24")
 	)
 	(group "board_title"
 		(uuid "c4313d2d-ac98-4a53-940b-8fc3465c4c72")
