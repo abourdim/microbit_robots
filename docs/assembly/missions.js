@@ -461,14 +461,14 @@ const tour = {fr: [
   [132.4, 131.4, 'La micro:bit', 'Mon cerveau. Elle exécute ton programme, affiche des images et sent si je penche.', 2],
   [174, 45, 'Les lumières', '40 NeoPixels : 5 dessus et 5 dessous à chaque roue.', 3],
   [174.5, 10, 'Les pare-chocs', 'Un interrupteur à chaque coin pour sentir les chocs.', 4],
-  [110.4, 44.6, 'Le buzzer', 'Il fait bip : parfait pour le morse et les alarmes.', 5],
-  [118.2, 24, 'Les yeux', 'Deux écrans OLED de 128 × 64 points.', 6],
-  [132.4, 36, 'Le capteur de distance', 'Un laser invisible mesure la distance devant moi.', 7],
-  [152.9, 40.9, 'Le capteur de lumière', 'Il sait s’il fait jour ou nuit.', 8],
+  [107.2, 67.9, 'Le buzzer', 'Il fait bip : parfait pour le morse et les alarmes.', 5],
+  [118.2, 51.8, 'Les yeux', 'Deux écrans OLED de 128 × 64 points.', 6],
+  [132.4, 56.1, 'Le capteur de distance', 'Un laser invisible mesure la distance devant moi.', 7],
+  [166.8, 56.3, 'Le capteur de lumière', 'Il sait s’il fait jour ou nuit.', 8],
   [73.8, 87.3, 'Les bras', 'Deux servomoteurs, un de chaque côté.', 10],
   [212.5, 130.4, 'Les moteurs', 'Quatre moteurs, un par roue.', 11],
   [106, 99.5, 'La batterie', 'Une 18650, comme dans un vélo électrique. Elle se recharge par USB-C.', 8],
-  [152.3, 150, 'Le bouton POWER', 'Un appui : allumé. Deux appuis rapides : éteint.', 2],
+  [153.1, 149, 'Le bouton POWER', 'Un appui : allumé. Deux appuis rapides : éteint.', 2],
 ]};
 
 const ui = {fr: {

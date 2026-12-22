@@ -247,6 +247,25 @@ facing backwards. This replaces the "J1 not fitted" part of fix 3.
   schematic (679 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
 - The smallest designators are 0.5 mm tall where parts are tight and may print faintly.
 
+## Compact layout (22 December 2026)
+
+The blocks are packed tightly so that the chassis can be redrawn smaller and lighter. The board outline is not
+changed yet. The full-size layout is commit 84bb629.
+
+- Everything between the front sensor strip and the rear edge fits in about 80 × 107 mm (it was about 128 mm long).
+  The 79 mm long 18650 holder sets the width; the strip, two rows of blocks, the battery, the micro:bit and the rear
+  connectors set the length.
+- The sensor strip and the ball caster moved 21.3 mm towards the rear. The motors, servos, NeoPixel rings, bumpers
+  and C12–C15 did not move; they now set the overall size (135 × 158 mm).
+- About 2 mm is kept between the two front rows: without it the tracks around the I/O expander do not fit.
+- All tracks are new, with 0.8 mm for battery, motor and charger nets, 0.6 mm for VSYS and 0.4 mm for +3V3, narrowed
+  to 0.25 mm only for the last millimetre at small pads. Ground is routed as well as poured; 307 stitching vias.
+- C28 pin 2 and D14 pin 3 connect to the ground pour without thermal spokes.
+- Connector names and pin names are on both sides, in the style shared by all the robot boards; the bottom ones read
+  correctly from below.
+- Tested after checking the annotation (218 symbols, none missing or duplicated) and comparing the PCB with the
+  schematic (679 pins, no difference): DRC 0 errors, 0 unconnected, parity clean; ERC 0 errors.
+
 ## Still open from the review
 
 Not covered here: U4 (AP2112K) heat now that it drops 5 V to 3.3 V, the VSYS_SENSE divider reading full scale at
