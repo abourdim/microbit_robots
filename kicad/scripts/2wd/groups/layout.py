@@ -46,4 +46,4 @@ GROUPS = {
 }
 OLD = ('BUZZER', 'LIGHT', 'IMU GY-521', 'ADC', 'I2C MUX', 'LED 5V', 'PULL-UP', 'BUTTONS', 'MOTOR RL', 'MOTOR RR', 'IO EXPANDER', 'PWM', '5V BUCK', '3V3 LDO', 'BATTERY LEVEL', 'MOTOR SWITCH', 'POWER IN', '2S IN', 'ON/OFF')
 SMALL = 'R38 R39 R40 R41 C24 R42 R1 R2 C2 C3 C6 R45 R46 C72 C73 C74 R14 R18 C40 C41 C42 C43 C45 C44'.split()
-SOLID = [('U5', '11')]  # ground pins with room for one thermal spoke only
+SOLID = [('U5', '11'), ('U5', '13')]  # ground pins with room for one thermal spoke only

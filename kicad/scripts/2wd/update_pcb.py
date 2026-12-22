@@ -24,6 +24,12 @@ for r, c in comps.items():
         ch.append('%s footprint %s -> %s' % (r, f.GetFPIDAsString(), fid))
         if f.GetFPIDAsString().split(':')[-1] != fid.split(':')[-1]: sys.exit('swap this footprint by hand: ' + ch[-1])
         a, d = fid.split(':'); f.SetFPID(pcbnew.LIB_ID(a, d))
+    old = dict(f.GetFieldsText())
+    for d in kids((kids(c, 'fields') or [['fields']])[0], 'field'):  # LCSC, MPN and the other part fields
+        k = kids(d, 'name')[0][1]; w = d[2] if len(d) > 2 and isinstance(d[2], str) else ''
+        if k in ('Reference', 'Value', 'Footprint') or old.get(k, '') == w: continue
+        ch.append('%s %s %s -> %s' % (r, k, old.get(k), w)); f.SetField(k, w)
+        if k not in old: g = f.GetFieldByName(k); g.SetVisible(False); g.SetLayer(pcbnew.F_Fab)
     for p in f.Pads():
         n = pin.get((r, p.GetNumber()), '') if p.GetNumber() else ''
         if p.GetNetname() != n:

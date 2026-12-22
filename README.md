@@ -16,4 +16,6 @@ Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. No
 
 Parts are grouped by function; each group has a silkscreen outline and a name. The bottom NeoPixels and their capacitors have not moved. Steps, in `kicad/scripts/2wd/groups`: `run_groups.sh` (annotation check, update from the schematic, place, route), `run_gnd.sh` (ground connections, run twice), `tidy.py` (labels, leftover tracks).
 
+Compact version: the front groups sit in one band and everything behind them moved forward by 11.4 mm. Board 134.9 x 146.4 mm (was 157.8), body 84 x 134 mm (was 146). The length is set by the ball caster, the two 18650 holders and the micro:bit; the width by the holders and J4. The larger version is commit 9f09731. Steps: `run_compact.sh`, `run_gnd.sh`, `tidy.py`, then `update_pcb.py`, which now also copies the part fields (LCSC, MPN) from the schematic.
+
 ![top and bottom](2wd_2s_top_bottom.png)
