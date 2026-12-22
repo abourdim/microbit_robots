@@ -23,7 +23,7 @@ If it doesn't match, the board can be changed before ordering, or powered from J
 | Different designs | 1 |
 | Delivery format | Single board |
 | Thickness | 1.6 mm |
-| Colour | Any |
+| Colour | Any dark colour, such as blue, green or black. The QR codes need white print on a dark board |
 | Surface finish | HASL lead-free (plain HASL also works) |
 | Outer copper | 1 oz |
 | Vias | Tented (covered) |
