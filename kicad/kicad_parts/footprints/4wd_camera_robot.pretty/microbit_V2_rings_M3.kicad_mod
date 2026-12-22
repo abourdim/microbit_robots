@@ -468,6 +468,7 @@
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "9b23cc3d-9527-495a-9407-1cf2b4d2c05f")
 	)
 	(pad "2" thru_hole circle
@@ -476,6 +477,7 @@
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "6ed4d5d4-9c15-4a8a-aa55-8e971628264c")
 	)
 	(pad "3" thru_hole circle
@@ -484,6 +486,7 @@
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "cc8f68aa-9b02-4816-8e5c-ce9fccf08e96")
 	)
 	(pad "4" thru_hole circle
@@ -492,6 +495,7 @@
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "bb51f728-7641-43e2-b841-56e2b0a5297c")
 	)
 	(pad "5" thru_hole circle
@@ -500,6 +504,7 @@
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
+		(zone_connect 2)
 		(uuid "0af51083-9316-4918-b0d5-222021c523c8")
 	)
 	(model "${KIPRJMOD}/kicad_parts/3dmodels/MICROBIT.3dshapes/microbit_V2_community.step"
