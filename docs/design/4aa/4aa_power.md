@@ -135,7 +135,11 @@ designators and draws the group frames; run with KiCad 9's Python).
 
 Every function has its own outline and label on the top silkscreen (0.15 mm line, label 1.0 mm where it fits,
 smaller only in the crowded rear strip). The battery input is split into three outlines because the parts sit at
-both ends of the rear edge: SCREW IN + FUSE (J3, F1), MAIN SWITCH (SW1) and JST IN (J1). 3V3 LDO is U4, C7 and
+both ends of the rear edge: SCREW IN (J3, F1), MAIN SWITCH (SW1) and JST IN (J1). The bumper filter caps
+C21 and C22 have small BUMP RL / BUMP RR outlines, the motor connectors J14 and J16 sit in their MOTOR RR / RL
+outlines, and C16 is inside I/O EXPANDER. Parts inside groups were nudged onto common rows and columns (PWM
+pull-downs on a 2.0 mm pitch, motor capacitors, U12, SW3); the neopixel column, C7 and C42/C43 stay put because a
+nudge would hit neighbouring tracks. 3V3 LDO is U4, C7 and
 C9; the 470 uF bulk capacitor C11 has its own VSYS BULK outline. Group lists: `kicad/scripts/4aa/layout.json`.
 Before each check the schematic is annotated (no missing or duplicate references, existing ones kept) and the PCB
 fields are synced from the schematic netlist (`routing/sync.py`), then ERC, DRC and parity are run.
