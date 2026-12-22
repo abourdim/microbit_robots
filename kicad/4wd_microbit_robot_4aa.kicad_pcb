@@ -2559,6 +2559,7 @@
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "11d490dd-1c73-4f9a-a5fc-c555cf1c1355")
 		(at 122.04 34.91 -90)
@@ -22188,6 +22189,7 @@
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "6aa647a9-0c78-4dc3-a94f-9c03a9cac52b")
 		(at 142.79 31.75 90)
@@ -31054,6 +31056,7 @@
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "8ce21026-3421-4ed8-af9e-b05d3e33f346")
 		(at 114.41 32.25 90)
@@ -47056,6 +47059,7 @@
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "e8351d07-a360-4eab-b33d-b84c263a041f")
 		(at 138.7525 34.85 -90)
@@ -48664,6 +48668,7 @@
 		)
 	)
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Horizontal"
+		(locked yes)
 		(layer "F.Cu")
 		(uuid "ec62be2f-9b64-4446-8834-760beb2d7f3c")
 		(at 150.44 34.91 -90)
