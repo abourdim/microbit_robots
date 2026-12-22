@@ -39,7 +39,7 @@ for t in list(fp['J3'].GraphicalItems()):  # pin 1 arrow: the + takes its place
 put(near('BATTERY IN', SF, 130, 145), 121.4, 143.85, .65); put(near('PWM 8-15', SF, 93, 97, 15), pad('J4', 1)[0], 63.6, 1.0, 90)
 put(near('OLED L', SF, 112, 55), 110.4, 54.9, 1.0); put(near('OLED R', SF, 146, 58), 154.9, 54.9, 1.0)
 put(near('LIPO PROTECTION', SF, 122, 121), 125.8, 121.25, .65)
-put(near('5V BULK', SF, 148, 143), 148.3, 141.9, .65, 90)
+put(near('5V BULK', SF, 148, 143), 148.15, 141.9, .65, 90)
 for i, s in enumerate(('8', '9', '10', '11', '12', '13', '14', '15', '+', '-')): x, y = pad('J4', i + 1); near(s, SF, x - 2.2, y, 1.5).SetPosition(V(91.2, y))
 for r in ('J9', 'J10'):  # the filled pin 1 column hides the GND name of the flat OLED row
     x, _ = pad(r, 1)

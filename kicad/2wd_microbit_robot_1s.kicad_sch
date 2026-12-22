@@ -14729,7 +14729,7 @@
 	)
 	(rectangle
 		(start 841.26 25)
-		(end 892.96 50)
+		(end 950.66 120.09)
 		(stroke
 			(width 0.2)
 			(type dash)
@@ -15063,7 +15063,7 @@
 		)
 		(uuid "4af1637f-445b-4edc-aa2c-a72232a99e0c")
 	)
-	(text "Power button SW1 (IP5306 KEY)"
+	(text "On/off slide switch SW1 (5 V rail and IP5306 KEY)"
 		(exclude_from_sim no)
 		(at 843.26 29.5 0)
 		(effects
@@ -15118,7 +15118,7 @@
 		)
 		(uuid "650ab843-2a71-40d6-a240-410dce0eac71")
 	)
-	(text "Motor power switch, power button and 3.3 V LDO"
+	(text "Motor power switch, on/off switch and 3.3 V LDO"
 		(exclude_from_sim no)
 		(at 712.25 21.5 0)
 		(effects
@@ -18264,16 +18264,6 @@
 			(justify left bottom)
 		)
 		(uuid "e68a3821-6285-41ec-a75e-9738dbd6ee92")
-	)
-	(label "PWR_BTN"
-		(at 855.98 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e788d886-9565-4d31-a2cf-85a07f080125")
 	)
 	(label "SCL"
 		(at 149.86 363.22 180)
@@ -28887,100 +28877,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 861.06 35.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5ef66287-386f-4650-949d-dca9e2869bf0")
-		(property "Reference" "SW1"
-			(at 861.06 32.225 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "POWER side push"
-			(at 861.06 38.895 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS"
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C285519"
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC_status" "ok"
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "C&K PTS645VK39-2 LFS, right angle, rear edge"
-			(at 861.06 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9e45ec65-d20e-4097-9821-49a0114a6429")
-		)
-		(pin "2"
-			(uuid "98e945e7-31bb-4b7a-8e2f-5ef28c511889")
-		)
-		(instances
-			(project "2wd_microbit_robot_1s"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 800.1 149.86 0)
 		(unit 1)
@@ -29267,70 +29163,6 @@
 			(project "2wd_microbit_robot_1s"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "D29")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 866.14 35.56 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "648a761b-c30d-4b55-86d3-d8e4c63ec622")
-		(property "Reference" "#PWR02"
-			(at 866.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 873.54 35.56 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 866.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 866.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 866.14 35.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a38478be-0c13-46ad-8e08-3c5e5b885944")
-		)
-		(instances
-			(project "2wd_microbit_robot_1s"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -47772,7 +47604,7 @@
 		)
 		(uuid 1315fd40-c774-4131-b68c-581be5ba6078)
 	)
-	(text "IP5306-I2C power bank (2.1 A charger, 5 V 2.4 A boost to VSYS)"
+	(text "IP5306-I2C power bank (2.1 A charger, 5 V 2.4 A boost to V5_RAW)"
 		(exclude_from_sim no)
 		(at 591 29.5 0)
 		(effects
@@ -48885,70 +48717,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 685.8 40.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6781217b-0cf1-4db4-9c7a-047f88c45dc4")
-		(property "Reference" "#PWR0344"
-			(at 685.8 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "VSYS"
-			(at 685.8 34.205 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 685.8 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 685.8 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 685.8 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b31cf9d7-f283-40f1-a8ab-5b0dcd6ae567")
-		)
-		(instances
-			(project "2wd_microbit_robot_1s"
-				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
-					(reference "#PWR0344")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 650.24 66.04) (xy 655.32 66.04)
@@ -49810,7 +49578,7 @@
 		)
 		(uuid "ae088316-b1a6-46df-aef8-cbbc48a4d262")
 	)
-	(text "KEY to POWER button SW1"
+	(text "KEY pulse from Q11"
 		(exclude_from_sim no)
 		(at 632.46 92.71 0)
 		(effects
@@ -49821,7 +49589,7 @@
 		)
 		(uuid "5069ea50-305b-4e52-9c53-6276325173d8")
 	)
-	(text "IP5306-I2C at I²C address 0x75, on PCA9546 channel 2 (PB_SDA / PB_SCL).\nIts registers reset at every power-up: the micro:bit sets SYS_CTL0 (0x00) bit 1 so the\n5 V boost stays on at light load (else it turns off below ~45 mA after 32 s).\nRead 0x70 bit 3 (charging) and 0x71 bit 3 (full) to show the charge state.\nPOWER button SW1 on KEY: short press = on, two presses within 1 s = off. INT not used.\nL1 1 µH, 9 A saturation. R45/C71 and R46/C75 are the snubbers of the datasheet (fig. 8)."
+	(text "IP5306-I2C at I²C address 0x75, on PCA9546 channel 2 (PB_SDA / PB_SCL).\nDo not set SYS_CTL0 (0x00) bit 1 (boost always on): with SW1 off the chip must reach standby.\nIt turns off below ~45 mA after 32 s; R54-R56 keep the load above that while SW1 is on.\nRead 0x70 bit 3 (charging) and 0x71 bit 3 (full) to show the charge state.\nQ11 gives one short KEY press each time SW1 is switched on. INT not used.\nL1 1 µH, 9 A saturation. R45/C71 and R46/C75 are the snubbers of the datasheet (fig. 8)."
 		(exclude_from_sim no)
 		(at 591 114.3 0)
 		(effects
@@ -51231,6 +50999,2225 @@
 			(justify left bottom)
 		)
 		(uuid "3c5077ff-89d7-4c3e-897f-271474efc382")
+	)
+	(symbol
+		(lib_id "4wd_camera_robot:SK12D07VG4")
+		(at 861.06 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98479ca7-e7af-5a53-907d-a5d2fa7f0709")
+		(property "Reference" "SW1"
+			(at 850.9 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "POWER slide"
+			(at 850.9 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "4wd_camera_robot:SK12D07VG4"
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "On/off slide switch, rear edge; carries only a control signal"
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C393937"
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SK12D07VG4, in stock"
+			(at 861.06 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c38dfc89-18de-5838-ab2d-0d3162ca58ae")
+		)
+		(pin "2"
+			(uuid "5e032e8a-861b-546f-bab0-6a8f8eaaf856")
+		)
+		(pin "COM"
+			(uuid "e8607fcf-7019-5123-8a71-b4e6abe753db")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "BAT+"
+		(at 858.52 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b84b448e-ec65-5cd3-add7-daea74cad04d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 863.6 43.18 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "06317f24-48b8-5eb6-974f-01673c3a516a")
+		(property "Reference" "#PWR0901"
+			(at 863.6 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 866.8 45.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 863.6 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 863.6 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 863.6 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "acbf09dc-b242-5650-95d8-1db9056b339c")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "SW_ON"
+		(at 861.06 55.88 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "630a4339-4c3f-5598-8b87-d578b4374372")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 876.3 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6bb3ff56-cdbf-505a-8dce-0a72220c3151")
+		(property "Reference" "C80"
+			(at 871.5 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1µF"
+			(at 871.5 52.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "KEY pulse at switch-on"
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C344178"
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TCC0805X7R105K500DTS, in stock"
+			(at 876.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7b9a15e2-2d88-5a84-ab95-0917afa923ad")
+		)
+		(pin "2"
+			(uuid "a0eab6a0-431f-5bd6-8a9f-13593f81401f")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "C80")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "SW_ON"
+		(at 876.3 46.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc928fa1-cdce-5eb7-bea7-f8f36db29862")
+	)
+	(label "KEY_PULSE"
+		(at 876.3 54.61 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bba23bd1-e458-5cfb-b3f8-c9559c1b72c8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 889 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6103fb7-1141-5065-81ed-5288b93bd5e1")
+		(property "Reference" "R53"
+			(at 893.3 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470k"
+			(at 893.8 52.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17709"
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F4703T5E 1 %"
+			(at 889 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1379fbc3-f70c-50bf-9e70-5350b895d97f")
+		)
+		(pin "2"
+			(uuid "bc598732-bbf8-5217-b30a-25433af17104")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "KEY_PULSE"
+		(at 889 46.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cea72b31-e401-5db1-b679-edf231027a8d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 889 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10eaafdf-151c-52a8-bb3f-935b66246be8")
+		(property "Reference" "#PWR0902"
+			(at 889 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 892.2 57.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 889 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 889 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 889 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a8dbfcd4-3797-5a46-b772-9aab8eed1836")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0902")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 914.4 50.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f046ab65-b257-5d8e-a0b8-3e7287f0073a")
+		(property "Reference" "Q11"
+			(at 913.13 44.585 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 921.04 52.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "presses KEY once at switch-on"
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C347475"
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 914.4 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "485f3073-d0aa-56ea-bc63-e3bd89a4ba74")
+		)
+		(pin "3"
+			(uuid "9232f570-f201-5dce-a031-9300deabfdcc")
+		)
+		(pin "2"
+			(uuid "47eb7789-8067-5719-b1ac-90ea73f6a697")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "KEY_PULSE"
+		(at 909.32 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "13a09609-0b91-5aac-8c2c-be8da261c38f")
+	)
+	(label "PWR_BTN"
+		(at 916.94 45.72 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66e2002d-2760-5603-aae1-c5787d622a4c")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 916.94 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66348a59-1a40-5637-8e33-78b67031c021")
+		(property "Reference" "#PWR0903"
+			(at 916.94 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 920.14 58.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 916.94 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 916.94 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 916.94 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "274a0cd7-a487-51ce-b30b-bc9b05d0aef5")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0903")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3401A")
+		(at 861.06 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8df3d2ce-b246-5494-9e8f-62e890bb666e")
+		(property "Reference" "Q9"
+			(at 859.79 82.685 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 859.79 98.925 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "5 V rail switch (VSYS)"
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C347476"
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AO3401A"
+			(at 861.06 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a4e53b6e-976e-5097-91ef-d5b3a8108b50")
+		)
+		(pin "3"
+			(uuid "18622cf8-ecad-5bf8-ae3f-dbb95cfe8cbc")
+		)
+		(pin "2"
+			(uuid "9f3b4030-a89c-5598-a407-f7915dde104b")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "V5_GATE"
+		(at 855.98 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "79e0c9d8-0774-5a2c-abd6-ef292f70f1f9")
+	)
+	(label "V5_RAW"
+		(at 863.6 93.98 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "052a0627-7f7c-5c27-856d-ca51f0031fbc")
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 863.6 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "112406ce-e34f-53ec-bd10-5db68320c44b")
+		(property "Reference" "#PWR0904"
+			(at 863.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 863.6 77.385 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 863.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 863.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 863.6 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8022ce98-8955-502c-8aad-35ce3764bc27")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0904")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 878.84 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "23d739df-4a25-5f95-b8c4-17272e54ea3b")
+		(property "Reference" "R51"
+			(at 883.14 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470k"
+			(at 883.64 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 gate pull-up (470k so R50 leaves Vgs at -0.91 x BAT+)"
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17709"
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F4703T5E 1 %"
+			(at 878.84 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e6abfc50-bb70-5cf2-8845-670f2d99170e")
+		)
+		(pin "2"
+			(uuid "16b97135-86fc-5fd4-869f-0d2b7cd70dd1")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "V5_RAW"
+		(at 878.84 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b9165f7-5877-5db3-b04a-0b03fb2c3cdd")
+	)
+	(label "V5_GATE"
+		(at 878.84 92.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d3a4a0c-d609-525c-a244-2c4df3671710")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 889 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a502db47-2dd4-551a-a734-60a521c05b76")
+		(property "Reference" "C79"
+			(at 893.3 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 894.3 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "soft start of VSYS"
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C314285"
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805B104J500CT, in stock"
+			(at 889 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d8be3be4-2cf2-5428-a722-e0bf26560027")
+		)
+		(pin "2"
+			(uuid "f2ad54ff-aab1-55d6-908e-349fde057f3b")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "C79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 889 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c367247-2518-5460-b90f-2f30aa5a7daa")
+		(property "Reference" "#PWR0905"
+			(at 889 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 889 78.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 889 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 889 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 889 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd954f43-7117-506e-be1a-f924f1154104")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0905")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "V5_GATE"
+		(at 889 92.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6bd99d0-efa8-5ce9-b9e7-1b8013d6f29b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 899.16 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6ba22f4-bbfe-5a32-ac1a-842988dc60ab")
+		(property "Reference" "R52"
+			(at 903.46 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 903.96 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Q1 soft start: gate current (VMOT ramps in about 80 ms)"
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17713"
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "check"
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F4702T5E"
+			(at 899.16 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a1e69e3d-70c6-57dd-ac2b-e8804dffeaf6")
+		)
+		(pin "2"
+			(uuid "5f1c60d0-4887-5f2e-8e4c-cd259acff7f5")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "V5_GATE"
+		(at 899.16 85.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a9d36f2-4ac8-5b47-9058-509a0470ff1e")
+	)
+	(label "V5_SW"
+		(at 899.16 92.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7ce782c-bf23-56db-bf76-254fe0441bf2")
+	)
+	(symbol
+		(lib_id "Transistor_FET:AO3400A")
+		(at 916.94 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6f914b2-123d-5b03-a2f3-9f9ac7272243")
+		(property "Reference" "Q10"
+			(at 915.67 82.685 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 923.58 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "turns Q9 on"
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C347475"
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "AO3400A"
+			(at 916.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e69d2136-5848-5887-a737-ae95e5bbbd00")
+		)
+		(pin "3"
+			(uuid "0fbc28ce-1283-5131-8f35-6cc05c349221")
+		)
+		(pin "2"
+			(uuid "0822053c-4cce-5b0f-9cc4-4cc18000f66b")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "Q10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "SW_ON"
+		(at 911.86 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "59e2f503-205d-5bf4-8ba1-1eef61fa1550")
+	)
+	(label "V5_SW"
+		(at 919.48 83.82 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "569fbbb4-21a7-58b8-b9f1-84c3e5ff1f79")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 919.48 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "de7102fb-5f0a-5992-9e76-d654d75f05ff")
+		(property "Reference" "#PWR0906"
+			(at 919.48 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 922.68 96.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 919.48 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 919.48 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 919.48 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68b0e1e7-fe95-544e-a304-affc2ff1acf7")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0906")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 927.1 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c6641289-7085-5473-a1b3-66a28bd9655a")
+		(property "Reference" "R54"
+			(at 931.4 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330 Ω"
+			(at 931.9 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "minimum load, keeps the IP5306 awake"
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17630"
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E 1 %, in stock"
+			(at 927.1 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fbeee766-a913-579e-bbec-dd9bf4ba0caa")
+		)
+		(pin "2"
+			(uuid "3439f6f8-c854-57ac-ab5f-a2a0ff904607")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 927.1 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ed04d1f-49ce-52ac-b04a-929d70685373")
+		(property "Reference" "#PWR0907"
+			(at 927.1 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 927.1 78.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 927.1 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 927.1 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 927.1 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e81092bc-bbc2-5add-ac8c-98caf06d8348")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0907")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 927.1 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7c30c730-2b8d-5df6-81ec-3f5f66f5f470")
+		(property "Reference" "#PWR0908"
+			(at 927.1 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 930.3 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 927.1 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 927.1 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 927.1 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f9a7ca31-d23f-5837-abbf-a3b3418f9e93")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0908")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 934.72 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "202d5405-204d-5066-9191-8b4f4c2bf7f4")
+		(property "Reference" "R55"
+			(at 939.02 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330 Ω"
+			(at 939.52 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "minimum load, keeps the IP5306 awake"
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17630"
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E 1 %, in stock"
+			(at 934.72 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d8554623-3fcd-5e6d-84e7-ef033ba45583")
+		)
+		(pin "2"
+			(uuid "00d94065-7032-532e-862a-a2957212d6dd")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 934.72 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2efc82aa-2a0c-5950-b041-bfa6aaa31eae")
+		(property "Reference" "#PWR0909"
+			(at 934.72 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 934.72 78.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 934.72 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 934.72 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 934.72 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "772d6cd2-b97b-5c98-875b-da6560b797f1")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0909")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 934.72 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dd1dbbac-d808-56cd-91be-131b779a0b46")
+		(property "Reference" "#PWR0910"
+			(at 934.72 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 937.92 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 934.72 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 934.72 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 934.72 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "205dff9a-76b7-5230-a79d-f36a6c455539")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0910")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 942.34 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f4607caf-29d4-5594-9082-17f6d5ddc558")
+		(property "Reference" "R56"
+			(at 946.64 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330 Ω"
+			(at 947.14 90.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "minimum load, keeps the IP5306 awake"
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C17630"
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC_status" "ok"
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0805W8F3300T5E 1 %, in stock"
+			(at 942.34 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d1faa478-c9aa-5d63-807a-d3bcf44b3c35")
+		)
+		(pin "2"
+			(uuid "26d1bfc9-cce9-5efb-b2c9-0ff0c65556cc")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 942.34 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ddbf3a54-1c69-55c7-adb9-bdf6720f4792")
+		(property "Reference" "#PWR0911"
+			(at 942.34 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 942.34 78.655 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 942.34 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 942.34 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 942.34 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46f7fe4b-9259-5255-b157-36355492a3e8")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0911")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 942.34 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eaa9647e-c1ea-5538-905b-29eb5349b3b0")
+		(property "Reference" "#PWR0912"
+			(at 942.34 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 945.54 95.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 942.34 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 942.34 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 942.34 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3033bc0c-0051-505b-8f64-9a679a5476e0")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0912")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "V5_RAW"
+		(at 685.8 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d0de2bf5-84ee-5108-8b66-dabc1f7724b3")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 943.61 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5edc858c-b490-50af-b3e0-dff6e61137e0")
+		(property "Reference" "#FLG0901"
+			(at 943.61 40.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 943.61 41.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c512a820-9587-506e-9a6f-7b57df7c4df9")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#FLG0901")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 943.61 45.72 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "919fe22c-b54a-59d3-8c25-91fd2a26978e")
+		(property "Reference" "#PWR0913"
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 943.61 39.285 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 943.61 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d59dab24-b6a9-57b0-a215-8fd43f5f26fa")
+		)
+		(instances
+			(project "2wd_microbit_robot_1s"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0913")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "SW1 on: Q10 turns Q9 on (V5_RAW to VSYS, soft start R52 + C79) and C80 + R53 make Q11\npress KEY once for about 0.5 to 0.8 s.\nSW1 off: VSYS and 3.3 V are cut, MOT_EN falls and Q1 cuts the motors;\nthe IP5306 goes to standby after 32 s.\nThe IP5306 stays on the cell, so USB-C charges with SW1 on or off.\nSW1 carries only microamps (rated 0.3 A).\nIf the 5 V has stopped, slide SW1 off, wait 2 s, then on\n(two quick off-on moves count as a double press = off)."
+		(exclude_from_sim no)
+		(at 843.26 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10ba4640-2c5b-5a30-91d7-0a35b94fe714")
 	)
 	(sheet_instances
 		(path "/"

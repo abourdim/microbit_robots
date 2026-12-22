@@ -10,7 +10,7 @@
 
 ## Compact board (22 Dec 2026)
 
-The blocks are packed in tight rows and the front end moves back 20 mm. The schematic is unchanged. The full-size board is commit 7dda3ab.
+The blocks are packed in tight rows and the front end moves back 20 mm. The full-size board is commit 7dda3ab.
 
 | | full size (7dda3ab) | compact |
 |---|---|---|
@@ -23,13 +23,21 @@ What limits it now: the 79.6 mm battery holder sets the body width, the servo mo
 
 Every connector has its name and pin names on top and, mirrored, on the bottom. `kicad/scripts/2wd/compact/run.sh` rebuilds this board from the full-size one.
 
+Before the slide switch replaced the power button:
+
 ![full size and compact](2wd_1s_compact_vs_full.png)
 
 ## Rear edge (22 Dec 2026)
 
-All power connectors are on top at the rear edge, facing backwards. Seen from above, left to right: USB-C charge port J2, JST-PH J1, Phoenix screw terminal J3, POWER push button SW1.
+All power connectors are on top at the rear edge, facing backwards. Seen from above, left to right: USB-C charge port J2, JST-PH J1, Phoenix screw terminal J3, on/off slide switch SW1.
 
-- SW1 is now a side-press button, C&K PTS645VK39-2 LFS (LCSC C285519). It replaces the 12x12 button at the front. Same circuit: it drives the IP5306 KEY pin (short press on, two presses within 1 s off).
+- There is no power button. SW1 is a slide switch, SK12D07VG4 (LCSC C393937), lever backwards: left is ON, right is OFF, seen from above with the front away from you. The labels are beside it and on the bottom.
+- ON: Q9 connects the 5 V rail (V5_RAW to VSYS), and Q11 presses the IP5306 KEY once for about 0.5 to 0.8 s. OFF: the 5 V, 3.3 V and motor supplies are cut, and the IP5306 goes to standby after 32 s.
+- USB-C charges with SW1 on or off.
+- Do not slide it off and on twice within 1 second: the charger chip reads that as a double press and turns off. If the 5 V has stopped, slide off, wait 2 s, slide on.
+- Firmware must not set the IP5306 "boost stays on" bit (register 0x00 bit 1), or the chip never reaches standby with SW1 off.
+- R54-R56 draw about 46 mA while SW1 is on, so the IP5306 does not stop at light load.
+- This circuit is the same as on the 4WD 1S board. It has not been tested on a bench yet.
 - Use only one battery at a time: BT1, J1 or J3. They are wired in parallel.
 - J1 is now fitted. JST-PH is rated 2 A and the IP5306 charges at about 2.1 A, so use BT1 or J3 for charging and full load.
 - Tighten the J3 screws before plugging in the micro:bit, which covers them.
@@ -42,6 +50,8 @@ All power connectors are on top at the rear edge, facing backwards. Seen from ab
 Parts with the same function sit together in aligned rows, inside a labelled outline on the top silkscreen. Every check starts with `kicad/scripts/2wd/annotate_check.py` (references, then board against schematic).
 
 ![groups](2wd_1s_groups.png)
+
+![rear view, parts fitted](2wd_1s_rear_view.png)
 
 Checks (22 Dec 2026, KiCad 9.0.6): ERC 0 errors, DRC 0 errors, 0 unconnected. Not fabricated.
 

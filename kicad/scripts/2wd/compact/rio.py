@@ -38,7 +38,7 @@ if sys.argv[1] == 'dump':
             s = pcbnew.SHAPE_POLY_SET(); d.TransformShapeToPolygon(s, d.GetLayer(), 0, F(.01), pcbnew.ERROR_OUTSIDE)
             for k in range(s.OutlineCount()): o.write('KEEP %d %s\n' % (1 if d.GetLayer() == pcbnew.F_Mask else 2, poly(s, k)))
     P = (.8, .4); wide = {k: P for k in ('/BAT_RAW', '/BAT-', '/BAT+', 'VBUS', 'VMOT', '/DW_MID', '/DW_MID2', 'Net-(U2-SW)', 'Net-(J14-Pin_1)', 'Net-(J14-Pin_2)', 'Net-(J16-Pin_1)', 'Net-(J16-Pin_2)')}
-    wide.update({'VSYS': (.6, .25), '+3V3': (.4, .2)}); miss = [k for k in wide if not b.FindNet(k)]; print('unknown nets', miss)
+    wide.update({'VSYS': (.6, .25), '/V5_RAW': (.8, .6), '+3V3': (.4, .2)}); miss = [k for k in wide if not b.FindNet(k)]; print('unknown nets', miss)
     for n, k in pn.items():
         nm = b.FindNet(n).GetNetname() if n else ''
         if k > 1 and n and nm != 'GND':
