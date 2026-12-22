@@ -2235,7 +2235,9 @@
 						)
 					)
 				)
-			)
+			
+(pin passive line (at -7.62 2.54 0) (length 2.54) (name "M1" (effects (font (size 1.016 1.016)))) (number "M1" (effects (font (size 1.016 1.016)))))
+(pin passive line (at -7.62 0 0) (length 2.54) (name "M2" (effects (font (size 1.016 1.016)))) (number "M2" (effects (font (size 1.016 1.016))))))
 			(embedded_fonts no)
 		)
 		(symbol "4wd_camera_robot:TCRT5000"
@@ -47993,6 +47995,8 @@
 		(pin "2"
 			(uuid "e8607fcf-7019-5123-8a71-b4e6abe753db")
 		)
+		(pin "M1" (uuid "699fc94f-fcaa-4411-b56b-c68f9518d537"))
+		(pin "M2" (uuid "0a4bc5a5-8fc3-4688-888a-823c83e926f1"))
 		(instances
 			(project "4wd_microbit_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
@@ -65880,6 +65884,73 @@
 			(project "4wd_microbit_robot"
 				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
 					(reference "#PWR0328")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 853.44 48.26) (xy 853.44 50.8)) (stroke (width 0) (type default)) (uuid "f8996786-b167-4575-bfe2-ff481959aaf6"))
+	(wire (pts (xy 853.44 50.8) (xy 853.44 53.34)) (stroke (width 0) (type default)) (uuid "bd5c803b-e54a-4d6c-906a-b794e0b9f8ac"))
+	(junction (at 853.44 50.8) (diameter 0) (color 0 0 0 0) (uuid "df0a2843-ea26-451a-9a9f-af86cb9e8c3b"))
+	(symbol
+		(lib_id "power:GND")
+		(at 853.44 53.34 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "26c30966-82dc-4f90-9024-7539f907932b")
+		(property "Reference" "#PWR0349"
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 853.44 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 853.44 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c66e694-e2be-41f0-95f6-7c6cc4a4bb91")
+		)
+		(instances
+			(project "4wd_microbit_robot"
+				(path "/0d0db995-e6e9-40ef-a431-7157d4cffe50"
+					(reference "#PWR0349")
 					(unit 1)
 				)
 			)

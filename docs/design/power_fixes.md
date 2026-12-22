@@ -336,3 +336,7 @@ Not covered here: U4 (AP2112K) heat now that it drops 5 V to 3.3 V, the VSYS_SEN
 Each of the five micro:bit holes (GND, 3V, P2, P1, P0) keeps its plated 3.2 mm hole and 6.0 mm copper ring on both sides,
 and now has 8 small plated vias in the ring (0.4 mm drill, 0.8 mm copper, 2.3 mm from the centre), on the net of the ring.
 Same footprint as on the 4WD 4xAA board. The holes, parts and tracks did not move.
+The rings connect to the copper pours without thermal spokes.
+
+The two mounting tabs of the slide switch SW1 (pads M1 and M2) are now in the schematic, on GND. SW1 pin 2 connects to the
+ground pour without thermal spokes.
