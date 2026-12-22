@@ -1,10 +1,8 @@
 # Order files: 4WD 1S board
 
-**Out of date since 22 December 2026, 14:50 UTC. Do not order from these files:** the QR codes on the board have changed. New files are being made.
+Made from commit 760a4ce of `microbit_robots` (22 December 2026). Nothing has been ordered.
 
-Made from commit 6a9e630 of `microbit_robots` (22 December 2026). Nothing has been ordered.
-
-The QR codes on both sides open https://abourdim.github.io/microbit_robots/4wd_microbit_robot_1s/. Order files made earlier have old QR codes: do not use them.
+The QR codes on both sides open https://abourdim.github.io/microbit_robots/q/4wd_1s/, which leads to the robot's page. Order files made earlier have old QR codes: do not use them.
 
 ## Before ordering: measure one 18650 holder
 
