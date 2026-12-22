@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Workshop poster, 1200 x 1500</title>
+<style>
+/* poster.html?lang=fr : the 12 missions, the robot and the QR code of the mission book */
+*{box-sizing:border-box;margin:0}html{overflow:hidden}
+body{width:1200px;height:1500px;overflow:hidden;background:#ececec;color:#1d1a2b;font-family:Ubuntu,"Noto Sans Arabic",sans-serif;position:relative}
+.dot{position:absolute;border-radius:50%}
+.logo{position:absolute;inset-inline-start:56px;top:34px;height:112px}.pj{position:absolute;inset-inline-end:56px;top:68px;font-size:36px;font-weight:700;color:#4a4658}
+h1{position:absolute;inset-inline-start:56px;top:164px;font-size:84px;line-height:1.15}h1 mark{background:#ffd400;border-radius:16px;padding:0 16px;margin-inline-start:-4px;color:inherit}
+h2{position:absolute;inset-inline-start:60px;top:378px;font-size:36px;font-weight:500;color:#4a4658}
+ol{position:absolute;inset-inline-start:56px;top:462px;width:560px;list-style:none;padding:0;display:grid;gap:13px}
+li{display:flex;align-items:center;gap:18px;font-size:35px;font-weight:700;background:#fff;border:4px solid #1d1a2b;border-radius:18px;height:63px;padding:0 14px 0 8px}
+li i{font-style:normal;flex:none;width:44px;height:44px;border-radius:50%;background:#ffd400;border:3px solid #1d1a2b;display:grid;place-items:center;font-size:25px}
+#board{position:absolute;inset-inline-end:40px;top:452px;width:500px;height:465px}
+.qr{position:absolute;inset-inline-end:60px;top:935px;width:460px;background:#fff;border:5px solid #1d1a2b;border-radius:28px;padding:20px;text-align:center;font-size:33px;font-weight:700;line-height:1.35}
+.qr svg{display:block;width:290px;height:290px;margin:0 auto 8px}.qr mark{background:#ffd400;border-radius:10px;padding:0 10px;color:inherit}
+.foot{position:absolute;bottom:22px;width:100%;text-align:center;font-size:32px;color:#4a4658}
+</style></head><body>
+<div class="dot" style="width:330px;height:330px;right:-130px;top:-130px;background:#ffe27a"></div><div class="dot" style="width:300px;height:300px;left:-150px;bottom:-150px;background:#bcd6f2"></div>
+<img class="logo" src="../../docs/assembly/logo_wdiy.svg" alt=""><div class="pj"></div><h1></h1><h2></h2><ol></ol><svg id="board" viewBox="38 -5 189 175"></svg><div class="qr"></div>
+<div class="foot">powered by <b>workshop-diy.org</b></div>
+<script src="../../docs/assembly/board.js"></script><script src="../../docs/assembly/board-render.js"></script><script src="../../docs/assembly/missions.js"></script><script src="../../docs/assembly/missions-en-ar.js"></script>
+<script src="texts.js"></script><script src="qr_data.js"></script>
+<script>
+const LANG = new URLSearchParams(location.search).get('lang') || 'fr', X = TEXTS[LANG], W = X.poster, q = s => document.querySelector(s);
+const hl = s => esc(s).replace(/\*([^*]+)\*/g, '<mark>$1</mark>');
+document.documentElement.lang = LANG; document.body.dir = LANG === 'ar' ? 'rtl' : 'ltr';
+q('.pj').textContent = X.title; q('h1').innerHTML = W.title.map(hl).join('<br>'); q('h2').textContent = W.sub;
+q('ol').innerHTML = KIDS.T[LANG].map((m, i) => `<li><i>${i + 1}</i>${esc(m.t)}</li>`).join('');
+const c = QR[LANG], n = c.length;
+q('.qr').innerHTML = `<svg viewBox="-1 -1 ${n + 2} ${n + 2}" shape-rendering="crispEdges"><path d="${c.flatMap((r, y) => r.map((v, x) => v ? `M${x} ${y}h1v1h-1z` : '')).join('')}"/></svg>${W.qr.map(hl).join('<br>')}`;
+D = window.BOARD; D.parts.forEach(p => P[p.ref] = p); buildRobot();
+const C = ['#ff3b30', '#21d366', '#3f7cff', '#ffd400'];
+for (let i = 0; i < 40; i++) { const k = C[i / 10 | 0]; if (lens[i]) lens[i].setAttribute('fill', k); glow[i].setAttribute('fill', k); glow[i].setAttribute('opacity', .38) }
+'00000:09090:00000:90009:09990'.split(':').forEach((r, y) => [...r].forEach((v, x) => { if (+v) grid[`${4 - x}${4 - y}`].setAttribute('fill', '#ff3b30') }));
+</script></body></html>

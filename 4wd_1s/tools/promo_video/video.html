@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Promo video</title>
+<!-- 20 s, 1080 x 1920. window.renderFrame(t) draws the frame at t seconds; capture.mjs (skill-kit-atelier) calls it for each frame. -->
+<style>
+*{box-sizing:border-box;margin:0}
+html[lang=ar] body{font-family:Ubuntu,"Noto Sans Arabic",sans-serif}
+body{width:1080px;height:1920px;overflow:hidden;background:#ececec;color:#222;font-family:Ubuntu,sans-serif;position:relative}
+header{position:absolute;inset:44px 48px auto;display:flex;gap:26px;align-items:center;border-bottom:3px solid #c8c8c8;padding-bottom:22px;z-index:5}
+header img{height:100px}header b{display:block;font-size:56px;line-height:1.1}header span{font-size:34px;color:#5a5a5a}
+#stage{position:absolute;left:0;top:215px;width:1080px;height:1080px;overflow:hidden}
+#bot{position:absolute;inset:0}#board{width:100%;height:100%;display:block;overflow:visible}
+#arena{position:absolute;inset:0 48px;background:#e6dcc6;border:5px solid #222;border-radius:28px;overflow:hidden}
+#arena i{position:absolute;background:#c08a4d;border:5px solid #222;border-radius:14px}
+#cap{position:absolute;top:1335px;width:100%;text-align:center;font-size:72px;font-weight:700;line-height:1.35}
+#cap mark,#card mark{background:#ffd400;color:inherit;border-radius:14px;padding:0 14px}
+#foot{position:absolute;bottom:46px;width:100%;text-align:center;font-size:34px;color:#464646;z-index:6}
+#sim{position:absolute;inset-inline-start:48px;top:1290px;font-size:26px;font-weight:500;color:#5a5a5a;z-index:4}
+.badge{position:absolute;background:#ffd400;border:5px solid #222;border-radius:24px;padding:10px 28px;font-size:44px;font-weight:700;z-index:4}
+#card{position:absolute;left:90px;top:230px;width:900px;background:#fff;border:6px solid #222;border-radius:40px;padding:44px 20px 40px;text-align:center;z-index:5}
+#card .a{font-size:54px;font-weight:700}#card .b{font-size:96px;font-weight:700;line-height:1.35}
+#card svg{width:430px;height:430px;margin:22px 0 14px}#card .c{font-size:54px;font-weight:700}#card .d{font-size:40px;color:#464646;margin-top:12px}
+.w{display:inline-block}#cap mark.wipe,#card mark.wipe{background:linear-gradient(#ffd400,#ffd400) no-repeat right/0 100%}
+</style></head><body>
+<header><img src="../../docs/assembly/logo_wdiy.svg" alt=""><div><b id="ti"></b><span id="su"></span></div></header>
+<div id="stage"><div id="arena"></div><div id="bot"><svg id="board"></svg></div></div>
+<div id="sim"></div><div id="badges"></div><div id="cap"></div><div id="card"></div><div id="foot">powered by workshop-diy.org</div>
+<script src="../../docs/assembly/board.js"></script><script src="../../docs/assembly/board-render.js"></script>
+<script src="texts.js"></script><script src="qr_data.js"></script><script src="voice_times.js"></script>
+<script>
+const LANG = new URLSearchParams(location.search).get('lang') || 'fr', X = TEXTS[LANG], T = TIMES[LANG], CUTS = T ? T.cuts : [0, 4.2, 8.2, 12.2, 16.2];   // T: word times, so the captions and the action follow the voice
+const hl = s => esc(s).replace(/\*([^*]+)\*/g, '<mark>$1</mark>');
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ease = x => { x = cl(x); return x * x * (3 - 2 * x) }, pop = x => { x = cl(x); return x ? 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2 : 0 };
+/* a caption that follows the voice: words wait in grey, jump when they are spoken, and *key words* are painted yellow. w = times of the line, v = seconds since the cut */
+const spoken = (lines, w, v) => { let i = 0; return lines.map(l => { let mark = false, first = 0, buf = [], out = [];
+  const close = () => { const [a, b] = [w[first][0], w[i - 1][1]]; out.push(`<mark class="wipe" style="background-size:${ease((v - a + .08) / Math.min(.45, b - a)) * 100}% 100%">${buf.join(' ')}</mark>`) };
+  for (let s of l.split(' ')) { if (s[0] === '*') { mark = true; first = i; buf = []; s = s.slice(1) } const end = s.endsWith('*'); if (end) s = s.slice(0, -1);
+    const d = v - w[i][0] + .05, j = d > 0 ? Math.sin(Math.PI * cl(d / .32)) : 0; i++;
+    (mark ? buf : out).push(`<span class="w" style="opacity:${(.35 + .65 * cl(d / .1)).toFixed(3)};transform:translateY(${(-16 * j).toFixed(1)}px) scale(${(1 + .08 * j).toFixed(3)})">${esc(s)}</span>`);
+    if (end) { close(); mark = false } }
+  return out.join(' ') }) };
+const FULL = [38, -8, 189, 189], mix = (a, b, e) => a.map((v, k) => v + (b[k] - v) * e);
+const IMG = {heart: '09090:99999:99999:09990:00900', small: '00000:09090:09990:00900:00000', happy: '00000:09090:00000:90009:09990', surprised: '09090:00000:00900:09090:00900', off: '00000:00000:00000:00000:00000'};
+const px = (x, y, on) => grid[`${x}${y}`].setAttribute('fill', on ? '#ff3b30' : '#4a1d1d');
+const show = n => IMG[n].split(':').forEach((r, y) => [...r].forEach((c, x) => px(4 - x, 4 - y, +c)));
+const led = (i, c, o = .38) => { if (lens[i]) lens[i].setAttribute('fill', c || '#fff9d6'); glow[i].setAttribute('fill', c || '#fff'); glow[i].setAttribute('opacity', c ? o : 0) };
+const leds = f => { for (let i = 0; i < 40; i++) led(i, f(i)) };
+const look = (dx, dy) => document.querySelectorAll('.pupil').forEach((e, k) => { e.setAttribute('cx', EYES[k][0] + dx * 2.8); e.setAttribute('cy', EYES[k][1] - 1 + dy * 2) });
+const arms = (l, r) => { $('armL').setAttribute('transform', `translate(73.8 80) rotate(${l - 90})`); $('armR').setAttribute('transform', `translate(191 80) rotate(${r - 90})`) };
+const view = v => $('board').setAttribute('viewBox', v.join(' '));
+const roll = (l, r, t) => { $('rolls').innerHTML = Object.entries(WHEELS).map(([n, [x, y]]) => { const v = n[1] === 'L' ? l : r; if (!v) return ''; const o = 5 - (t * 22) % 10;
+  return `<g transform="translate(${x} ${y}) scale(1 ${v})" fill="none" stroke="${v > 0 ? '#21d366' : '#ff6b4a'}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0 ${o})" d="M-6 14l6 -6 6 6M-6 4l6 -6 6 6M-6 -6l6 -6 6 6"/></g>` }).join('') };
+const badge = (x, y, t, s) => s <= .03 ? '' : `<div class="badge" style="left:${x}px;top:${y}px;transform:translate(-50%,-50%) scale(${s.toFixed(3)})">${esc(t)}</div>`;
+const EYEVIEW = [80, -6, 105, 105], GAZE = [[0, 0], [.9, -.3], [-.9, .1], [-.5, .9], [.8, .6], [0, 0]];
+/* path in the arena: [t, x, y, angle in degrees, colour] (x, y in 0..1 of the stage) */
+const PATH = [[0, .28, .84, 0, 'g'], [1.15, .28, .40, 0, 'g'], [1.2, .28, .40, 0, 'r'], [1.6, .28, .52, 0, 'r'], [2.1, .28, .52, 72, 'r'], [2.15, .28, .52, 72, 'g'], [3.5, .70, .384, 72, 'g'], [4, .78, .36, 72, 'g']];
+const COL = {g: '#21d366', r: '#ff3b30'};
+
+function reset() { $('fx').innerHTML = ''; $('rolls').innerHTML = ''; $('badges').innerHTML = ''; $('arena').style.display = 'none'; $('card').style.display = 'none'; $('bot').style.transform = ''; $('cap').style.opacity = 1; $('stage').style.transform = ''; $('sim').style.display = ''; arms(90, 90); look(0, 0); leds(() => null); show('off') }
+window.renderFrame = t => {
+  reset(); const k = t < CUTS[1] ? 0 : t < CUTS[2] ? 1 : t < CUTS[3] ? 2 : t < CUTS[4] ? 3 : 4, v = t - CUTS[k], W = T && T.words[k], bot = $('bot').style;
+  let u = v; if (T && k < 4) { const d = CUTS[k + 1] - CUTS[k], at = k === 2 ? W[2][0] : d / 2, mid = k === 2 ? 2.6 : 2; u = v < at ? v / at * mid : mid + (v - at) / (d - at) * (4 - mid) }   // the bumpers light up on « ويشعر »
+  const beat = (t + 99.8) % .5, kick = 1 + .022 * Math.exp(-9 * beat) + .16 * (1 - ease(v / .3)), sway = (k % 2 ? 1 : -1) * 4 * (1 - ease(v / .35));
+  if (k < 4 && T) $('cap').innerHTML = spoken(X.shots[k], W, v).join('<br>');
+  else if (k < 4) { $('cap').innerHTML = X.shots[k].map(hl).join('<br>'); const a = k ? ease(u / .3) : 1; $('cap').style.opacity = a }
+  else $('cap').innerHTML = '';
+  if (k === 0) { /* the micro:bit alone, then the whole robot around it */
+    view(mix([98, 97, 69, 69], FULL, ease((u - 1.1) / 1.7))); show(u % .8 < .5 ? 'heart' : 'small');
+    if (T) { const go = W[4][0] - .3; view(mix([98, 97, 69, 69], FULL, pop((v - go) / .6))); const a = v > go + .4 ? Math.sin((v - go - .4) * 11) * 30 : 0; arms(90 + a, 90 - a) }
+    leds(i => (T ? v > W[4][0] + (i / 10 | 0) * .12 : u > 2.7 + (i / 10 | 0) * .18) ? ['#ff3b30', '#21d366', '#3f7cff', '#ffd400'][i / 10 | 0] : null);
+  } else if (k === 1) { /* lights and eyes */
+    view(mix(FULL, [46, 0, 173, 173], ease(u / 4))); leds(i => `hsl(${(i * 9 + t * 170) % 360} 95% 55%)`); show('happy');
+    if (T) { view(mix(FULL, EYEVIEW, ease((v - W[2][0] + .1) / .45))); const a = Math.sin(v * 2 * Math.PI) * 35; arms(90 + a, 90 + a) }
+    const g = cl(u / .75, 0, 4.99), n = g | 0, e = ease((g - n) * 3); look(...mix(GAZE[n], GAZE[n + 1], e));
+  } else if (k === 2) { /* laser and bumpers */
+    view(mix(FULL, [38, -84, 189, 189], ease(u / .7))); const d = 50 - 40 * ease((u - .6) / 1.7), y = 4 - d * 1.15, b = cl(5 - (d / 10 | 0), 0, 5), a = ease((u - .5) / .3);
+    for (let r = 0; r < 5; r++) for (let x = 0; x < 5; x++) px(x, r, r < b);
+    const hit = u > 2.6 && (u - 2.6) % .5 < .3, i = Math.min(3, (u - 2.6) / .5 | 0);
+    $('fx').innerHTML = u < 2.6 ? `<g opacity="${a}"><path d="M132.4 34L${132.4 - 6 - d * .3} ${y}H${132.4 + 6 + d * .3}Z" fill="#ff3b30" opacity=".3"/><path d="M118 ${y - 14}q0 -5 4 -5h21q4 0 4 5v12q0 4 -4 4h-21q-4 0 -4 -4z" fill="#f2c29b" stroke="#1d1a2b" stroke-width="1.2"/>` +
+      [123.5, 129.5, 135.5, 141.5].map(x => `<rect x="${x - 2.4}" y="${y - 34}" width="4.8" height="19" rx="2.4" fill="#f2c29b" stroke="#1d1a2b" stroke-width="1.2"/>`).join('') + '</g>'
+      : ['SW5', 'SW6'].map((r, j) => { const [x, y2] = centre(P[r]), on = hit && i % 2 === j; return circ(x, y2, 10, on ? '#ff3b30' : 'none', `opacity=".75" stroke="#ffd400" stroke-width="2"`) }).join('');
+    if (u >= 2.6) { show('surprised'); leds(() => hit ? '#ff3b30' : null) }
+    $('badges').innerHTML = u < 2.6 ? badge(820, 560, Math.round(d) + ' ' + X.cm, pop((u - .6) / .4)) : badge(540, 420, X.bump, pop((u - 2.6) / .3));
+  } else if (k === 3) { /* on the road */
+    $('arena').style.display = 'block'; view(FULL); let j = 0; while (j < PATH.length - 2 && u > PATH[j + 1][0]) j++;
+    const A = PATH[j], B = PATH[j + 1], e = cl((u - A[0]) / (B[0] - A[0])), m = mix(A.slice(0, 4), B.slice(0, 4), A[3] === B[3] ? e : ease(e));
+    bot.transform = `translate(${(m[1] - .5) * 984}px,${(m[2] - .5) * 1080}px) rotate(${m[3]}deg) scale(.36)`;
+    leds(() => COL[A[4]]); show(A[4] === 'g' ? 'happy' : 'surprised'); const v = A[3] !== B[3] ? [1, -1] : B[2] > A[2] && A[4] === 'r' ? [-1, -1] : [1, 1]; roll(...v, t);
+  } else { /* the link */
+    view(FULL); const e = ease(u / .6); $('sim').style.display = 'none'; $('card').style.display = 'block'; $('card').style.transform = `translateY(${(1 - e) * -60}px)`; $('card').style.opacity = e;
+    bot.transform = `translateY(800px) scale(.46)`; leds(i => `hsl(${(i * 9 + t * 170) % 360} 95% 55%)`); show(u % .8 < .5 ? 'heart' : 'small'); $('stage').style.overflow = 'visible';
+    const w = u < 2.4 ? Math.max(0, Math.sin(u * 7)) * 55 : 0; arms(90 + w, 90 - w);
+    if (T) { /* the four lines of the card follow the voice */
+      const s = spoken([...X.free, X.scan, X.info], W, v); ['.a', '.b', '.c', '.d'].forEach((c, j) => document.querySelector('#card ' + c).innerHTML = s[j]);
+      const q = v - W[3][0], z = q > 0 ? Math.sin(Math.PI * cl(q / .5)) : 0, a = Math.sin(v * 2 * Math.PI) * 45; arms(90 + a, 90 - a);
+      document.querySelector('#card svg').style.transform = `scale(${1 + .1 * z})`; bot.transform = `translateY(800px) scale(${.46 * (1 + .05 * Math.exp(-9 * beat))})`;
+    }
+  }
+  if (T && k < 3) bot.transform = `scale(${kick}) rotate(${sway}deg)`;
+  if (T && k === 3) $('stage').style.transform = `scale(${1 + (kick - 1) * .5})`;
+  if (k !== 4) $('stage').style.overflow = 'hidden';
+};
+window.ready = (async () => {
+  D = window.BOARD; if (T) $('cap').style.fontSize = '90px'; D.parts.forEach(p => P[p.ref] = p); buildRobot();
+  $('ti').textContent = X.title; $('su').textContent = X.sub; $('sim').textContent = X.sim; document.documentElement.lang = LANG; document.documentElement.dir = LANG === 'ar' ? 'rtl' : 'ltr';
+  $('arena').innerHTML = [[.10, .03, .34, .13], [.62, .60, .28, .16], [.50, .04, .2, .1]].map(b => `<i style="left:${b[0] * 100}%;top:${b[1] * 100}%;width:${b[2] * 100}%;height:${b[3] * 100}%"></i>`).join('');
+  const q = QR[LANG], n = q.length;
+  $('card').innerHTML = `<div class="a">${hl(X.free[0])}</div><div class="b">${hl(X.free[1])}</div><svg viewBox="-2 -2 ${n + 4} ${n + 4}" shape-rendering="crispEdges"><path d="${q.flatMap((r, y) => r.map((v, x) => v ? `M${x} ${y}h1v1h-1z` : '')).join('')}"/></svg><div class="c">${hl(X.scan)}</div><div class="d">${hl(X.info)}</div>`;
+  await flattenRobot(16); await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode())); renderFrame(0); return true;
+})();
+</script></body></html>

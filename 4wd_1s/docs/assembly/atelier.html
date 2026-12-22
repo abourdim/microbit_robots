@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="handmade">
+<title>Robot NEO micro:bit</title>
+<meta name="description" content="Atelier dès 14 ans : 12 missions pour découvrir et programmer le robot NEO micro:bit (lumières, yeux, distance, pare-chocs, moteurs). workshop-diy.org">
+<link rel="icon" href="logo_wdiy.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Nunito:wght@400;600;800&family=Ubuntu+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ececec;--ink:#1d1a2b;--card:#fff;--mut:#625c70;--coral:#ff6b4a;--sun:#ffc93c;--mint:#2ec4a0;--sky:#3fa7f5;--grape:#7b5cff;--sh:5px 5px 0 var(--ink)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,"Noto Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html[lang=ar] body{font-family:"Noto Sans Arabic",Nunito,system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:"Baloo Bhaijaan 2",Nunito,"Noto Sans Arabic",sans-serif;line-height:1.15;margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--grape);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:20px 24px 48px}
+.card{background:var(--card);border:2.5px solid var(--ink);border-radius:18px;box-shadow:var(--sh)}
+/* header */
+.hd{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.hd h1{font-size:clamp(30px,4.4vw,50px);font-weight:800}
+.hd h1 b{color:var(--coral)}
+.hd p{margin:4px 0 0;color:var(--mut);max-width:60ch}
+.hd a{color:var(--ink);font-weight:700}
+.side{display:flex;flex-direction:column;gap:10px;align-items:flex-end;min-width:260px}
+html[dir=rtl] .side{align-items:flex-start}
+.seg{display:inline-flex;border:2.5px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:6px 14px;min-height:40px;cursor:pointer;font-weight:800}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.prog{width:100%;font-weight:800}
+.bar{height:14px;border:2.5px solid var(--ink);border-radius:999px;background:var(--card);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;width:0;background:repeating-linear-gradient(-45deg,var(--mint) 0 10px,#27b291 10px 20px);transition:width .6s}
+/* mission map */
+#map{display:flex;gap:8px;overflow-x:auto;padding:12px 10px 14px;margin-bottom:12px;position:relative;scrollbar-width:thin}
+#map button{flex:none;width:46px;height:46px;border-radius:50%;border:2.5px solid var(--ink);background:var(--card);font-weight:800;cursor:pointer;position:relative;transition:transform .2s}
+#map button:hover{transform:translateY(-2px)}
+#map button.done{background:var(--mint);color:#fff}
+#map button.done::after{content:"";position:absolute;inset:auto -4px -4px auto;width:18px;height:18px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9l3 3 5-6' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+#map button.cur{background:var(--sun);color:var(--ink);box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--ink);transform:scale(1.08)}
+#map button.adult{border-style:dashed}
+/* layout */
+.grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+.stagec{position:sticky;top:12px;padding:10px}
+#stage{position:relative;height:clamp(320px,60vh,620px);background:#2d3034;border-radius:12px;overflow:hidden;perspective:1400px}
+#flip{width:100%;height:100%;transition:transform .28s ease-in;transform-style:preserve-3d}
+#board{width:100%;height:100%;display:block}
+.pill{position:absolute;inset-block-start:10px;inset-inline-start:10px;background:#000b;color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px}
+.mbadge{position:absolute;inset-block-start:10px;inset-inline-end:10px;background:var(--sun);border:2.5px solid var(--ink);border-radius:12px;padding:2px 10px;font:800 18px/1.4 "Baloo Bhaijaan 2",sans-serif}
+.nav{display:flex;gap:10px;margin-top:10px}
+.btn{min-height:46px;padding:0 18px;border-radius:12px;border:2.5px solid var(--ink);background:var(--card);cursor:pointer;font-weight:800;box-shadow:3px 3px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+.btn.go{background:var(--coral);color:#fff}
+.btn.ok{background:var(--mint);color:#fff}
+.btn.ghost{background:transparent;box-shadow:none}
+.nav .sp{flex:1}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-weight:700}
+/* mission card */
+.mc{padding:22px 22px 24px}
+.kick{font-weight:800;color:var(--coral);text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.mc h2{font-size:clamp(26px,3vw,36px);margin-top:2px}
+.ms{color:var(--mut);font-weight:600;margin:2px 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:14px;font-weight:800;background:var(--bg)}
+.lvl i{width:16px;height:16px;border-radius:4px;border:2px solid var(--ink);display:inline-block;transform:rotate(45deg) scale(.8)}
+.lvl i.on{background:var(--coral)}
+.tag.adult{background:#ffe1d9}
+.tag svg{width:18px;height:18px}
+.neo{display:flex;gap:12px;align-items:flex-start;margin:16px 0 6px}
+.neo svg{flex:none;width:86px;height:86px;animation:bob 3s ease-in-out infinite}
+.bub{position:relative;flex:1;background:#eef6ff;border:2.5px solid var(--ink);border-radius:16px;padding:10px 14px;min-height:72px}
+.bub::before{content:"";position:absolute;inset-inline-start:-11px;top:22px;width:16px;height:16px;background:#eef6ff;border-inline-start:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(45deg)}
+html[dir=rtl] .bub::before{transform:rotate(-45deg)}
+.bub b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--sky)}
+.bub p{margin:0;font-weight:600}
+.blk{margin-top:18px}
+.blk h3{font-size:20px;display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.blk h3 svg{width:24px;height:24px;flex:none}
+ol.how{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.how li{counter-increment:s;position:relative;padding-inline-start:44px;margin:8px 0;min-height:32px}
+ol.how li::before{content:counter(s);position:absolute;inset-inline-start:0;top:-1px;width:32px;height:32px;border-radius:50%;background:var(--sky);color:#fff;font-weight:800;display:grid;place-items:center;border:2px solid var(--ink)}
+.box{border:2.5px solid var(--ink);border-radius:14px;padding:12px 14px}
+.box.care{background:#ffe9e3}
+.box.fact{background:#fff4cc}
+.box ul{margin:0;padding-inline-start:20px}
+.box li+li{margin-top:4px}
+.box p{margin:0}
+.endrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+/* NEO */
+@keyframes bob{50%{transform:translateY(-4px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.ant{animation:ant 1.6s ease-in-out infinite}
+@keyframes ant{50%{fill:#fff3b0}}
+.happy-e{display:none}
+.happy .eye{display:none}.happy .happy-e{display:inline}
+.happy{animation:hop .5s ease-in-out 4!important}
+@keyframes hop{50%{transform:translateY(-12px) rotate(-4deg)}}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+#confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px}
+@media (max-width:920px){.grid{grid-template-columns:1fr}.stagec{position:static}#stage{height:clamp(280px,52vh,460px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* brand */
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-weight:700;color:var(--mut);font-size:14px}
+.brand img{height:54px;display:block}
+.honest{display:inline-block;background:var(--sun);border:2.5px solid var(--ink);border-radius:12px;padding:6px 12px;margin-top:10px!important;color:var(--ink)!important;font-weight:700}
+#map button.adult{border-style:solid}
+/* simulator */
+#stage{background:#d9dee6;height:clamp(340px,58vh,640px)}
+#stage.night{background:#10131c}
+#flip{transition:transform .25s ease-out}
+#board{overflow:visible}
+#arena{position:absolute;inset:0;background:#e6dcc6;display:none}
+#arena i{position:absolute;background:#c08a4d;border:2.5px solid var(--ink);border-radius:6px}
+#read{position:absolute;inset-block-end:10px;inset-inline:10px;display:flex;justify-content:center;pointer-events:none}
+#read span{background:var(--ink);color:#fff;font-weight:800;padding:5px 14px;border-radius:999px;text-align:center}
+#read span:empty{display:none}
+#ctl{margin-top:10px;border:2.5px solid var(--ink);border-radius:14px;background:#fff4cc;padding:10px 14px}
+#ctl h3{font-size:18px;margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row .btn{min-height:42px;padding:0 14px;background:#fff}
+.row .btn.on{background:var(--ink);color:#fff}
+.rng{display:grid;grid-template-columns:minmax(120px,auto) 1fr 64px;gap:10px;align-items:center;font-weight:700;margin:4px 0}
+.rng input{width:100%;direction:ltr;min-height:32px;accent-color:var(--coral)}
+.rng output{text-align:end;font-variant-numeric:tabular-nums}
+#ctl input[type=text]{font:inherit;font-weight:800;border:2.5px solid var(--ink);border-radius:12px;min-height:42px;padding:0 12px;width:150px;text-transform:uppercase}
+.tourc{min-height:78px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.tourc b{font-size:18px}.tourc p{margin:0;flex:1 1 220px}
+.spot{cursor:pointer}.spot circle{fill:var(--sun);stroke:#1d1a2b;stroke-width:.8}.spot.on circle,.spot:hover circle{fill:var(--coral)}
+.spot text{font:800 5px Nunito,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#1d1a2b}
+.hit{cursor:pointer;fill:transparent}.hit:hover{fill:#ffd40055}.hit.on{fill:#ff6b4aaa}
+.lab{font:800 4.6px Nunito,sans-serif;text-anchor:middle;dominant-baseline:central;fill:#1d1a2b}
+.ring{fill:none;stroke:#ffd400;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:ring 1s ease-out infinite}
+@keyframes ring{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.6);opacity:0}}
+.roll path{animation:roll .6s linear infinite}
+.roll.rev path{animation-direction:reverse}
+@keyframes roll{from{transform:translateY(6px);opacity:.2}50%{opacity:1}to{transform:translateY(-6px);opacity:.2}}
+/* program */
+.code{background:#14182a;color:#e8ecf7;border-radius:12px;border:2.5px solid var(--ink);margin:0;padding:14px;overflow:auto;max-height:420px;font:14px/1.5 "Ubuntu Mono",ui-monospace,Consolas,monospace;direction:ltr;text-align:left;tab-size:4}
+.code i{font-style:normal;color:#8fb89a}.code b{font-weight:600;color:#ffb86b}.code u{text-decoration:none;color:#ffe08a}
+.codeh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.codeh h3{margin:0!important}
+.codeh .btn{min-height:38px;padding:0 12px;font-size:14px}
+.box.todo{background:#dff6ef}
+/* send steps */
+.send{margin-top:34px}
+.send h2{font-size:clamp(24px,3vw,32px);margin-bottom:14px}
+.send ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;counter-reset:g}
+.send li{padding:14px 16px;counter-increment:g}
+.send li b{display:flex;gap:10px;align-items:center;font-size:18px}
+.send li b::before{content:counter(g);flex:none;width:34px;height:34px;border-radius:50%;background:var(--sun);border:2.5px solid var(--ink);display:grid;place-items:center}
+.send li p{margin:6px 0 0}
+footer{margin-top:36px;color:var(--mut);font-size:14px}
+footer a{color:var(--ink);font-weight:700}
+@media (max-width:920px){.grid{grid-template-columns:minmax(0,1fr)}.stagec{position:static}#stage{height:clamp(300px,52vh,480px)}}
+@media (max-width:520px){.wrap{padding:14px 14px 36px}.rng{grid-template-columns:1fr 58px}.rng span{grid-column:1/-1}.nav .btn{padding:0 10px}.side{min-width:0;width:100%;align-items:stretch}.side .seg{align-self:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="brand"><img src="logo_wdiy.svg" alt="workshop-diy"><span>powered by <a href="https://workshop-diy.org">workshop-diy.org</a></span></div>
+<header class="hd">
+  <div><h1 id="h1"></h1><p id="hsub"></p><p class="honest" id="honest"></p></div>
+  <div class="side"><div class="seg" id="lang"></div><div class="prog"><span id="ptxt"></span><div class="bar"><i id="pbar"></i></div></div></div>
+</header>
+<nav id="map" aria-label="Missions"></nav>
+<main class="grid">
+  <section class="card stagec">
+    <div id="stage"><div id="arena"></div><div id="flip"><svg id="board" viewBox="38 -4 189 178" role="img"></svg></div>
+      <span class="pill" id="sim"></span><span class="mbadge" id="mnum"></span><div id="read" aria-live="polite"><span></span></div><div id="load"></div></div>
+    <div id="ctl"><h3 id="tryt"></h3><div id="ctlb"></div></div>
+    <div class="nav"><button class="btn" id="prev"></button><span class="sp"></span><button class="btn go" id="next"></button></div>
+  </section>
+  <section class="card mc">
+    <div class="kick" id="kick"></div>
+    <h2 id="mt"></h2>
+    <p class="ms" id="ms"></p>
+    <div class="tags"><span class="tag lvl" id="lvl"></span><span class="tag adult" id="adult" hidden></span></div>
+    <div class="neo">
+      <svg id="neo" viewBox="0 0 120 120" aria-hidden="true">
+        <line x1="60" y1="8" x2="60" y2="24" stroke="#1d1a2b" stroke-width="4"/>
+        <circle class="ant" cx="60" cy="9" r="6" fill="#ffc93c" stroke="#1d1a2b" stroke-width="3"/>
+        <rect x="14" y="24" width="92" height="68" rx="22" fill="#1f5fc4" stroke="#1d1a2b" stroke-width="3.5"/>
+        <rect x="25" y="36" width="70" height="42" rx="13" fill="#1d1a2b"/>
+        <rect class="eye" x="38" y="46" width="15" height="21" rx="6" fill="#7ef9e1"/>
+        <rect class="eye" x="67" y="46" width="15" height="21" rx="6" fill="#7ef9e1"/>
+        <path class="happy-e" d="M37 62q8-14 16 0M66 62q8-14 16 0" fill="none" stroke="#7ef9e1" stroke-width="5" stroke-linecap="round"/>
+        <rect x="20" y="96" width="80" height="13" rx="6" fill="#3a3f4b" stroke="#1d1a2b" stroke-width="3"/>
+        <circle cx="30" cy="108" r="10" fill="#1d1a2b"/><circle cx="90" cy="108" r="10" fill="#1d1a2b"/>
+        <circle cx="30" cy="108" r="3.5" fill="#ffc93c"/><circle cx="90" cy="108" r="3.5" fill="#ffc93c"/>
+        <rect x="50" y="90" width="20" height="8" fill="#1d1a2b"/>
+      </svg>
+      <div class="bub"><b id="neot"></b><p id="say" aria-live="polite"></p></div>
+    </div>
+    <div class="blk"><h3 id="howt"></h3><ol class="how" id="how"></ol></div>
+    <div class="blk box care"><h3 id="caret"></h3><ul id="care"></ul></div>
+    <div class="blk" id="codeb"><div class="codeh"><h3 id="codet"></h3><span class="row"><button class="btn" id="copy"></button><button class="btn" id="save"></button></span></div><pre class="code" id="code" tabindex="0"></pre></div>
+    <div class="blk box todo"><h3 id="todot"></h3><ul id="todo"></ul></div>
+    <div class="blk box fact"><h3 id="factt"></h3><p id="fact"></p></div>
+    <div class="endrow"><button class="btn ok" id="done"></button></div>
+  </section>
+</main>
+<section class="send" id="send"><h2 id="sendt"></h2><ol id="sendl"></ol></section>
+<footer><span id="info"></span> : contact@workshop-diy.org · powered by <a href="https://workshop-diy.org">workshop-diy.org</a></footer>
+</div>
+<div id="confetti" aria-hidden="true"></div>
+<script src="missions.js"></script>
+<script src="missions-en-ar.js"></script>
+<script src="board.js"></script>
+<script src="board-render.js"></script>
+<script src="atelier.js"></script>
+</body>
+</html>
